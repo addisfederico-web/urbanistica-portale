@@ -1,6 +1,6 @@
 id,regione,tipo,wfs,layer,campo_comune,senza_geometria,oggetti,letto_il,errore
-veneto_zone_pi,Veneto,zone,https://idt2-geoserver.regione.veneto.it/geoserver/wfs,rv:zonizzazione_072026,cod_istat,,0,2026-12-13,"HTTPSConnectionPool(host='idt2-geoserver.regione.veneto.it', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rv%3Azonizzazione_072026&ou"
-veneto_tessuto,Veneto,tessuto_urbanizzato,https://idt2-geoserver.regione.veneto.it/geoserver/wfs,rv:c1103015400_tessutourbanizzato,,,0,2026-12-13,"HTTPSConnectionPool(host='idt2-geoserver.regione.veneto.it', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rv%3Ac1103015400_tessutourb"
+veneto_zone_pi,Veneto,zone,https://idt2-geoserver.regione.veneto.it/geoserver/wfs,rv:zonizzazione_072026,cod_istat,,386392,2026-12-13,
+veneto_tessuto,Veneto,tessuto_urbanizzato,https://idt2-geoserver.regione.veneto.it/geoserver/wfs,rv:c1103015400_tessutourbanizzato,,,168724,2026-12-13,
 sardegna_strumenti,Sardegna,strumenti,https://webgis2.regione.sardegna.it/geoserver/ows,dbu:strum_urb_20_01_2026_view,,True,377,2026-12-13,
 sardegna_centri_storici,Sardegna,centri_storici,https://webgis2.regione.sardegna.it/geoserver/ows,dbu:centri_antica_prima_formaz_rev,,,544,2026-12-13,
 liguria_M1788_L5501,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1788:L5501,,,456,2026-12-13,
@@ -24,8 +24,8 @@ liguria_M2376_L8899,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver
 liguria_M2375_L8877,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M2375:L8877,,,750,2026-12-13,
 liguria_M1786_L5457,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1786:L5457,,,413,2026-12-13,
 liguria_M1785_L5435,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1785:L5435,,,34,2026-12-13,
-liguria_M2289_L8478,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M2289:L8478,,,0,2026-12-13,400 Client Error:  for url: https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=M2289%3AL8478&outputFormat=application%2Fjson&srsName=EPSG%3A4326
-liguria_M1768_L5173,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1768:L5173,,,0,2026-12-13,400 Client Error:  for url: https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=M1768%3AL5173&outputFormat=application%2Fjson&srsName=EPSG%3A4326
+liguria_M2289_L8478,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M2289:L8478,,,0,2026-12-13,400: java.lang.RuntimeException: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.RuntimeException: Error retrieving FeatureType L8478Exception is: Cannot find JNDI data source
+liguria_M1768_L5173,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1768:L5173,,,0,2026-12-13,400: java.lang.RuntimeException: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.RuntimeException: Error retrieving FeatureType L5173Exception is: Cannot find JNDI data source
 liguria_M1784_L5402,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1784:L5402,,,4,2026-12-13,
 liguria_M1796_L5592,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1796:L5592,,,47,2026-12-13,
 liguria_M1792_L5553,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1792:L5553,,,0,2026-12-13,
@@ -40,6 +40,6 @@ liguria_M2291_L8490,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver
 liguria_M2282_L8346,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M2282:L8346,,,60,2026-12-13,
 liguria_M2280_L8331,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M2280:L8331,,,6,2026-12-13,
 liguria_M1769_L5177,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1769:L5177,,,47,2026-12-13,
-liguria_M1772_L5210,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1772:L5210,,,0,2026-12-13,400 Client Error:  for url: https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=M1772%3AL5210&outputFormat=application%2Fjson&srsName=EPSG%3A4326
-liguria_M1770_L5192,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1770:L5192,,,0,2026-12-13,400 Client Error:  for url: https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=M1770%3AL5192&outputFormat=application%2Fjson&srsName=EPSG%3A4326
-liguria_M1764_L5144,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1764:L5144,,,0,2026-12-13,400 Client Error:  for url: https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=M1764%3AL5144&outputFormat=application%2Fjson&srsName=EPSG%3A4326
+liguria_M1772_L5210,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1772:L5210,,,0,2026-12-13,400: java.lang.RuntimeException: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.RuntimeException: Error retrieving FeatureType L5210Exception is: Cannot find JNDI data source
+liguria_M1770_L5192,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1770:L5192,,,0,2026-12-13,400: java.lang.RuntimeException: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.RuntimeException: Error retrieving FeatureType L5192Exception is: Cannot find JNDI data source
+liguria_M1764_L5144,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1764:L5144,,,0,2026-12-13,400: java.lang.RuntimeException: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.RuntimeException: Error retrieving FeatureType L5144Exception is: Cannot find JNDI data source
