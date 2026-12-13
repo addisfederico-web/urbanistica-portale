@@ -7,7 +7,7 @@ Zone dei piani urbanistici comunali (PRG, PUC, PGT, PI) e livelli collegati, sca
 | Regione | Contenuto | Fonte |
 |---|---|---|
 | Veneto | Zone dei Piani degli Interventi (mosaico regionale), una cartella per comune (codice Istat) | Regione Veneto, `rv:zonizzazione_*` |
-| Veneto | Tessuto urbanizzato | Regione Veneto |
+| Veneto | Tessuto urbanizzato, diviso in riquadri di 0,1 gradi (`<lon>_<lat>.geojson`, angolo sud-ovest) | Regione Veneto |
 | Liguria | Zone omogenee di PRG e PUC dei comuni pubblicati dalla Regione | Regione Liguria |
 | Sardegna | Strumento urbanistico vigente per comune (PRG/PUC, stato, data) | Regione Sardegna, monitoraggio strumenti urbanistici |
 | Sardegna | Centri di antica e prima formazione (centri storici) | Regione Sardegna |

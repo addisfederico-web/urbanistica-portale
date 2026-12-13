@@ -1,11 +1,14 @@
 """Scarica dai servizi WFS regionali le zone dei piani urbanistici e i livelli collegati (sorgenti.json).
 
-Uscite in dati/<regione>/<tipo>/: GeoJSON in WGS84, diviso per comune quando la fonte ha il codice Istat.
+Uscite in dati/<regione>/<tipo>/: GeoJSON in WGS84, diviso per comune quando la fonte ha il codice Istat;
+i livelli grandi senza codice del comune sono divisi in riquadri di 0,1 gradi (file <lon>_<lat>.geojson,
+angolo sud-ovest del riquadro in cui cade il primo vertice dell'oggetto).
 In dati/indice_fonti.csv: per ogni fonte quanti oggetti, data di lettura ed eventuale errore.
 """
 import csv
 import datetime as dt
 import json
+import math
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -15,6 +18,8 @@ import requests
 DATI = Path("dati")
 UA = {"User-Agent": "Mozilla/5.0 (compatible; dati-aperti-urbanistica/1.0)"}
 PAGINA = 5000
+MAX_OGGETTI_FILE_UNICO = 20000
+RIQUADRO = 0.1
 OGGI = dt.date.today().isoformat()
 
 
@@ -30,12 +35,36 @@ def scarica_livello(wfs, layer):
         par = {"service": "WFS", "version": "2.0.0", "request": "GetFeature", "typeNames": layer,
                "outputFormat": "application/json", "srsName": "EPSG:4326", "count": PAGINA, "startIndex": start}
         r = requests.get(wfs, params=par, headers=UA, timeout=300)
+        if r.status_code == 400 and start == 0:
+            # livelli senza chiave primaria (viste): GeoServer non sa paginarli, si scaricano in una volta
+            par.pop("count")
+            par.pop("startIndex")
+            r = requests.get(wfs, params=par, headers=UA, timeout=600)
+            if r.status_code == 400:
+                print(f"  {layer}: {r.text[:300]!r}")
+            r.raise_for_status()
+            return r.json().get("features", [])
         r.raise_for_status()
         blocco = r.json().get("features", [])
         oggetti.extend(blocco)
         if len(blocco) < PAGINA:
             return oggetti
         start += PAGINA
+
+
+def primo_vertice(coord):
+    while coord and isinstance(coord[0], list):
+        coord = coord[0]
+    return coord
+
+
+def riquadro(o):
+    v = primo_vertice((o.get("geometry") or {}).get("coordinates") or [])
+    if len(v) < 2:
+        return "senza_geometria"
+    lon = math.floor(round(v[0] / RIQUADRO, 6)) * RIQUADRO
+    lat = math.floor(round(v[1] / RIQUADRO, 6)) * RIQUADRO
+    return f"{lon:.1f}_{lat:.1f}"
 
 
 def nome_file(testo):
@@ -81,6 +110,12 @@ def main():
                 gruppi[o.get("properties", {}).get(s["campo_comune"])].append(o)
             for cod, gruppo in gruppi.items():
                 scrivi_geojson(cartella / nome_file(s["id"]) / f"{nome_file(cod)}.geojson", gruppo, fonte)
+        elif len(oggetti) > MAX_OGGETTI_FILE_UNICO:
+            gruppi = defaultdict(list)
+            for o in oggetti:
+                gruppi[riquadro(o)].append(o)
+            for cod, gruppo in gruppi.items():
+                scrivi_geojson(cartella / nome_file(s["id"]) / f"{cod}.geojson", gruppo, fonte)
         else:
             scrivi_geojson(cartella / f"{nome_file(s['id'])}.geojson", oggetti, fonte)
         print(f"{s['id']}: {len(oggetti)} oggetti")

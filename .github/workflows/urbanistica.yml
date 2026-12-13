@@ -43,14 +43,23 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A dati
-          if git diff --cached --quiet; then
-            echo "Nessun dato nuovo"
-            exit 0
-          fi
-          git commit -m "Aggiornamento dati $(date -u +%Y-%m-%d)"
-          for i in 1 2 3; do
-            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
-            sleep 10
+          git config http.postBuffer 524288000
+          # un commit e un push per ogni cartella dati/<regione>/<tipo>: un push unico di tutti i livelli
+          # va in timeout (HTTP 408)
+          pubblica() {
+            git add -A "$@"
+            git diff --cached --quiet && return 0
+            git commit -q -m "Aggiornamento dati $(date -u +%Y-%m-%d): $1"
+            for i in 1 2 3 4 5; do
+              git pull -q --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push -q && return 0
+              sleep 15
+            done
+            return 1
+          }
+          ESITO=0
+          for d in dati/*/*/; do
+            [ -d "$d" ] || continue
+            pubblica "$d" || ESITO=1
           done
-          exit 1
+          pubblica dati || ESITO=1
+          exit $ESITO
