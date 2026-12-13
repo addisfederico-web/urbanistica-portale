@@ -44,22 +44,23 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config http.postBuffer 524288000
-          # un commit e un push per ogni cartella dati/<regione>/<tipo>: un push unico di tutti i livelli
-          # va in timeout (HTTP 408)
+          # commit e push a gruppi di 40 file: un push unico di tutti i livelli va in timeout (HTTP 408)
           pubblica() {
-            git add -A "$@"
             git diff --cached --quiet && return 0
             git commit -q -m "Aggiornamento dati $(date -u +%Y-%m-%d): $1"
             for i in 1 2 3 4 5; do
-              git pull -q --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push -q && return 0
+              git pull -q --rebase --autostash -X theirs origin "${GITHUB_REF_NAME}" && git push -q && return 0
               sleep 15
             done
             return 1
           }
           ESITO=0
-          for d in dati/*/*/; do
-            [ -d "$d" ] || continue
-            pubblica "$d" || ESITO=1
+          git add -A --dry-run dati | sed -nE "s/^(add|remove) '(.*)'$/\2/p" > /tmp/da_salvare.txt
+          echo "File modificati: $(wc -l < /tmp/da_salvare.txt)"
+          split -l 40 /tmp/da_salvare.txt /tmp/gruppo_
+          for g in /tmp/gruppo_*; do
+            [ -f "$g" ] || continue
+            git add -A --pathspec-from-file="$g"
+            pubblica "$(head -1 "$g" | cut -d/ -f2-3) ($(wc -l < "$g") file)" || ESITO=1
           done
-          pubblica dati || ESITO=1
           exit $ESITO
