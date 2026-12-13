@@ -98,7 +98,10 @@ def scrivi_geojson(percorso, oggetti, fonte):
             o["geometry"]["coordinates"] = arrotonda(o["geometry"]["coordinates"])
         o.pop("id", None)
         o.get("properties", {}).pop("bbox", None)
-    fc = {"type": "FeatureCollection", "fonte": fonte, "letto_il": OGGI, "features": oggetti}
+    # niente data di lettura nel file (è in indice_fonti.csv): se i dati non cambiano il file resta identico e
+    # l'aggiornamento mensile non aggiunge alla repo una nuova copia di centinaia di MB
+    oggetti.sort(key=lambda o: json.dumps(o.get("properties", {}), sort_keys=True, ensure_ascii=False))
+    fc = {"type": "FeatureCollection", "fonte": fonte, "features": oggetti}
     percorso.write_text(json.dumps(fc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
