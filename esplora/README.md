@@ -1,0 +1,363 @@
+# Esplorazione servizi WFS urbanistici
+
+## sardegna_webgis2
+- livelli totali: 362
+- livelli urbanistici candidati: 23
+  - `dbu:areemarineprotette` — Aree marine protette (dati indicativi)
+    - campi: idfeature, codice, zona, toponimo, wkb_geometry, areemarineprotette
+    - esempio: [{"idfeature": 1, "codice": "EUAP0552", "zona": "C", "toponimo": "FASCIA ESTERNA", "bbox": [1432879.7898, 4535729.0867, 1446774.7068, 4554546.777]}, {"idfeature": 2, "codice": "EUAP0552", "zona": "B", "toponimo": "TRATTO DI MARE OCCIDENTALE E ORIENTALE DELL'ISOLA DELL'ASINARA COMPRESO TRA PUNTA SALIPPI E PUNTA BARBAROSSA", "bbox": [1433447.8557, 4536969.4541, 1445894.8906, 4553954.6809]}, {"idfeature": 3, "codice": "EUAP0552", "zona": "A", "toponimo": "TRATTO DI MARE COMPRESO TRA PUNTA DELLO SCORNO E PUNTA DEL PORCO", "bbox": [1442814.5797, 4550000.0243, 1444971.3433, 4552974.0233]}]
+  - `dbu:centri_antica_prima_formaz_rev` — Centri di antica e prima formazione (rev)
+    - campi: objectid, id_spec, note, fonte, descrizion, modifiche, comune, localita, atto_tipo, stato, atto_numer, atto_data, atto_link, atto_alleg, buras_nume, buras_data, buras_link, shape_leng, shape_area, wkb_geometry, centri_antica_prima_formaz_rev
+    - esempio: [{"objectid": 3, "id_spec": "1898", "note": "aggiunti", "fonte": null, "descrizion": "CENTRI ANTICA PRIMA FORMAZIONE", "modifiche": null, "comune": "ABBASANTA", "localita": "CENTRO", "atto_tipo": "DETERMINAZIONE DG", "stato": "MODIFICATO", "atto_numer": "1635/DG", "atto_data": "2008-07-14Z", "atto_link": "http://www.sardegnaterritorio.it/documenti/6_83_20080721100008.pdf", "atto_alleg": "http://www.sardegnaterritorio.it/documenti/6_83_20080721095935.pdf", "buras_nume": "33", "buras_data": "2009-10-11Z", "buras_link": "http://buras.regione.sardegna.it/custom/frontend/viewPart.xhtml?partId=87d7997d-0e3a-4e18-9ef7-471060f9393a", "shape_leng": 1733.79097697, "shape_area": 103311.074113, "bbox": 
+  - `dbu:dbgt_10k_22_v05_01_area_circolazione_pedonale` — DBGT10K_22_v05 - 01 Area Circolazione Pedonale
+    - campi: subregid, zona, livello, fondo, sede, classid, posizione, shape_leng, shape_area, wkb_geometry, dbgt_10k_22_v05_01_area_circolazione_pedonale
+    - esempio: [{"subregid": "AC_PED_SR_1", "zona": "aree solo pedonali (sagrato, piazza)", "livello": "non in sottopasso", "fondo": "pavimentato", "sede": "a raso", "classid": "AC_PED_4071", "posizione": "non in sede stradale", "shape_leng": 149.56, "shape_area": 949.9, "bbox": [513978.92, 4514721.409, 514024.28, 4514759.643]}, {"subregid": "AC_PED_SR_2", "zona": "aree solo pedonali (sagrato, piazza)", "livello": "non in sottopasso", "fondo": "pavimentato", "sede": "a raso", "classid": "AC_PED_4072", "posizione": "non in sede stradale", "shape_leng": 192.24, "shape_area": 1168.61, "bbox": [513836.942, 4514973.442, 513878.08, 4515043.388]}, {"subregid": "AC_PED_SR_3", "zona": "aree solo pedonali (sagrato, 
+  - `dbu:dbgt_10k_22_v05_02_edificio_ingombro_suolo` — DBGT10K_22_v05 - 02 Edificio Ingombro Suolo
+    - campi: classid, monumental, stato, tipologia, uso, nome, shape_leng, shape_area, wkb_geometry, dbgt_10k_22_v05_02_edificio_ingombro_suolo
+    - esempio: [{"classid": "EDIFC_280029", "monumental": 0, "stato": "costruito", "tipologia": "chiesa", "uso": "luogo di culto", "nome": "CHIESA DI SAN MICHELE DI SALVENERO", "shape_leng": 103.83, "shape_area": 296.12, "bbox": [475920.446, 4500857.06, 475946.7, 4500879.094]}, {"classid": "EDIFC_280125", "monumental": 0, "stato": "costruito", "tipologia": "capannone", "uso": "stabilimento industriale", "nome": "AGENZIA REGIONALE RICERCA AGRICOLTURA", "shape_leng": 190.74, "shape_area": 897.1, "bbox": [446445.589, 4502629.56, 446502.943, 4502663.598]}, {"classid": "EDIFC_280000", "monumental": 0, "stato": "costruito", "tipologia": "generica", "uso": "palestra", "nome": null, "shape_leng": 160.24, "shape_ar
+  - `dbu:dbgt_10k_22_v05_10_unita_insediativa` — DBGT10K_22_v05 - 10_unita_insediativa
+    - campi: classid, tipo, nome, shape_leng, shape_area, wkb_geometry, dbgt_10k_22_v05_10_unita_insediativa
+    - esempio: [{"classid": "PE_UINS_4117", "tipo": "campeggio", "nome": "CAMPING VILLAGE SARAGOSA", "shape_leng": 1279.62, "shape_area": 76701.41, "bbox": [505926.222, 4552719.471, 506317.998, 4552985.452]}, {"classid": "PE_UINS_4118", "tipo": "impianto sportivo", "nome": "CAMPO SPORTIVO COMUNALE", "shape_leng": 481.84, "shape_area": 13628.42, "bbox": [553257.493, 4525497.528, 553415.272, 4525674.039]}, {"classid": "PE_UINS_4119", "tipo": "impianto sportivo", "nome": "IMPIANTO SPORTIVO", "shape_leng": 471.09, "shape_area": 9956.6, "bbox": [515264.082, 4556788.079, 515398.556, 4556932.581]}]
+  - `dbu:graficovolo1998_sitfa` — Foto Aeree della fascia costiera 1998 - grafici di  volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo1998_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "5380", "strisciata": "003A", "bbox": [1442973.37999683, 4547915.05655522, 1448198.46866917, 4553008.2274014]}, {"idfeature": 2, "fotogramma": "5382", "strisciata": "003A", "bbox": [1441868.34481582, 4545797.11889788, 1447063.11878617, 4550794.62839732]}, {"idfeature": 3, "fotogramma": "5384", "strisciata": "003A", "bbox": [1440854.125, 4543475.22132278, 1445772.08018956, 4548705.56810027]}]
+  - `dbu:graficovolo1987_sitfa` — Foto aeree dei centri urbani 1987 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo1987_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": 501, "strisciata": "BURGOS_009", "bbox": [1499412.02, 4472828.5, 1500758.37, 4474065.8]}, {"idfeature": 2, "fotogramma": 500, "strisciata": "BURGOS_009", "bbox": [1499181.28, 4472474.29, 1500502.26, 4473682.17]}, {"idfeature": 3, "fotogramma": 498, "strisciata": "BURGOS_009", "bbox": [1498756.93, 4471884.17, 1500163.98, 4473220.05]}]
+  - `dbu:graficovolocosta1987_sitfa` — Foto aeree della fascia costiera 1987 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolocosta1987_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "8631", "strisciata": "300", "bbox": [1540967.9269495, 4556021.15697522, 1544453.92901267, 4559514.13496386]}, {"idfeature": 2, "fotogramma": "8633", "strisciata": "300", "bbox": [1541246.03258757, 4553367.79480608, 1544812.52780162, 4556947.91326814]}, {"idfeature": 3, "fotogramma": "8635", "strisciata": "300", "bbox": [1541190.2177719, 4550744.75794846, 1545308.61132465, 4554876.95301551]}]
+  - `dbu:graficovolo1995_sitfa` — Foto aeree della fascia costiera 1995 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo1995_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "9382", "strisciata": "001", "bbox": [1430922.59691178, 4534330.15555501, 1435257.80486515, 4538724.38848792]}, {"idfeature": 2, "fotogramma": "9384", "strisciata": "001", "bbox": [1430153.88973486, 4532749.40484179, 1434570.2896775, 4536935.95258138]}, {"idfeature": 3, "fotogramma": "9386", "strisciata": "001", "bbox": [1429131.73648635, 4530833.11052642, 1433667.38548552, 4535097.74043014]}]
+  - `dbu:graficovolo1999_sitfa` — Foto aeree della fascia costiera 1999 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo1999_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "1106", "strisciata": "001", "bbox": [1429363.46276224, 4534568.57508449, 1434636.22205367, 4539777.89557922]}, {"idfeature": 2, "fotogramma": "1108", "strisciata": "001", "bbox": [1431239.34187157, 4537329.28550508, 1436300.24976752, 4542476.87375906]}, {"idfeature": 3, "fotogramma": "1110", "strisciata": "001", "bbox": [1432995.84005288, 4539920.29339928, 1438166.72579098, 4545042.59146961]}]
+  - `dbu:graficovolo2001_sitfa` — Foto aeree della fascia costiera 2001 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo2001_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "4040", "strisciata": "001", "bbox": [1429490.8964262, 4534685.57861093, 1434935.43384752, 4540763.64832776]}, {"idfeature": 2, "fotogramma": "4042", "strisciata": "001", "bbox": [1431120.14796126, 4537095.21737446, 1436817.91431779, 4542690.22429611]}, {"idfeature": 3, "fotogramma": "4044", "strisciata": "001", "bbox": [1433038.60500758, 4539921.59851272, 1438357.58810816, 4545172.76315967]}]
+  - `dbu:graficovolo2002_sitfa` — Foto aeree della fascia costiera 2002 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo2002_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "3030", "strisciata": "001", "bbox": [1429187.24574679, 4534766.04368592, 1434694.34631079, 4540421.9848057]}, {"idfeature": 2, "fotogramma": "3032", "strisciata": "001", "bbox": [1430675.65130463, 4536849.81146689, 1436033.91131284, 4542356.91203089]}, {"idfeature": 3, "fotogramma": "3034", "strisciata": "001", "bbox": [1432015.21630668, 4538933.57924786, 1437224.63575911, 4544217.41897819]}]
+  - `dbu:strum_urb_20_01_2026_view` — Monitoraggio strumenti urbanistici comunali
+    - campi: ogc_fid, codice_istat, provincia, comune, superficie_ettari, ambito_costiero_ppr_cartografia, presenza_linea_di_costa, tipo_strumento_urbanistico_comunale_vigente, stato, verifica_di_coerenza_lr_7_2002_esito, verifica_di_coerenza_lr_7_2002_atto, buras, wkb_geometry, strum_urb_20_01_2026_view
+    - esempio: [{"ogc_fid": 3024, "codice_istat": "090003", "provincia": "Città metropolitana di Sassari", "comune": "ALGHERO", "superficie_ettari": "22525 ", "ambito_costiero_ppr_cartografia": "SI", "presenza_linea_di_costa": "SI", "tipo_strumento_urbanistico_comunale_vigente": "PRG", "stato": "Vigente", "verifica_di_coerenza_lr_7_2002_esito": "Coerente", "verifica_di_coerenza_lr_7_2002_atto": "", "buras": "16/11/1984", "bbox": [427042.556, 4482883.715, 450936.636, 4502825.672]}, {"ogc_fid": 3067, "codice_istat": "090015", "provincia": "Città metropolitana di Sassari", "comune": "BORUTTA", "superficie_ettari": "473 ", "ambito_costiero_ppr_cartografia": "", "presenza_linea_di_costa": "", "tipo_strumento_ur
+  - `dbu:ambitipaesaggio` — PPR06 - Ambiti di paesaggio
+    - campi: nome, codice, poligono, ambitipaesaggio
+    - esempio: [{"nome": "16 Gallura costiera nord-occidentale", "codice": "16", "bbox": [1488189, 4530215.145, 1519145.944, 4558529.098]}, {"nome": "17 Gallura costiera nord-orientale", "codice": "17", "bbox": [1511386.5, 4532545.38, 1551276.625, 4573602.5]}, {"nome": "18 Golfo di Olbia", "codice": "18", "bbox": [1530823.216, 4509074.201, 1565682.685, 4546338.039]}]
+  - `dbu:ambitipaesaggiostampa` — PPR06 - Ambiti di paesaggio - Limiti d'ambito
+    - campi: linea, ambitipaesaggiostampa
+    - esempio: [{"bbox": [1483086.934, 4303232.213, 1487896.7377, 4321234.5]}, {"bbox": [1449890.1805, 4346533, 1449903.375, 4346533.9998]}, {"bbox": [1449890.1805, 4346533, 1449903.375, 4346533.9998]}]
+  - `dbu:componentiambientali` — PPR06 - Componenti di paesaggio a valenza ambientale
+    - campi: idfeature, tipocpcod, tipocpdesc, poligono, componentiambientali
+    - esempio: [{"idfeature": 2, "tipocpcod": "3a", "tipocpdesc": "Colture arboree specializzate", "bbox": [1497967.5443, 4317903.6827, 1498344.5485, 4318237.5]}, {"idfeature": 4, "tipocpcod": "3a", "tipocpdesc": "Colture arboree specializzate", "bbox": [1463704.5982, 4317880.8073, 1463872.1875, 4318340.5285]}, {"idfeature": 7, "tipocpcod": "3a", "tipocpdesc": "Colture arboree specializzate", "bbox": [1466025.7239, 4318281.3173, 1466348.8016, 4318532.447]}]
+  - `dbu:edificatoctr` — PPR06 - Edificato CTR
+    - campi: note, poligono, edificatoctr
+    - esempio: [{"note": "EDIFICATO", "bbox": [1512786.1016, 4565837.9844, 1512803.3984, 4565850.7031]}, {"note": "EDIFICATO", "bbox": [1512102.3125, 4565823.4219, 1512124.7891, 4565842.3906]}, {"note": "EDIFICATO", "bbox": [1512770.946, 4565814.5972, 1512787.8248, 4565836.2294]}]
+  - `dbu:grandiareeindustriali` — PPR06 - Grandi Aree Industriali
+    - campi: tipoinsed, descrinsed, note, poligono, grandiareeindustriali
+    - esempio: [{"tipoinsed": "GR", "descrinsed": "NI SULCIS-IGLESIENTE AGGLOM. DI PORTOVESME", "note": null, "bbox": [1447097.5597, 4335626.4, 1450502.3303, 4340914.2092]}, {"tipoinsed": "GR", "descrinsed": "ASI DI CAGLIARI AREA INDUSTRIALE SARROCH", "note": null, "bbox": [1499444.0202, 4323442.0697, 1504444, 4328741.2202]}, {"tipoinsed": "GR", "descrinsed": "ASI SARDEGNA CENTRALE  AGGL. IND. SARCIDANO", "note": null, "bbox": [1510267.0101, 4402501.5, 1512558.3101, 4405007.1798]}]
+  - `dbu:parchinazionali` — Parchi Nazionali della Sardegna (dati indicativi)
+    - campi: idfeature, codice, toponimo, zona, wkb_geometry, parchinazionali
+    - esempio: [{"idfeature": 1, "codice": "EUAP0944", "toponimo": "BARBAGIA DI OLLOLAI, NUORESE, BARONIE, OGLIASTRA", "zona": "3", "bbox": [1528747.97676155, 4409178.80388372, 1562438.38136833, 4461418.81521922]}, {"idfeature": 2, "codice": "EUAP0944", "toponimo": "PUNTA PEDRA LONGA", "zona": "2", "bbox": [1559510.90569387, 4430728.01182302, 1560629.34473385, 4432285.75570394]}, {"idfeature": 3, "codice": "EUAP0944", "toponimo": "CAPO DI MONTE SANTU", "zona": "1", "bbox": [1559405.94395002, 4433862.53504859, 1562743.59580886, 4438953.27839952]}]
+  - `dbu:qualita_aria_agglom_cagliari` — Qualita dell'aria - Agglomerato di Cagliari
+    - campi: idfeature, nome, codistatco, codistatpr, codistatre, codcomune, wkb_geometry, qualita_aria_agglom_cagliari
+    - esempio: [{"idfeature": 357, "nome": "CAGLIARI", "codistatco": "092009", "codistatpr": "092", "codistatre": "20", "codcomune": "B354", "bbox": [1500946.625, 4334218.5, 1515742.375, 4348165.5]}, {"idfeature": 350, "nome": "QUARTU SANT'ELENA", "codistatco": "092051", "codistatpr": "092", "codistatre": "20", "codcomune": "H118", "bbox": [1513104.25, 4335018, 1534485.5, 4346103]}, {"idfeature": 349, "nome": "QUARTUCCIU", "codistatco": "092105", "codistatpr": "092", "codistatre": "20", "codcomune": "H119", "bbox": [1513377.625, 4343068, 1533314.25, 4348661]}]
+  - `dbu:rep2017_piv` — Repertorio beni 2017 - Proposte di Insussistenza vincolo
+    - campi: codice_bur, comune, denominazi, fonte, atto, tipologia, x, y, wkb_geometry, rep2017_piv
+    - esempio: [{"codice_bur": 1844, "comune": "AGLIENTU", "denominazi": "PORTO STORICO", "fonte": "COPIANIFICAZIONE", "atto": "VERBALE DEL 13.06.2016", "tipologia": "PORTO STORICO", "x": 1504800, "y": 4553170, "bbox": [1504800, 4553170, 1504800, 4553170]}, {"codice_bur": 3053, "comune": "AGLIENTU", "denominazi": "NURAGHE", "fonte": "COPIANIFICAZIONE", "atto": "VERBALE DEL 13.06.2016", "tipologia": "NURAGHE", "x": 1515110, "y": 4555569, "bbox": [1515110, 4555569, 1515110, 4555569]}, {"codice_bur": 7383, "comune": "AGLIENTU", "denominazi": "TONNARA CALA VIGNOLA", "fonte": "COPIANIFICAZIONE", "atto": "VERBALE DEL 13.06.2016", "tipologia": "TONNARA", "x": 1505374, "y": 4552854, "bbox": [1505374, 4552854, 1505
+  - `dbu:zoneallertaidrogeologica` — Zone di allerta identificate dalla Protezione civile - 2009
+    - campi: idfeature, zonaallert, wkb_geometry, zoneallertaidrogeologica
+    - esempio: [{"idfeature": 1, "zonaallert": "Campidano", "bbox": [1467063.624974, 4325878.999974, 1552615.249974, 4410619.999974]}, {"idfeature": 2, "zonaallert": "Flumendosa-Flumineddu", "bbox": [1509859.124974, 4333922.999974, 1570228.999974, 4496231.499974]}, {"idfeature": 3, "zonaallert": "Gallura", "bbox": [1488188.999974, 4470990.999974, 1564041.499974, 4573602.499974]}]
+  - `dbu:adeguamento_puc` — adeguamento_puc
+    - campi: comune_ist, nome, prov, buras, obbligato, costiero, del_adozio, del_approv, det_coeren, strumento_, stato_proc, note, adeguato, wkb_geometry, adeguamento_puc
+    - esempio: [{"comune_ist": "090003", "nome": "ALGHERO", "prov": "SS", "buras": null, "obbligato": "SI", "costiero": "NO", "del_adozio": null, "del_approv": null, "det_coeren": null, "strumento_": "PRG", "stato_proc": "da adottare", "note": null, "adeguato": "PARZ", "bbox": [427045.8181, 4482890.0791, 450936.6358, 4502825.6724]}, {"comune_ist": "090015", "nome": "BORUTTA", "prov": null, "buras": null, "obbligato": null, "costiero": null, "del_adozio": null, "del_approv": null, "det_coeren": null, "strumento_": null, "stato_proc": null, "note": null, "adeguato": "NO", "bbox": [477195.2493, 4483945.0084, 479529.2832, 4487938.244]}, {"comune_ist": "091062", "nome": "ORGOSOLO", "prov": null, "buras": null, 
+
+## sardegna_webgis
+- livelli totali: 362
+- livelli urbanistici candidati: 23
+  - `dbu:areemarineprotette` — Aree marine protette (dati indicativi)
+    - campi: idfeature, codice, zona, toponimo, wkb_geometry, areemarineprotette
+    - esempio: [{"idfeature": 1, "codice": "EUAP0552", "zona": "C", "toponimo": "FASCIA ESTERNA", "bbox": [1432879.7898, 4535729.0867, 1446774.7068, 4554546.777]}, {"idfeature": 2, "codice": "EUAP0552", "zona": "B", "toponimo": "TRATTO DI MARE OCCIDENTALE E ORIENTALE DELL'ISOLA DELL'ASINARA COMPRESO TRA PUNTA SALIPPI E PUNTA BARBAROSSA", "bbox": [1433447.8557, 4536969.4541, 1445894.8906, 4553954.6809]}, {"idfeature": 3, "codice": "EUAP0552", "zona": "A", "toponimo": "TRATTO DI MARE COMPRESO TRA PUNTA DELLO SCORNO E PUNTA DEL PORCO", "bbox": [1442814.5797, 4550000.0243, 1444971.3433, 4552974.0233]}]
+  - `dbu:centri_antica_prima_formaz_rev` — Centri di antica e prima formazione (rev)
+    - campi: objectid, id_spec, note, fonte, descrizion, modifiche, comune, localita, atto_tipo, stato, atto_numer, atto_data, atto_link, atto_alleg, buras_nume, buras_data, buras_link, shape_leng, shape_area, wkb_geometry, centri_antica_prima_formaz_rev
+    - esempio: [{"objectid": 3, "id_spec": "1898", "note": "aggiunti", "fonte": null, "descrizion": "CENTRI ANTICA PRIMA FORMAZIONE", "modifiche": null, "comune": "ABBASANTA", "localita": "CENTRO", "atto_tipo": "DETERMINAZIONE DG", "stato": "MODIFICATO", "atto_numer": "1635/DG", "atto_data": "2008-07-14Z", "atto_link": "http://www.sardegnaterritorio.it/documenti/6_83_20080721100008.pdf", "atto_alleg": "http://www.sardegnaterritorio.it/documenti/6_83_20080721095935.pdf", "buras_nume": "33", "buras_data": "2009-10-11Z", "buras_link": "http://buras.regione.sardegna.it/custom/frontend/viewPart.xhtml?partId=87d7997d-0e3a-4e18-9ef7-471060f9393a", "shape_leng": 1733.79097697, "shape_area": 103311.074113, "bbox": 
+  - `dbu:dbgt_10k_22_v05_01_area_circolazione_pedonale` — DBGT10K_22_v05 - 01 Area Circolazione Pedonale
+    - campi: subregid, zona, livello, fondo, sede, classid, posizione, shape_leng, shape_area, wkb_geometry, dbgt_10k_22_v05_01_area_circolazione_pedonale
+    - esempio: [{"subregid": "AC_PED_SR_1", "zona": "aree solo pedonali (sagrato, piazza)", "livello": "non in sottopasso", "fondo": "pavimentato", "sede": "a raso", "classid": "AC_PED_4071", "posizione": "non in sede stradale", "shape_leng": 149.56, "shape_area": 949.9, "bbox": [513978.92, 4514721.409, 514024.28, 4514759.643]}, {"subregid": "AC_PED_SR_2", "zona": "aree solo pedonali (sagrato, piazza)", "livello": "non in sottopasso", "fondo": "pavimentato", "sede": "a raso", "classid": "AC_PED_4072", "posizione": "non in sede stradale", "shape_leng": 192.24, "shape_area": 1168.61, "bbox": [513836.942, 4514973.442, 513878.08, 4515043.388]}, {"subregid": "AC_PED_SR_3", "zona": "aree solo pedonali (sagrato, 
+  - `dbu:dbgt_10k_22_v05_02_edificio_ingombro_suolo` — DBGT10K_22_v05 - 02 Edificio Ingombro Suolo
+    - campi: classid, monumental, stato, tipologia, uso, nome, shape_leng, shape_area, wkb_geometry, dbgt_10k_22_v05_02_edificio_ingombro_suolo
+    - esempio: [{"classid": "EDIFC_280029", "monumental": 0, "stato": "costruito", "tipologia": "chiesa", "uso": "luogo di culto", "nome": "CHIESA DI SAN MICHELE DI SALVENERO", "shape_leng": 103.83, "shape_area": 296.12, "bbox": [475920.446, 4500857.06, 475946.7, 4500879.094]}, {"classid": "EDIFC_280125", "monumental": 0, "stato": "costruito", "tipologia": "capannone", "uso": "stabilimento industriale", "nome": "AGENZIA REGIONALE RICERCA AGRICOLTURA", "shape_leng": 190.74, "shape_area": 897.1, "bbox": [446445.589, 4502629.56, 446502.943, 4502663.598]}, {"classid": "EDIFC_280000", "monumental": 0, "stato": "costruito", "tipologia": "generica", "uso": "palestra", "nome": null, "shape_leng": 160.24, "shape_ar
+  - `dbu:dbgt_10k_22_v05_10_unita_insediativa` — DBGT10K_22_v05 - 10_unita_insediativa
+    - campi: classid, tipo, nome, shape_leng, shape_area, wkb_geometry, dbgt_10k_22_v05_10_unita_insediativa
+    - esempio: [{"classid": "PE_UINS_4117", "tipo": "campeggio", "nome": "CAMPING VILLAGE SARAGOSA", "shape_leng": 1279.62, "shape_area": 76701.41, "bbox": [505926.222, 4552719.471, 506317.998, 4552985.452]}, {"classid": "PE_UINS_4118", "tipo": "impianto sportivo", "nome": "CAMPO SPORTIVO COMUNALE", "shape_leng": 481.84, "shape_area": 13628.42, "bbox": [553257.493, 4525497.528, 553415.272, 4525674.039]}, {"classid": "PE_UINS_4119", "tipo": "impianto sportivo", "nome": "IMPIANTO SPORTIVO", "shape_leng": 471.09, "shape_area": 9956.6, "bbox": [515264.082, 4556788.079, 515398.556, 4556932.581]}]
+  - `dbu:graficovolo1998_sitfa` — Foto Aeree della fascia costiera 1998 - grafici di  volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo1998_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "5380", "strisciata": "003A", "bbox": [1442973.37999683, 4547915.05655522, 1448198.46866917, 4553008.2274014]}, {"idfeature": 2, "fotogramma": "5382", "strisciata": "003A", "bbox": [1441868.34481582, 4545797.11889788, 1447063.11878617, 4550794.62839732]}, {"idfeature": 3, "fotogramma": "5384", "strisciata": "003A", "bbox": [1440854.125, 4543475.22132278, 1445772.08018956, 4548705.56810027]}]
+  - `dbu:graficovolo1987_sitfa` — Foto aeree dei centri urbani 1987 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo1987_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": 501, "strisciata": "BURGOS_009", "bbox": [1499412.02, 4472828.5, 1500758.37, 4474065.8]}, {"idfeature": 2, "fotogramma": 500, "strisciata": "BURGOS_009", "bbox": [1499181.28, 4472474.29, 1500502.26, 4473682.17]}, {"idfeature": 3, "fotogramma": 498, "strisciata": "BURGOS_009", "bbox": [1498756.93, 4471884.17, 1500163.98, 4473220.05]}]
+  - `dbu:graficovolocosta1987_sitfa` — Foto aeree della fascia costiera 1987 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolocosta1987_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "8631", "strisciata": "300", "bbox": [1540967.9269495, 4556021.15697522, 1544453.92901267, 4559514.13496386]}, {"idfeature": 2, "fotogramma": "8633", "strisciata": "300", "bbox": [1541246.03258757, 4553367.79480608, 1544812.52780162, 4556947.91326814]}, {"idfeature": 3, "fotogramma": "8635", "strisciata": "300", "bbox": [1541190.2177719, 4550744.75794846, 1545308.61132465, 4554876.95301551]}]
+  - `dbu:graficovolo1995_sitfa` — Foto aeree della fascia costiera 1995 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo1995_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "9382", "strisciata": "001", "bbox": [1430922.59691178, 4534330.15555501, 1435257.80486515, 4538724.38848792]}, {"idfeature": 2, "fotogramma": "9384", "strisciata": "001", "bbox": [1430153.88973486, 4532749.40484179, 1434570.2896775, 4536935.95258138]}, {"idfeature": 3, "fotogramma": "9386", "strisciata": "001", "bbox": [1429131.73648635, 4530833.11052642, 1433667.38548552, 4535097.74043014]}]
+  - `dbu:graficovolo1999_sitfa` — Foto aeree della fascia costiera 1999 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo1999_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "1106", "strisciata": "001", "bbox": [1429363.46276224, 4534568.57508449, 1434636.22205367, 4539777.89557922]}, {"idfeature": 2, "fotogramma": "1108", "strisciata": "001", "bbox": [1431239.34187157, 4537329.28550508, 1436300.24976752, 4542476.87375906]}, {"idfeature": 3, "fotogramma": "1110", "strisciata": "001", "bbox": [1432995.84005288, 4539920.29339928, 1438166.72579098, 4545042.59146961]}]
+  - `dbu:graficovolo2001_sitfa` — Foto aeree della fascia costiera 2001 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo2001_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "4040", "strisciata": "001", "bbox": [1429490.8964262, 4534685.57861093, 1434935.43384752, 4540763.64832776]}, {"idfeature": 2, "fotogramma": "4042", "strisciata": "001", "bbox": [1431120.14796126, 4537095.21737446, 1436817.91431779, 4542690.22429611]}, {"idfeature": 3, "fotogramma": "4044", "strisciata": "001", "bbox": [1433038.60500758, 4539921.59851272, 1438357.58810816, 4545172.76315967]}]
+  - `dbu:graficovolo2002_sitfa` — Foto aeree della fascia costiera 2002 - grafici di volo
+    - campi: idfeature, fotogramma, strisciata, wkb_geometry, graficovolo2002_sitfa
+    - esempio: [{"idfeature": 1, "fotogramma": "3030", "strisciata": "001", "bbox": [1429187.24574679, 4534766.04368592, 1434694.34631079, 4540421.9848057]}, {"idfeature": 2, "fotogramma": "3032", "strisciata": "001", "bbox": [1430675.65130463, 4536849.81146689, 1436033.91131284, 4542356.91203089]}, {"idfeature": 3, "fotogramma": "3034", "strisciata": "001", "bbox": [1432015.21630668, 4538933.57924786, 1437224.63575911, 4544217.41897819]}]
+  - `dbu:strum_urb_20_01_2026_view` — Monitoraggio strumenti urbanistici comunali
+    - campi: ogc_fid, codice_istat, provincia, comune, superficie_ettari, ambito_costiero_ppr_cartografia, presenza_linea_di_costa, tipo_strumento_urbanistico_comunale_vigente, stato, verifica_di_coerenza_lr_7_2002_esito, verifica_di_coerenza_lr_7_2002_atto, buras, wkb_geometry, strum_urb_20_01_2026_view
+    - esempio: [{"ogc_fid": 3024, "codice_istat": "090003", "provincia": "Città metropolitana di Sassari", "comune": "ALGHERO", "superficie_ettari": "22525 ", "ambito_costiero_ppr_cartografia": "SI", "presenza_linea_di_costa": "SI", "tipo_strumento_urbanistico_comunale_vigente": "PRG", "stato": "Vigente", "verifica_di_coerenza_lr_7_2002_esito": "Coerente", "verifica_di_coerenza_lr_7_2002_atto": "", "buras": "16/11/1984", "bbox": [427042.556, 4482883.715, 450936.636, 4502825.672]}, {"ogc_fid": 3067, "codice_istat": "090015", "provincia": "Città metropolitana di Sassari", "comune": "BORUTTA", "superficie_ettari": "473 ", "ambito_costiero_ppr_cartografia": "", "presenza_linea_di_costa": "", "tipo_strumento_ur
+  - `dbu:ambitipaesaggio` — PPR06 - Ambiti di paesaggio
+    - campi: nome, codice, poligono, ambitipaesaggio
+    - esempio: [{"nome": "16 Gallura costiera nord-occidentale", "codice": "16", "bbox": [1488189, 4530215.145, 1519145.944, 4558529.098]}, {"nome": "17 Gallura costiera nord-orientale", "codice": "17", "bbox": [1511386.5, 4532545.38, 1551276.625, 4573602.5]}, {"nome": "18 Golfo di Olbia", "codice": "18", "bbox": [1530823.216, 4509074.201, 1565682.685, 4546338.039]}]
+  - `dbu:ambitipaesaggiostampa` — PPR06 - Ambiti di paesaggio - Limiti d'ambito
+    - campi: linea, ambitipaesaggiostampa
+    - esempio: [{"bbox": [1483086.934, 4303232.213, 1487896.7377, 4321234.5]}, {"bbox": [1449890.1805, 4346533, 1449903.375, 4346533.9998]}, {"bbox": [1449890.1805, 4346533, 1449903.375, 4346533.9998]}]
+  - `dbu:componentiambientali` — PPR06 - Componenti di paesaggio a valenza ambientale
+    - campi: idfeature, tipocpcod, tipocpdesc, poligono, componentiambientali
+    - esempio: [{"idfeature": 2, "tipocpcod": "3a", "tipocpdesc": "Colture arboree specializzate", "bbox": [1497967.5443, 4317903.6827, 1498344.5485, 4318237.5]}, {"idfeature": 4, "tipocpcod": "3a", "tipocpdesc": "Colture arboree specializzate", "bbox": [1463704.5982, 4317880.8073, 1463872.1875, 4318340.5285]}, {"idfeature": 7, "tipocpcod": "3a", "tipocpdesc": "Colture arboree specializzate", "bbox": [1466025.7239, 4318281.3173, 1466348.8016, 4318532.447]}]
+  - `dbu:edificatoctr` — PPR06 - Edificato CTR
+    - campi: note, poligono, edificatoctr
+    - esempio: [{"note": "EDIFICATO", "bbox": [1512786.1016, 4565837.9844, 1512803.3984, 4565850.7031]}, {"note": "EDIFICATO", "bbox": [1512102.3125, 4565823.4219, 1512124.7891, 4565842.3906]}, {"note": "EDIFICATO", "bbox": [1512770.946, 4565814.5972, 1512787.8248, 4565836.2294]}]
+  - `dbu:grandiareeindustriali` — PPR06 - Grandi Aree Industriali
+    - campi: tipoinsed, descrinsed, note, poligono, grandiareeindustriali
+    - esempio: [{"tipoinsed": "GR", "descrinsed": "NI SULCIS-IGLESIENTE AGGLOM. DI PORTOVESME", "note": null, "bbox": [1447097.5597, 4335626.4, 1450502.3303, 4340914.2092]}, {"tipoinsed": "GR", "descrinsed": "ASI DI CAGLIARI AREA INDUSTRIALE SARROCH", "note": null, "bbox": [1499444.0202, 4323442.0697, 1504444, 4328741.2202]}, {"tipoinsed": "GR", "descrinsed": "ASI SARDEGNA CENTRALE  AGGL. IND. SARCIDANO", "note": null, "bbox": [1510267.0101, 4402501.5, 1512558.3101, 4405007.1798]}]
+  - `dbu:parchinazionali` — Parchi Nazionali della Sardegna (dati indicativi)
+    - campi: idfeature, codice, toponimo, zona, wkb_geometry, parchinazionali
+    - esempio: [{"idfeature": 1, "codice": "EUAP0944", "toponimo": "BARBAGIA DI OLLOLAI, NUORESE, BARONIE, OGLIASTRA", "zona": "3", "bbox": [1528747.97676155, 4409178.80388372, 1562438.38136833, 4461418.81521922]}, {"idfeature": 2, "codice": "EUAP0944", "toponimo": "PUNTA PEDRA LONGA", "zona": "2", "bbox": [1559510.90569387, 4430728.01182302, 1560629.34473385, 4432285.75570394]}, {"idfeature": 3, "codice": "EUAP0944", "toponimo": "CAPO DI MONTE SANTU", "zona": "1", "bbox": [1559405.94395002, 4433862.53504859, 1562743.59580886, 4438953.27839952]}]
+  - `dbu:qualita_aria_agglom_cagliari` — Qualita dell'aria - Agglomerato di Cagliari
+    - campi: idfeature, nome, codistatco, codistatpr, codistatre, codcomune, wkb_geometry, qualita_aria_agglom_cagliari
+    - esempio: [{"idfeature": 357, "nome": "CAGLIARI", "codistatco": "092009", "codistatpr": "092", "codistatre": "20", "codcomune": "B354", "bbox": [1500946.625, 4334218.5, 1515742.375, 4348165.5]}, {"idfeature": 350, "nome": "QUARTU SANT'ELENA", "codistatco": "092051", "codistatpr": "092", "codistatre": "20", "codcomune": "H118", "bbox": [1513104.25, 4335018, 1534485.5, 4346103]}, {"idfeature": 349, "nome": "QUARTUCCIU", "codistatco": "092105", "codistatpr": "092", "codistatre": "20", "codcomune": "H119", "bbox": [1513377.625, 4343068, 1533314.25, 4348661]}]
+  - `dbu:rep2017_piv` — Repertorio beni 2017 - Proposte di Insussistenza vincolo
+    - campi: codice_bur, comune, denominazi, fonte, atto, tipologia, x, y, wkb_geometry, rep2017_piv
+    - esempio: [{"codice_bur": 1844, "comune": "AGLIENTU", "denominazi": "PORTO STORICO", "fonte": "COPIANIFICAZIONE", "atto": "VERBALE DEL 13.06.2016", "tipologia": "PORTO STORICO", "x": 1504800, "y": 4553170, "bbox": [1504800, 4553170, 1504800, 4553170]}, {"codice_bur": 3053, "comune": "AGLIENTU", "denominazi": "NURAGHE", "fonte": "COPIANIFICAZIONE", "atto": "VERBALE DEL 13.06.2016", "tipologia": "NURAGHE", "x": 1515110, "y": 4555569, "bbox": [1515110, 4555569, 1515110, 4555569]}, {"codice_bur": 7383, "comune": "AGLIENTU", "denominazi": "TONNARA CALA VIGNOLA", "fonte": "COPIANIFICAZIONE", "atto": "VERBALE DEL 13.06.2016", "tipologia": "TONNARA", "x": 1505374, "y": 4552854, "bbox": [1505374, 4552854, 1505
+  - `dbu:zoneallertaidrogeologica` — Zone di allerta identificate dalla Protezione civile - 2009
+    - campi: idfeature, zonaallert, wkb_geometry, zoneallertaidrogeologica
+    - esempio: [{"idfeature": 1, "zonaallert": "Campidano", "bbox": [1467063.624974, 4325878.999974, 1552615.249974, 4410619.999974]}, {"idfeature": 2, "zonaallert": "Flumendosa-Flumineddu", "bbox": [1509859.124974, 4333922.999974, 1570228.999974, 4496231.499974]}, {"idfeature": 3, "zonaallert": "Gallura", "bbox": [1488188.999974, 4470990.999974, 1564041.499974, 4573602.499974]}]
+  - `dbu:adeguamento_puc` — adeguamento_puc
+    - campi: comune_ist, nome, prov, buras, obbligato, costiero, del_adozio, del_approv, det_coeren, strumento_, stato_proc, note, adeguato, wkb_geometry, adeguamento_puc
+    - esempio: [{"comune_ist": "090003", "nome": "ALGHERO", "prov": "SS", "buras": null, "obbligato": "SI", "costiero": "NO", "del_adozio": null, "del_approv": null, "det_coeren": null, "strumento_": "PRG", "stato_proc": "da adottare", "note": null, "adeguato": "PARZ", "bbox": [427045.8181, 4482890.0791, 450936.6358, 4502825.6724]}, {"comune_ist": "090015", "nome": "BORUTTA", "prov": null, "buras": null, "obbligato": null, "costiero": null, "del_adozio": null, "del_approv": null, "det_coeren": null, "strumento_": null, "stato_proc": null, "note": null, "adeguato": "NO", "bbox": [477195.2493, 4483945.0084, 479529.2832, 4487938.244]}, {"comune_ist": "091062", "nome": "ORGOSOLO", "prov": null, "buras": null, 
+
+## veneto_idt2
+- livelli totali: 1075
+- livelli urbanistici candidati: 18
+  - `rv:ambito_calcari` — Ambiti Estrattivi PRAC - Calcari
+    - campi: id, nome, geom, ambito_calcari
+    - esempio: [{"id": 0, "nome": "VI"}, {"id": 0, "nome": "VR"}, {"id": 0, "nome": "BL"}]
+  - `rv:ambito_detriti` — Ambiti Estrattivi PRAC - Detriti
+    - campi: id, nome, geom, ambito_detriti
+    - esempio: [{"id": 0, "nome": "VI"}, {"id": 0, "nome": "VR"}, {"id": 0, "nome": "BL"}]
+  - `rv:ambito_ghiaia` — Ambiti Estrattivi PRAC - Ghiaia
+    - campi: id, stato, nome, geom, ambito_ghiaia
+    - esempio: [{"id": 0, "stato": "Ambito", "nome": "VR"}, {"id": 0, "stato": "Ambito", "nome": "TV"}, {"id": 0, "stato": "Ambito", "nome": "VI 1"}]
+  - `rv:pfvr_agg23_istituti` — Ambiti e riserve di caccia
+    - campi: fid, istituto, geom, pfvr_agg23_istituti
+    - esempio: [{"fid": 1, "istituto": "CA BL60"}, {"fid": 2, "istituto": "ATC VI02"}, {"fid": 3, "istituto": "ATC VI01"}]
+  - `rv:ambiti_10000_d` — ambiti_10000_d
+    - campi: geom, ambito, ambiti_10000_d
+    - esempio: [{"ambito": "Colli Berici"}, {"ambito": "Colli Euganei"}, {"ambito": "Delta del Po"}]
+  - `rv:ambiti_5000_d` — ambiti_5000_d
+    - campi: geom, ambito, ambiti_5000_d
+    - esempio: [{"ambito": "Colli Berici"}, {"ambito": "Colli Euganei"}, {"ambito": "Delta del Po"}]
+  - `rv:c1016301_ambiti_malghe_1983` — c1016301_Ambiti_Malghe_1983
+    - campi: provincia, comune, n_malga, id_igm83, u_mont, igm83_tav, id_db_83, sup_mq, geom, c1016301_ambiti_malghe_1983
+    - esempio: [{"provincia": "VR", "comune": "Erbezzo", "n_malga": "Spazzacamina", "id_igm83": "409", "u_mont": "CM della Lessinia", "igm83_tav": "CM_della Lessinia_foglio 101", "id_db_83": "49", "sup_mq": 1422505.46}, {"provincia": "VR", "comune": "Erbezzo", "n_malga": "Campedello", "id_igm83": "407", "u_mont": "CM della Lessinia", "igm83_tav": "CM_della Lessinia_foglio 101", "id_db_83": "47", "sup_mq": 219340.76}, {"provincia": "VR", "comune": "Erbezzo", "n_malga": "Dardo", "id_igm83": "408", "u_mont": "CM della Lessinia", "igm83_tav": "CM_della Lessinia_foglio 101", "id_db_83": "48", "sup_mq": 343588.77}]
+  - `rv:c1102031_ambiti1600m` — c1102031_ambiti1600m title
+    - campi: gridcode, geom, c1102031_ambiti1600m
+    - esempio: [{"gridcode": 1}, {"gridcode": 1}, {"gridcode": 1}]
+  - `rv:c1103015004_ambitiintnatambientale` — c1103015004_AmbitiIntNatAmbientale.shp
+    - campi: id, n_part, nome, geom, c1103015004_ambitiintnatambientale
+    - esempio: [{"id": 33, "n_part": 26, "nome": "Laguna di Caorle (Valle Vecchia)"}, {"id": 47, "n_part": 12, "nome": "Marmolada Ombretta"}, {"id": 49, "n_part": 9, "nome": "Monte Pelmo"}]
+  - `rv:c1103015005_ambitiintarcheologico` — c1103015005_AmbitiIntArcheologico.shp
+    - campi: id, n_part, nome, geom, c1103015005_ambitiintarcheologico
+    - esempio: [{"id": 4, "n_part": 5, "nome": "San Matteo al Castello"}, {"id": 7, "n_part": 2, "nome": "Le Motte"}, {"id": 1, "n_part": 7, "nome": "Antica strada d'Alemagna, Greola e Cavallera"}]
+  - `rv:c1103015103_ambitipianifcoord` — c1103015103_AmbitiPianifCoord.shp
+    - campi: id, descr, geom, c1103015103_ambitipianifcoord
+    - esempio: [{"id": 1, "descr": "valdobbiadene e valle del piave"}, {"id": 2, "descr": "pedemontana trevigiana"}, {"id": 3, "descr": "alta pianura veneta"}]
+  - `rv:c1103015224_coordtransfpianifhp` — c1103015224_CoordTransfPianif.hp
+    - campi: id, descr, geom, c1103015224_coordtransfpianifhp
+    - esempio: [{"id": 1, "descr": "coordinamento transfrontaliero"}]
+  - `rv:c1103015225_coordtransregpianif` — c1103015225_CoordTransRegPianif.shp
+    - campi: id, geom, c1103015225_coordtransregpianif
+    - esempio: [{"id": 1}, {"id": 2}, {"id": 3}]
+  - `rv:c1103015226_coordinterprovpianif` — c1103015226_CoordInterProvPianif.shp
+    - campi: id, geom, c1103015226_coordinterprovpianif
+    - esempio: [{"id": 6}, {"id": 12}, {"id": 13}]
+  - `rv:c1103015236_ambitiagrimontagna` — c1103015236_AmbitiAgriMontagna.shp
+    - campi: id, descr, geom, c1103015236_ambitiagrimontagna
+    - esempio: [{"id": 1, "descr": "baldo"}, {"id": 2, "descr": "lessinia"}, {"id": 3, "descr": "altopiano dei sette comuni"}]
+  - `rv:c1103015319_ambitipaesaggio` — c1103015319_AmbitiPaesaggio.shp
+    - campi: ambito, numero, superficie, geom, c1103015319_ambitipaesaggio
+    - esempio: [{"ambito": "ALTA MARCA TREVIGIANA", "numero": 5, "superficie": 74239.6472723}, {"ambito": "ALTA MONTAGNA BELLUNESE", "numero": 1, "superficie": 221334.859082}, {"ambito": "ALTA PIANURA VENETA", "numero": 6, "superficie": 135982.796889}]
+  - `rv:c1103015400_tessutourbanizzato` — c1103015400_TessutoUrbanizzato.shp
+    - campi: id, gsel_m11, legenda, shape_leng, shape_area, geom, c1103015400_tessutourbanizzato
+    - esempio: [{"id": 1, "gsel_m11": 11210, "legenda": "Mixed use, dense urban fabric (S.L 50%-80%)", "shape_leng": 1038.56609, "shape_area": 29537.89093}, {"id": 2, "gsel_m11": 11210, "legenda": "Mixed use, dense urban fabric (S.L 50%-80%)", "shape_leng": 657.67103, "shape_area": 18706.22332}, {"id": 3, "gsel_m11": 11210, "legenda": "Mixed use, dense urban fabric (S.L 50%-80%)", "shape_leng": 324.87262, "shape_area": 5108.93656}]
+  - `rv:zonizzazione_072026` — zonizzazione_072026
+    - campi: fid, cod_istat, sub_1, sub_2, sub_3, sub_4, attuazione, fonte, datatrasmi, id, geom, zonizzazione_072026
+    - esempio: [{"fid": 414125, "cod_istat": "029041", "sub_1": "61", "sub_2": "12", "sub_3": "02", "sub_4": "00", "attuazione": null, "fonte": "PI", "datatrasmi": "2025-07-03", "id": null}, {"fid": 414126, "cod_istat": "029041", "sub_1": "61", "sub_2": "12", "sub_3": "02", "sub_4": "00", "attuazione": null, "fonte": "PI", "datatrasmi": "2025-07-03", "id": null}, {"fid": 414127, "cod_istat": "029041", "sub_1": "61", "sub_2": "12", "sub_3": "02", "sub_4": "00", "attuazione": null, "fonte": "PI", "datatrasmi": "2025-07-03", "id": null}]
+
+## lombardia_geoportale
+- non raggiungibile: 404 Client Error: Not Found for url: https://www.cartografia.servizirl.it/arcgis2/services/territorio/PGT_TavolaPrevisioni/MapServer/WFSServer?request=GetCapabilities&service=WFS
+
+## lombardia_geoportale_alt
+- non raggiungibile: 404 Client Error: 404 for url: https://www.geoportale.regione.lombardia.it/geoserver/ows?service=WFS&request=GetCapabilities
+
+## emilia_romagna
+- livelli totali: 15
+- livelli urbanistici candidati: 0
+
+## emilia_romagna_prg
+- non raggiungibile: 401 Client Error: UNAUTHORIZED for url: https://servizigis.regione.emilia-romagna.it/wfs/prg?service=WFS&request=GetCapabilities
+
+## piemonte_csi
+- livelli totali: 0
+- livelli urbanistici candidati: 0
+
+## torino_prg
+- livelli totali: 0
+- livelli urbanistici candidati: 0
+
+## bolzano
+- non raggiungibile: 404 Client Error: 404 for url: https://geoservices1.civis.bz.it/geoserver/p_bz-Planning/ows?service=WFS&request=GetCapabilities
+
+## toscana
+- non raggiungibile: Opening and ending tag mismatch: br line 40 and div, line 41, column 7 (<string>, line 41)
+
+## liguria
+- livelli totali: 6580
+- livelli urbanistici candidati: 1286
+  - `M2489:L9615` — ACCORDO di PIANIFICAZIONE art. 57 l.r. n. 36/1997
+    - campi: COD_GRAD_TRASF_VAR, GRAD_TRASF_VAR, COD_CAT_FUNZ_VAR, CAT_FUNZ_VAR, VAR_PTCP, PTCP_VIG, PTCP_VAR, NOTE, GEOMETRY, ID, COD_COMUNE, COMUNE, COD_TIPO_PROCEDURA, PROCEDURA, NUM_PRATICA, ZONA, OGGETTO, ID_TIPO_ATTO, TIPO_ATTO, NUM_ATTO, DATA_ATTO, URL_ATTO, ID_ESITO, ESITO, COD_TIPO_PIANO, TIPO_PIANO, COD_PROC_URB, PROC_URB, AMBITO_VIG, COD_GRAD_TRASF_VIG, GRAD_TRASF_VIG, COD_CAT_FUNZ_VIG, CAT_FUNZ_VIG, AMBITO_VAR, L9615
+    - esempio: [{"COD_GRAD_TRASF_VAR": 4, "GRAD_TRASF_VAR": "IV", "COD_CAT_FUNZ_VAR": 4, "CAT_FUNZ_VAR": "PRODUTTIVA e DIREZIONALE", "VAR_PTCP": "NO", "PTCP_VIG": null, "PTCP_VAR": null, "NOTE": null, "ID": 74, "COD_COMUNE": "010025", "COMUNE": "GENOVA", "COD_TIPO_PROCEDURA": 3, "PROCEDURA": "Verifiche assoggettabilita'", "NUM_PRATICA": "121", "ZONA": "0", "OGGETTO": "Comune di Genova (GE). DCC n.34 11/04/2017. AdP fra Regione Liguria, Comune di Genova e Autorità di Sistema Portuale del Mar Ligure occidentale-Porto di Genova, ai sensi art.57 l.r. n.36/1997 e s.m.i., ai fini dell'adeguamento della strumentaz.  urbanistica regionale e comunale inerente l'Area di Intervento n.8 Cantieri Aeronautici del PTC-IP
+  - `M2489:L9613` — ACCORDO di PROGRAMMA art. 58 l.r. n. 36/1997
+    - campi: COD_GRAD_TRASF_VAR, GRAD_TRASF_VAR, COD_CAT_FUNZ_VAR, CAT_FUNZ_VAR, VAR_PTCP, PTCP_VIG, PTCP_VAR, NOTE, GEOMETRY, ID, COD_COMUNE, COMUNE, COD_TIPO_PROCEDURA, PROCEDURA, NUM_PRATICA, ZONA, OGGETTO, ID_TIPO_ATTO, TIPO_ATTO, NUM_ATTO, DATA_ATTO, URL_ATTO, ID_ESITO, ESITO, COD_TIPO_PIANO, TIPO_PIANO, COD_PROC_URB, PROC_URB, AMBITO_VIG, COD_GRAD_TRASF_VIG, GRAD_TRASF_VIG, COD_CAT_FUNZ_VIG, CAT_FUNZ_VIG, AMBITO_VAR, L9613
+    - esempio: [{"COD_GRAD_TRASF_VAR": 2, "GRAD_TRASF_VAR": "II", "COD_CAT_FUNZ_VAR": 2, "CAT_FUNZ_VAR": "TURISTICO - RICETTIVA", "VAR_PTCP": "NO", "PTCP_VIG": null, "PTCP_VAR": null, "NOTE": null, "ID": 124, "COD_COMUNE": "009006", "COMUNE": "ANDORA", "COD_TIPO_PROCEDURA": 3, "PROCEDURA": "Verifiche assoggettabilita'", "NUM_PRATICA": "239", "ZONA": "RU 15", "OGGETTO": "Comune di Andora (SV). Variante al PUC per il riassetto urbanistico delle aree ferroviarie del Ponente Ligure nell'ambito dell'Accordo di Programma per la \"Realizzazione di una Pista Ciclopedonale sul sedime della dismessa tratta Ferroviaria S.Lorenzo Al Mare - Andora\"", "ID_TIPO_ATTO": 1, "TIPO_ATTO": "Delibera", "NUM_ATTO": 411, "DATA_A
+  - `M2489:L9611` — ALIENAZIONE art. 29 l.r. n. 37/2011
+    - campi: COD_GRAD_TRASF_VAR, GRAD_TRASF_VAR, COD_CAT_FUNZ_VAR, CAT_FUNZ_VAR, VAR_PTCP, PTCP_VIG, PTCP_VAR, NOTE, GEOMETRY, ID, COD_COMUNE, COMUNE, COD_TIPO_PROCEDURA, PROCEDURA, NUM_PRATICA, ZONA, OGGETTO, ID_TIPO_ATTO, TIPO_ATTO, NUM_ATTO, DATA_ATTO, URL_ATTO, ID_ESITO, ESITO, COD_TIPO_PIANO, TIPO_PIANO, COD_PROC_URB, PROC_URB, AMBITO_VIG, COD_GRAD_TRASF_VIG, GRAD_TRASF_VIG, COD_CAT_FUNZ_VIG, CAT_FUNZ_VIG, AMBITO_VAR, L9611
+    - esempio: [{"COD_GRAD_TRASF_VAR": 2, "GRAD_TRASF_VAR": "II", "COD_CAT_FUNZ_VAR": 4, "CAT_FUNZ_VAR": "PRODUTTIVA e DIREZIONALE", "VAR_PTCP": "SI", "PTCP_VIG": "IS MA", "PTCP_VAR": "ID-MO A", "NOTE": null, "ID": 65, "COD_COMUNE": "010016", "COMUNE": "CICAGNA", "COD_TIPO_PROCEDURA": 3, "PROCEDURA": "Verifiche assoggettabilita'", "NUM_PRATICA": "147", "ZONA": "0", "OGGETTO": "Programma di alienazione e valorizzazione ex art. 29 della l.r. n. 37/2011 per l'area in loc. Quartaie in Comune di Cicagna (GE)", "ID_TIPO_ATTO": 1, "TIPO_ATTO": "Delibera", "NUM_ATTO": 531, "DATA_ATTO": "21/06/2019", "URL_ATTO": null, "ID_ESITO": 19, "ESITO": "no VAS con prescrizioni", "COD_TIPO_PIANO": 1, "TIPO_PIANO": "PdF", "COD
+  - `M2489:L9612` — APPROVAZIONE SUA e VARIANTI PARZIALI art. 81 l.r. n. 11/2015
+    - campi: COD_GRAD_TRASF_VAR, GRAD_TRASF_VAR, COD_CAT_FUNZ_VAR, CAT_FUNZ_VAR, VAR_PTCP, PTCP_VIG, PTCP_VAR, NOTE, GEOMETRY, ID, COD_COMUNE, COMUNE, COD_TIPO_PROCEDURA, PROCEDURA, NUM_PRATICA, ZONA, OGGETTO, ID_TIPO_ATTO, TIPO_ATTO, NUM_ATTO, DATA_ATTO, URL_ATTO, ID_ESITO, ESITO, COD_TIPO_PIANO, TIPO_PIANO, COD_PROC_URB, PROC_URB, AMBITO_VIG, COD_GRAD_TRASF_VIG, GRAD_TRASF_VIG, COD_CAT_FUNZ_VIG, CAT_FUNZ_VIG, AMBITO_VAR, L9612
+    - esempio: [{"COD_GRAD_TRASF_VAR": 3, "GRAD_TRASF_VAR": "III", "COD_CAT_FUNZ_VAR": 1, "CAT_FUNZ_VAR": "RESIDENZA", "VAR_PTCP": "NO", "PTCP_VIG": null, "PTCP_VAR": null, "NOTE": null, "ID": 48, "COD_COMUNE": "010013", "COMUNE": "CASTIGLIONE CHIAVARESE", "COD_TIPO_PROCEDURA": 3, "PROCEDURA": "Verifiche assoggettabilita'", "NUM_PRATICA": "155", "ZONA": "0", "OGGETTO": "Piano particolareggiato di iniziativa privata in variante contestuale alle zone C5 ed E1 del PRG ed alla zona IS - MA di PTCP per l'insediamento di nuova edilizia residenziale nella frazione di Campegli", "ID_TIPO_ATTO": 1, "TIPO_ATTO": "Delibera", "NUM_ATTO": 998, "DATA_ATTO": "29/11/2019", "URL_ATTO": null, "ID_ESITO": 19, "ESITO": "no VA
+  - `M2438:L9295` — ATO CENTRO-EST
+    - campi: CODICE_COMUNE, NOME_COMUNE, GEOMETRY, ID, ATO, L9295
+    - esempio: [{"CODICE_COMUNE": "010059", "NOME_COMUNE": "SESTRI LEVANTE", "ID": 1, "ATO": "CENTRO_EST"}, {"CODICE_COMUNE": "010037", "NOME_COMUNE": "MONEGLIA", "ID": 2, "ATO": "CENTRO_EST"}, {"CODICE_COMUNE": "010017", "NOME_COMUNE": "COGOLETO", "ID": 17, "ATO": "CENTRO_EST"}]
+  - `M2438:L9294` — ATO CENTRO-OVEST1
+    - campi: CODICE_COMUNE, NOME_COMUNE, GEOMETRY, ID, ATO, L9294
+    - esempio: [{"CODICE_COMUNE": "009033", "NOME_COMUNE": "LAIGUEGLIA", "ID": 166, "ATO": "CENTRO_OVEST1"}, {"CODICE_COMUNE": "009001", "NOME_COMUNE": "ALASSIO", "ID": 167, "ATO": "CENTRO_OVEST1"}, {"CODICE_COMUNE": "009019", "NOME_COMUNE": "CASANOVA LERRONE", "ID": 170, "ATO": "CENTRO_OVEST1"}]
+  - `M2438:L9293` — ATO CENTRO-OVEST2
+    - campi: CODICE_COMUNE, NOME_COMUNE, GEOMETRY, ID, ATO, L9293
+    - esempio: [{"CODICE_COMUNE": "009009", "NOME_COMUNE": "BARDINETO", "ID": 193, "ATO": "CENTRO_OVEST2"}, {"CODICE_COMUNE": "009017", "NOME_COMUNE": "CALIZZANO", "ID": 204, "ATO": "CENTRO_OVEST2"}, {"CODICE_COMUNE": "009037", "NOME_COMUNE": "MASSIMINO", "ID": 205, "ATO": "CENTRO_OVEST2"}]
+  - `M2438:L9296` — ATO EST
+    - campi: CODICE_COMUNE, NOME_COMUNE, GEOMETRY, ID, ATO, L9296
+    - esempio: [{"CODICE_COMUNE": "011014", "NOME_COMUNE": "FRAMURA", "ID": 3, "ATO": "EST"}, {"CODICE_COMUNE": "011005", "NOME_COMUNE": "BONASSOLA", "ID": 4, "ATO": "EST"}, {"CODICE_COMUNE": "011017", "NOME_COMUNE": "LEVANTO", "ID": 5, "ATO": "EST"}]
+  - `M2438:L9292` — ATO OVEST
+    - campi: CODICE_COMUNE, NOME_COMUNE, GEOMETRY, ID, ATO, L9292
+    - esempio: [{"CODICE_COMUNE": "008065", "NOME_COMUNE": "VENTIMIGLIA", "ID": 15, "ATO": "OVEST"}, {"CODICE_COMUNE": "008038", "NOME_COMUNE": "OLIVETTA SAN MICHELE", "ID": 16, "ATO": "OVEST"}, {"CODICE_COMUNE": "008055", "NOME_COMUNE": "SANREMO", "ID": 18, "ATO": "OVEST"}]
+  - `M2052:L6903` — Affioramento naturale dell'acqua
+    - campi: ogr_fid, id1, classid, af_acq_cap, descr_af_acq_cap, af_acq_ter, descr_af_acq_ter, af_acq_ty, descr_af_acq_ty, inizio_val, fine_val, wkb_geometry, L6903
+    - esempio: [{"ogr_fid": 1, "id1": 361, "classid": "233101_2064323", "af_acq_cap": 0, "descr_af_acq_cap": "NO", "af_acq_ter": 0, "descr_af_acq_ter": "NO", "af_acq_ty": "01", "descr_af_acq_ty": "sorgente", "inizio_val": 20181119, "fine_val": null}, {"ogr_fid": 2, "id1": 362, "classid": "232114_2064631", "af_acq_cap": 0, "descr_af_acq_cap": "NO", "af_acq_ter": 0, "descr_af_acq_ter": "NO", "af_acq_ty": "01", "descr_af_acq_ty": "sorgente", "inizio_val": 20181119, "fine_val": null}, {"ogr_fid": 3, "id1": 363, "classid": "232114_2064632", "af_acq_cap": 0, "descr_af_acq_cap": "NO", "af_acq_ter": 0, "descr_af_acq_ter": "NO", "af_acq_ty": "01", "descr_af_acq_ty": "sorgente", "inizio_val": 20181119, "fine_val": n
+  - `M2102:L7100` — Altre aree naturali vegetate
+    - campi: ID, COD_USO, COD_TIPO, TIPO, NOTE, NORMA, FONTE, GEOMETRY, L7100
+    - esempio: [{"ID": 45585, "COD_USO": "131", "COD_TIPO": 4, "TIPO": "ALTRE AREE NATURALI VEGETATE", "NOTE": null, "NORMA": null, "FONTE": null}, {"ID": 45673, "COD_USO": "131", "COD_TIPO": 4, "TIPO": "ALTRE AREE NATURALI VEGETATE", "NOTE": null, "NORMA": null, "FONTE": null}, {"ID": 45866, "COD_USO": "131", "COD_TIPO": 4, "TIPO": "ALTRE AREE NATURALI VEGETATE", "NOTE": null, "NORMA": null, "FONTE": null}]
+  - `M2052:L7959` — Altro trasporto
+    - campi: ogr_fid, id1, classid, el_fne_sta, descr_el_fne_sta, el_fne_ty, descr_el_fne_ty, inizio_val, fine_val, wkb_geometry, L7959
+    - esempio: [{"ogr_fid": 1, "id1": 62, "classid": "231032_0103011", "el_fne_sta": "01", "descr_el_fne_sta": "in esercizio", "el_fne_ty": "05", "descr_el_fne_ty": "funivia", "inizio_val": 20220801, "fine_val": null}, {"ogr_fid": 2, "id1": 81, "classid": "231043_0103011", "el_fne_sta": "01", "descr_el_fne_sta": "in esercizio", "el_fne_ty": "05", "descr_el_fne_ty": "funivia", "inizio_val": 20210924, "fine_val": null}, {"ogr_fid": 3, "id1": 82, "classid": "231043_0103012", "el_fne_sta": "01", "descr_el_fne_sta": "in esercizio", "el_fne_ty": "05", "descr_el_fne_ty": "funivia", "inizio_val": 20210924, "fine_val": null}]
+  - `M2052:L6920` — Alveo artificiale
+    - campi: ogr_fid, id1, subregid, alveo_a_aq, descr_alveo_a_aq, alveo_a_se, descr_alveo_a_se, inizio_val, fine_val, wkb_geometry, L6920
+    - esempio: [{"ogr_fid": 1, "id1": 168, "subregid": "195161_1148442", "alveo_a_aq": "01", "descr_alveo_a_aq": "acque interne", "alveo_a_se": "01", "descr_alveo_a_se": "incisa", "inizio_val": 20231211, "fine_val": null}, {"ogr_fid": 2, "id1": 167, "subregid": "195161_1148449", "alveo_a_aq": "01", "descr_alveo_a_aq": "acque interne", "alveo_a_se": "01", "descr_alveo_a_se": "incisa", "inizio_val": 20231211, "fine_val": null}, {"ogr_fid": 3, "id1": 166, "subregid": "195161_1148446", "alveo_a_aq": "01", "descr_alveo_a_aq": "acque interne", "alveo_a_se": "01", "descr_alveo_a_se": "incisa", "inizio_val": 20231211, "fine_val": null}]
+  - `M2052:L6919` — Alveo naturale
+    - campi: ogr_fid, id1, subregid, alveo_aqty, descr_alveo_aqty, alveo_reg, descr_alveo_reg, inizio_val, fine_val, wkb_geometry, L6919
+    - esempio: [{"ogr_fid": 1, "id1": 3652, "subregid": "214013_1149321", "alveo_aqty": "01", "descr_alveo_aqty": "acque interne", "alveo_reg": "02", "descr_alveo_reg": "torrentizio", "inizio_val": 20231211, "fine_val": null}, {"ogr_fid": 2, "id1": 3651, "subregid": "214013_1149320", "alveo_aqty": "01", "descr_alveo_aqty": "acque interne", "alveo_reg": "02", "descr_alveo_reg": "torrentizio", "inizio_val": 20231211, "fine_val": null}, {"ogr_fid": 3, "id1": 3650, "subregid": "214013_1149319", "alveo_aqty": "01", "descr_alveo_aqty": "acque interne", "alveo_reg": "02", "descr_alveo_reg": "torrentizio", "inizio_val": 20231211, "fine_val": null}]
+  - `M2098:L7077` — Ambiti
+    - campi: ID, NUM_AMB, DENOM_AMB, GEOMETRY, NOTE, NORMA, L7077
+    - esempio: [{"ID": 1, "NUM_AMB": 2, "DENOM_AMB": "Alpi Liguri", "NOTE": null, "NORMA": "02.pdf"}, {"ID": 2, "NUM_AMB": 5, "DENOM_AMB": "Appennino Ligure di Ponente", "NOTE": null, "NORMA": "05.pdf"}, {"ID": 8, "NUM_AMB": 9, "DENOM_AMB": "Appennino Ligure di Levante", "NOTE": null, "NORMA": "09.pdf"}]
+  - `M1089:L2746` — Ambiti
+    - campi: NUM_PROGR, COD_AD, DESCR_COD_AD, TIPO, CATEGORIA, SUB_CATEG, COMPONENTE, COD_PTCP, ETICHETTE, GEOMETRY, L2746
+    - esempio: [{"NUM_PROGR": 1, "COD_AD": "3", "DESCR_COD_AD": "BASSA ACQUASANTA", "TIPO": "A", "CATEGORIA": "CR", "SUB_CATEG": null, "COMPONENTE": null, "COD_PTCP": null, "ETICHETTE": null}, {"NUM_PROGR": 2, "COD_AD": "1", "DESCR_COD_AD": "FONDO CROSA", "TIPO": "A", "CATEGORIA": "CR", "SUB_CATEG": null, "COMPONENTE": null, "COD_PTCP": null, "ETICHETTE": null}, {"NUM_PROGR": 3, "COD_AD": "2", "DESCR_COD_AD": "FERRIERA", "TIPO": "A", "CATEGORIA": "CR", "SUB_CATEG": null, "COMPONENTE": null, "COD_PTCP": null, "ETICHETTE": null}]
+  - `M2478:L9443` — Ambiti
+    - campi: ID, SIGLA, DESCRIZION, RIF_NORMAT, DATA_APPRO, VARIANTE, AREA, NOTE, GEOMETRY, ID1, L9443
+    - esempio: [{"ID": 299, "SIGLA": "A-PA1", "DESCRIZION": "Aree di produzione agricola di tipo tradizionale", "RIF_NORMAT": "Art.4.html - Art.27.html - Art.28.html - Art.29.html - Art.30.html - Art.33.html - Art.34.html - Art.35.html - Art.36.html - Art.37.html - Art.38.html - Art.39.html - Art.40.html - Art.46.html", "DATA_APPRO": "30/03/2011", "VARIANTE": null, "AREA": 7721.19599801, "NOTE": null, "ID1": 1}, {"ID": 1, "SIGLA": "A-PA2", "DESCRIZION": "Aree di produzione agricola di tipo tradizionale", "RIF_NORMAT": "Art.4.html - Art.27.html - Art.28.html - Art.29.html - Art.30.html - Art.33.html - Art.34.html - Art.35.html - Art.36.html - Art.37.html - Art.38.html - Art.39.html - Art.40.html - Art.46.ht
+  - `M1046:L2619` — Ambiti Agricoli
+    - campi: NUM_PROGR, COD_AD, DESCR_COD_AD, TIPO, CATEGORIA, SUB_CATEG, COMPONENTE, COD_PTCP, ETICHETTE, GEOMETRY, L2619
+    - esempio: [{"NUM_PROGR": 18, "COD_AD": "Ep1", "DESCR_COD_AD": "aree di presidio ambientale debolmente insediabili", "TIPO": "A", "CATEGORIA": null, "SUB_CATEG": null, "COMPONENTE": null, "COD_PTCP": null, "ETICHETTE": null}, {"NUM_PROGR": 19, "COD_AD": "En", "DESCR_COD_AD": "aree boscate", "TIPO": "A", "CATEGORIA": null, "SUB_CATEG": null, "COMPONENTE": null, "COD_PTCP": null, "ETICHETTE": null}, {"NUM_PROGR": 20, "COD_AD": "Ep", "DESCR_COD_AD": "aree di presidio ambientale ad insediabilità aggiunta nulla", "TIPO": "A", "CATEGORIA": null, "SUB_CATEG": null, "COMPONENTE": null, "COD_PTCP": null, "ETICHETTE": null}]
+  - `M419:L675` — Ambiti Amministrativi
+    - campi: ogr_fid, id, origine, codice_istat, nome, codice_istat_prov, codice_istat_reg, codice_cm, tipo_area, wkb_geometry, L675
+    - esempio: [{"ogr_fid": 90, "id": 9024, "origine": "1", "codice_istat": "07009064", "nome": "VADO LIGURE                             ", "codice_istat_prov": "009", "codice_istat_reg": "07", "codice_cm": "07", "tipo_area": "1"}, {"ogr_fid": 98, "id": 9824, "origine": "1", "codice_istat": "07011022", "nome": "PORTOVENERE", "codice_istat_prov": "011", "codice_istat_reg": "07", "codice_cm": null, "tipo_area": "3"}, {"ogr_fid": 101, "id": 10124, "origine": "1", "codice_istat": "07011015", "nome": "LA SPEZIA", "codice_istat_prov": "011", "codice_istat_reg": "07", "codice_cm": null, "tipo_area": "1"}]
+  - `M628:L1083` — Ambiti Amministrativi sc. 1:10000
+    - campi: ogr_fid, id, origine, codice_istat, nome, codice_istat_prov, codice_istat_reg, codice_cm, tipo_area, wkb_geometry, L1083
+    - esempio: [{"ogr_fid": 90, "id": 9024, "origine": "1", "codice_istat": "07009064", "nome": "VADO LIGURE                             ", "codice_istat_prov": "009", "codice_istat_reg": "07", "codice_cm": "07", "tipo_area": "1"}, {"ogr_fid": 98, "id": 9824, "origine": "1", "codice_istat": "07011022", "nome": "PORTOVENERE", "codice_istat_prov": "011", "codice_istat_reg": "07", "codice_cm": null, "tipo_area": "3"}, {"ogr_fid": 101, "id": 10124, "origine": "1", "codice_istat": "07011015", "nome": "LA SPEZIA", "codice_istat_prov": "011", "codice_istat_reg": "07", "codice_cm": null, "tipo_area": "1"}]
+  - `M2722:L10701` — Ambiti Normativi
+    - campi: ID, AMBITO, NOTE, STUDIO, ATTO_APPROV, GEOMETRY, INIZIO_VAL, FINE_VAL, DESCR_AMB, L10701
+    - esempio: [{"ID": 30, "AMBITO": "P2_0", "NOTE": null, "STUDIO": "Spezia (2021)", "ATTO_APPROV": "DDG n. 6183/2025", "INIZIO_VAL": 20250821, "FINE_VAL": null, "DESCR_AMB": null}, {"ID": 31, "AMBITO": "P2_0", "NOTE": null, "STUDIO": "Spezia (2021)", "ATTO_APPROV": "DDG n. 6183/2025", "INIZIO_VAL": 20250821, "FINE_VAL": null, "DESCR_AMB": null}, {"ID": 32, "AMBITO": "P2_0", "NOTE": null, "STUDIO": "Spezia (2021)", "ATTO_APPROV": "DDG n. 6183/2025", "INIZIO_VAL": 20250821, "FINE_VAL": null, "DESCR_AMB": null}]
+  - `M2677:L10530` — Ambiti Normativi
+    - campi: ogr_fid, id, ambito, note, studio, atto_approv, inizio_val, fine_val, descr_amb, wkb_geometry, L10530
+    - esempio: [{"ogr_fid": 1, "id": 30, "ambito": "P2_0", "note": null, "studio": "Spezia (2021)", "atto_approv": "DDG n. 6183/2025", "inizio_val": 20250821, "fine_val": null, "descr_amb": null}, {"ogr_fid": 2, "id": 31, "ambito": "P2_0", "note": null, "studio": "Spezia (2021)", "atto_approv": "DDG n. 6183/2025", "inizio_val": 20250821, "fine_val": null, "descr_amb": null}, {"ogr_fid": 3, "id": 32, "ambito": "P2_0", "note": null, "studio": "Spezia (2021)", "atto_approv": "DDG n. 6183/2025", "inizio_val": 20250821, "fine_val": null, "descr_amb": null}]
+  - `M1268:L3337` — Ambiti Scolastici
+    - campi: ogr_fid, provincia, ambito, associazioni_comuni, id, wkb_geometry, L3337
+    - esempio: [{"ogr_fid": 1, "provincia": "LA SPEZIA", "ambito": "II VAL DI MAGRA", "associazioni_comuni": "ARCOLA-AMEGLIA-CASTELNUOVO-ORTONOVO-SANTO STEFANO-SARZANA-VEZZANO", "id": 1}, {"ogr_fid": 2, "provincia": "LA SPEZIA", "ambito": "III VAL DI VARA", "associazioni_comuni": "BEVERINO-BOLANO-BORGHETTO-BRUGNATO-CALICE-CARRO-CARRODANO-FOLLO-MAISSANA-PIGNONE-RICCO' DEL GOLFO-ROCCHETTA-SESTA GODANO-VARESE LIGURE-ZIGNAGO", "id": 2}, {"ogr_fid": 24, "provincia": "SAVONA", "ambito": "IV SAVONESE", "associazioni_comuni": "Albissola Marina-Albisola Superiore-Bergeggi-Celle Ligure-Giusvalla-Mioglia-Noli-Pontinvrea-Quiliano-Sassello-Savona-Spotorno-Stella-Urbe-Vado Ligure-Varazze-Vezzi Portio", "id": 25}]
+  - `M1210:L3072` — Ambiti del PTCP
+    - campi: MAPID, NUM_AMB, DESCRIZIONE, GDO_GEOM, MSLINK, RN_AI, RN_AV, RN_AG, L3072
+    - esempio: [{"MAPID": 66, "NUM_AMB": "10 ", "DESCRIZIONE": "VALLE DEL VALLECROSIA", "MSLINK": 10, "RN_AI": null, "RN_AV": null, "RN_AG": null}, {"MAPID": 66, "NUM_AMB": "11 ", "DESCRIZIONE": "SEBORGA", "MSLINK": 11, "RN_AI": null, "RN_AV": null, "RN_AG": null}, {"MAPID": 66, "NUM_AMB": "12 ", "DESCRIZIONE": "OSPEDALETTI", "MSLINK": 12, "RN_AI": null, "RN_AV": null, "RN_AG": null}]
+  - `M1461:L3717` — Ambiti del PTCP
+    - campi: ogr_fid, mapid, num_amb, descrizione, mslink, rn_ai, rn_av, rn_ag, wkb_geometry, L3717
+    - esempio: [{"ogr_fid": 1, "mapid": 66, "num_amb": "10 ", "descrizione": "VALLE DEL VALLECROSIA", "mslink": 10, "rn_ai": null, "rn_av": null, "rn_ag": null}, {"ogr_fid": 2, "mapid": 66, "num_amb": "11 ", "descrizione": "SEBORGA", "mslink": 11, "rn_ai": null, "rn_av": null, "rn_ag": null}, {"ogr_fid": 3, "mapid": 66, "num_amb": "12 ", "descrizione": "OSPEDALETTI", "mslink": 12, "rn_ai": null, "rn_av": null, "rn_ag": null}]
+  - `M1209:L3066` — Ambiti del PTCP
+    - campi: ogr_fid, mapid, num_amb, descrizione, mslink, rn_ai, rn_av, rn_ag, wkb_geometry, L3066
+    - esempio: [{"ogr_fid": 1, "mapid": 66, "num_amb": "10 ", "descrizione": "VALLE DEL VALLECROSIA", "mslink": 10, "rn_ai": null, "rn_av": null, "rn_ag": null}, {"ogr_fid": 2, "mapid": 66, "num_amb": "11 ", "descrizione": "SEBORGA", "mslink": 11, "rn_ai": null, "rn_av": null, "rn_ag": null}, {"ogr_fid": 3, "mapid": 66, "num_amb": "12 ", "descrizione": "OSPEDALETTI", "mslink": 12, "rn_ai": null, "rn_av": null, "rn_ag": null}]
+  - `M1208:L3061` — Ambiti del PTCP
+    - campi: ogr_fid, mapid, num_amb, descrizione, mslink, rn_ai, rn_av, rn_ag, wkb_geometry, L3061
+    - esempio: [{"ogr_fid": 1, "mapid": 66, "num_amb": "10 ", "descrizione": "VALLE DEL VALLECROSIA", "mslink": 10, "rn_ai": null, "rn_av": null, "rn_ag": null}, {"ogr_fid": 2, "mapid": 66, "num_amb": "11 ", "descrizione": "SEBORGA", "mslink": 11, "rn_ai": null, "rn_av": null, "rn_ag": null}, {"ogr_fid": 3, "mapid": 66, "num_amb": "12 ", "descrizione": "OSPEDALETTI", "mslink": 12, "rn_ai": null, "rn_av": null, "rn_ag": null}]
+  - `M29:L50` — Ambiti di Bacino idrografico
+    - campi: ogr_fid, num_amb, nome_amb, gmiprimarykey, wkb_geometry, L50
+    - esempio: [{"ogr_fid": 20, "num_amb": "20", "nome_amb": "La Spezia", "gmiprimarykey": 20}, {"ogr_fid": 10, "num_amb": "10", "nome_amb": "Pora", "gmiprimarykey": 10}, {"ogr_fid": 11, "num_amb": "11", "nome_amb": "Letimbro", "gmiprimarykey": 11}]
+  - `M2598:L10175` — Ambiti di conservazione
+    - campi: NUM_PROGR, COD_ISTAT, CATEGORIA, DESC_CAT, SUB_CATEG, DESC_SUB_CATEG, COD_AMB, DESC_COD_AMB, ARTICOLO, LINK_NORMA, ESTREMI_LEGGE, VIGENTE, GEOMETRY, L10175
+    - esempio: [{"NUM_PROGR": 13, "COD_ISTAT": "010050", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE", "DESC_COD_AMB": "Ambito di Conservazione del territorio edificato", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.C.C. n. 8/2017", "VIGENTE": "SI"}, {"NUM_PROGR": 14, "COD_ISTAT": "010050", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE", "DESC_COD_AMB": "Ambito di Conservazione del territorio edificato", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.C.C. n. 8/2017", "VIGENTE": "SI"}, {"NUM_PROGR": 15, "COD_ISTAT": "010050", 
+  - `M2597:L10164` — Ambiti di conservazione
+    - campi: NUM_PROGR, COD_ISTAT, CATEGORIA, DESC_CAT, SUB_CATEG, DESC_SUB_CATEG, COD_AMB, DESC_COD_AMB, ARTICOLO, LINK_NORMA, ESTREMI_LEGGE, VIGENTE, GEOMETRY, L10164
+    - esempio: [{"NUM_PROGR": 73, "COD_ISTAT": "010052", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE", "DESC_COD_AMB": "Ambito di Conservazione del territorio edificato", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.C.C. n. 3/2017", "VIGENTE": "SI"}, {"NUM_PROGR": 74, "COD_ISTAT": "010052", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE", "DESC_COD_AMB": "Ambito di Conservazione del territorio edificato", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.C.C. n. 3/2017", "VIGENTE": "SI"}, {"NUM_PROGR": 75, "COD_ISTAT": "010052", 
+  - `M2540:L9846` — Ambiti di conservazione
+    - campi: ID, COD_ISTAT, COD_AMB, AMBITO, COD_SUBAMBITO, SUB_AMBITO, COD_CAT, CATEGORIA, COD_TIPO, TIPO, GEOMETRY, L9846
+    - esempio: [{"ID": 1852, "COD_ISTAT": "011002", "COD_AMB": "CE-TIvp", "AMBITO": "CE-Tivp  AMBITO DI CONSERVAZIONE TESSUTI INSEDIATI DI VALORE PAESAGGISTICO/PANORAMICO", "COD_SUBAMBITO": "CE-TIvp-3", "SUB_AMBITO": "Tessuto di collegamento trai centri storici  di Arcola e Baccano", "COD_CAT": "CE", "CATEGORIA": "CONSERVAZIONE", "COD_TIPO": 4, "TIPO": "TERRITORI INSEDIATI DI VALORE PAESAGGISTICO E PANORAMICO"}, {"ID": 1853, "COD_ISTAT": "011002", "COD_AMB": "CE-TIvp", "AMBITO": "CE-Tivp  AMBITO DI CONSERVAZIONE TESSUTI INSEDIATI DI VALORE PAESAGGISTICO/PANORAMICO", "COD_SUBAMBITO": "CE-TIvp-1", "SUB_AMBITO": "Tessuto posto nell'area  di rispetto del centro storico di Arcola", "COD_CAT": "CE", "CATEGORIA":
+  - `M2531:L9811` — Ambiti di conservazione
+    - campi: NUM_PROGR, COD_ISTAT, CATEGORIA, DESC_CAT, SUB_CATEG, DESC_SUB_CATEG, COD_AMB, DESC_COD_AMB, ARTICOLO, LINK_NORMA, ESTREMI_LEGGE, GEOMETRY, L9811
+    - esempio: [{"NUM_PROGR": 4, "COD_ISTAT": "010022", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE", "DESC_COD_AMB": "Ambito di Conservazione del territorio edificato", "ARTICOLO": "ART.6, ART.23, ART.37", "LINK_NORMA": "ART_6_23_37.pdf", "ESTREMI_LEGGE": "D.C.C. n. 2/2017"}, {"NUM_PROGR": 5, "COD_ISTAT": "010022", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE", "DESC_COD_AMB": "Ambito di Conservazione del territorio edificato", "ARTICOLO": "ART.6, ART.23, ART.37", "LINK_NORMA": "ART_6_23_37.pdf", "ESTREMI_LEGGE": "D.C.C. n. 2/2017"}, {"NUM_PROGR": 6, "COD_ISTAT": "010022
+  - `M2551:L9904` — Ambiti di conservazione
+    - campi: NUM_PROGR, COD_ISTAT, CATEGORIA, SUB_CATEG, DESC_SUB_CATEG, COD_AMB, DESC_COD_AMB, ARTICOLO, LINK_NORMA, ESTREMI_LEGGE, VIGENTE, GEOMETRY, L9904
+    - esempio: [{"NUM_PROGR": 17, "COD_ISTAT": "010038", "CATEGORIA": "CE", "SUB_CATEG": null, "DESC_SUB_CATEG": "Conservazione", "COD_AMB": "AC-TE_01", "DESC_COD_AMB": "AC-TE_01 Ambito di Conservazione del territorio edificato (Capoluogo)", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.G.R. n. 404/2019", "VIGENTE": "SI"}, {"NUM_PROGR": 15, "COD_ISTAT": "010038", "CATEGORIA": "CE", "SUB_CATEG": null, "DESC_SUB_CATEG": "Conservazione", "COD_AMB": "AC-TE_01", "DESC_COD_AMB": "AC-TE_01 Ambito di Conservazione del territorio edificato (Capoluogo)", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.G.R. n. 404/2019", "VIGENTE": "SI"}, {"NUM_PROGR": 11, "COD_ISTAT": "0
+  - `M2585:L10077` — Ambiti di conservazione
+    - campi: NUM_PROGR, COD_ISTAT, CATEGORIA, DESC_CAT, SUB_CATEG, DESC_SUB_CATEG, COD_AMB, DESC_COD_AMB, ARTICOLO, LINK_NORMA, ESTREMI_LEGGE, VIGENTE, GEOMETRY, L10077
+    - esempio: [{"NUM_PROGR": 151, "COD_ISTAT": "010024", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE", "DESC_COD_AMB": "Ambito di Conservazione del territorio edificato", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.C.C. n. 3/2017", "VIGENTE": "SI"}, {"NUM_PROGR": 152, "COD_ISTAT": "010024", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE-p", "DESC_COD_AMB": "Ambito di Conservazione degli spazi aggregativi del territorio insediato", "ARTICOLO": "ART.38", "LINK_NORMA": "ART_38.pdf", "ESTREMI_LEGGE": "D.C.C. n. 3/2017", "VIGENTE": "SI"}, {"NUM_PROGR":
+  - `M2620:L10299` — Ambiti di conservazione
+    - campi: NUM_PROGR, COD_ISTAT, CATEGORIA, DESC_CAT, SUB_CATEG, DESC_SUB_CATEG, COD_AMB, DESC_COD_AMB, ARTICOLO, LINK_NORMA, ESTREMI_LEGGE, VIGENTE, GEOMETRY, L10299
+    - esempio: [{"NUM_PROGR": 41, "COD_ISTAT": "010026", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE", "DESC_COD_AMB": "Ambito di Conservazione del territorio edificato", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.C.C. n. 3/2017", "VIGENTE": "SI"}, {"NUM_PROGR": 42, "COD_ISTAT": "010026", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE", "DESC_COD_AMB": "Ambito di Conservazione del territorio edificato", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.C.C. n. 3/2017", "VIGENTE": "SI"}, {"NUM_PROGR": 43, "COD_ISTAT": "010026", 
+  - `M2633:L10370` — Ambiti di conservazione
+    - campi: NUM_PROGR, COD_ISTAT, CATEGORIA, DESC_CAT, SUB_CATEG, DESC_SUB_CATEG, COD_AMB, DESC_COD_AMB, ARTICOLO, LINK_NORMA, ESTREMI_LEGGE, VIGENTE, GEOMETRY, L10370
+    - esempio: [{"NUM_PROGR": 132, "COD_ISTAT": "010045", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE_01", "DESC_COD_AMB": "AC-TE_01 Ambito di Conservazione del territorio edificato (Albora)", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.G.R. n. 45/2019", "VIGENTE": "SI"}, {"NUM_PROGR": 124, "COD_ISTAT": "010045", "CATEGORIA": "CE", "DESC_CAT": "Conservazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AC-TE_01", "DESC_COD_AMB": "AC-TE_01 Ambito di Conservazione del territorio edificato (Albora)", "ARTICOLO": "ART.37", "LINK_NORMA": "ART_37.pdf", "ESTREMI_LEGGE": "D.G.R. n. 45/2019", "VIGENTE": "S
+  - `M2503:L9673` — Ambiti di rigenerazione - Bando FILSE
+    - campi: ID, COD_COM, COMUNE, COD_FILSE, COD_AMBITO, AMBITO, COD_AREA, AREA, PTR, SUG, STATO, TIPO, COND_PART, OBIETTIVI, SUP_AMB_MQ, SUP_AREA_MQ, SCHEDA, NOTE, GEOMETRY, L9673
+    - esempio: [{"ID": 155, "COD_COM": "008039", "COMUNE": "OSPEDALETTI", "COD_FILSE": null, "COD_AMBITO": "008039-001", "AMBITO": "AMBITO RIGENERAZIONE URBANA", "COD_AREA": "10 BBL", "AREA": "amb.10 BBL Byblos", "PTR": "Comune Costiero", "SUG": "PRG", "STATO": "Finanziato", "TIPO": "Bando FILSE", "COND_PART": "Art. 2 comma 1, lettera a), b), c), d)", "OBIETTIVI": "Art. 3 comma 1, lettera b), punto 1), 3)", "SUP_AMB_MQ": 93820, "SUP_AREA_MQ": 5090, "SCHEDA": null, "NOTE": null}, {"ID": 24, "COD_COM": "010034", "COMUNE": "MEZZANEGO", "COD_FILSE": null, "COD_AMBITO": "010034-001", "AMBITO": "AMBITO RIGENERAZIONE URBANA", "COD_AREA": "5", "AREA": "AMBITO 5 Borgonovo Ligure", "PTR": "Entroterra", "SUG": "RE_PF
+  - `M2503:L9674` — Ambiti di rigenerazione - Fuori bando FILSE
+    - campi: ID, COD_COM, COMUNE, COD_FILSE, COD_AMBITO, AMBITO, COD_AREA, AREA, PTR, SUG, STATO, TIPO, COND_PART, OBIETTIVI, SUP_AMB_MQ, SUP_AREA_MQ, SCHEDA, NOTE, GEOMETRY, L9674
+    - esempio: [{"ID": 81, "COD_COM": "011015", "COMUNE": "LA SPEZIA", "COD_FILSE": null, "COD_AMBITO": "011015-001", "AMBITO": "AMBITO RIGENERAZIONE URBANA DISTRETTO AC2", "COD_AREA": "AC2", "AREA": "AC2", "PTR": "Città", "SUG": "PUC", "STATO": "Vigente", "TIPO": "Fuori bando", "COND_PART": "Art. 2 comma 1, lettera a), b), c), d)", "OBIETTIVI": "Art. 3 comma 1, lettera a), lettera b), punto 1), 2), 3) 4), 6), 7), 8), 9), 10)", "SUP_AMB_MQ": 11810, "SUP_AREA_MQ": null, "SCHEDA": "011015-001.pdf", "NOTE": null}, {"ID": 82, "COD_COM": "011027", "COMUNE": "SARZANA", "COD_FILSE": null, "COD_AMBITO": "011027-001", "AMBITO": "AMBITO RIGENERAZIONE URBANA DISTRETTO MARINELLA", "COD_AREA": "UI.1.2", "AREA": "UI.1.2
+  - `M2598:L10176` — Ambiti di riqualificazione
+    - campi: NUM_PROGR, COD_ISTAT, CATEGORIA, DESC_CAT, SUB_CATEG, DESC_SUB_CATEG, COD_AMB, DESC_COD_AMB, ARTICOLO, LINK_NORMA, ESTREMI_LEGGE, VIGENTE, GEOMETRY, L10176
+    - esempio: [{"NUM_PROGR": 1, "COD_ISTAT": "010050", "CATEGORIA": "RQ", "DESC_CAT": "Riqualificazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AR-TE", "DESC_COD_AMB": "Ambito di Riqualificazione del territorio edificato", "ARTICOLO": "ART.39", "LINK_NORMA": "ART_39.pdf", "ESTREMI_LEGGE": "D.C.C. n. 8/2017", "VIGENTE": "SI"}, {"NUM_PROGR": 2, "COD_ISTAT": "010050", "CATEGORIA": "RQ", "DESC_CAT": "Riqualificazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AR-TE", "DESC_COD_AMB": "Ambito di Riqualificazione del territorio edificato", "ARTICOLO": "ART.39", "LINK_NORMA": "ART_39.pdf", "ESTREMI_LEGGE": "D.C.C. n. 8/2017", "VIGENTE": "SI"}, {"NUM_PROGR": 3, "COD_ISTAT": "
+  - `M2597:L10165` — Ambiti di riqualificazione
+    - campi: NUM_PROGR, COD_ISTAT, CATEGORIA, DESC_CAT, SUB_CATEG, DESC_SUB_CATEG, COD_AMB, DESC_COD_AMB, ARTICOLO, LINK_NORMA, ESTREMI_LEGGE, VIGENTE, GEOMETRY, L10165
+    - esempio: [{"NUM_PROGR": 19, "COD_ISTAT": "010052", "CATEGORIA": "RQ", "DESC_CAT": "Riqualificazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AR-FT-SN", "DESC_COD_AMB": "Ambito di Riqualificazione per la fruizione ludica legata alla valorizzazione di emergenze storico-archeologiche o naturalistiche e di manufatti dismessi", "ARTICOLO": "ART.44", "LINK_NORMA": "ART_44.pdf", "ESTREMI_LEGGE": "D.C.C. n. 3/2017", "VIGENTE": "SI"}, {"NUM_PROGR": 20, "COD_ISTAT": "010052", "CATEGORIA": "RQ", "DESC_CAT": "Riqualificazione", "SUB_CATEG": 1, "DESC_SUB_CATEG": "EDIFICATO", "COD_AMB": "AR-FT-SN", "DESC_COD_AMB": "Ambito di Riqualificazione per la fruizione ludica legata alla valorizzazione di
+
+## marche
+- non raggiungibile: HTTPSConnectionPool(host='wms.cartografia.marche.it', port=443): Max retries exceeded with url: /geoserver/ows?service=WFS&request=GetCapabilities (Caused by SSLError(SSLCertVerificationError(1, "[SSL
+
+## puglia
+- non raggiungibile: 400 Client Error: Bad Request for url: http://webapps.sit.puglia.it/arcgis/services/BaseMaps/DBPRG/MapServer/WFSServer?request=GetCapabilities&service=WFS
+

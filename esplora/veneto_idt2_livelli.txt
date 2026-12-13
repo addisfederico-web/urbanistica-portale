@@ -1,0 +1,1075 @@
+rv:20260225multipoint_parerepp_pubbl	 20260225multipoint_parerePP_pubbl
+rv:20260225multipoint_pareripia_pubbl	 20260225multipoint_pareriPIA_pubbl
+rv:area3_gbo	 Area3_GBO
+rv:b10_acquefeltrine_belluno	 B10_AcqueFeltrine_Belluno
+rv:b11_cismonfiorello_belluno	 B11_CismonFiorello_Belluno
+rv:b3_pescatorivalledelboite_belluno	 B3_PescatoriValledelBoite_Belluno
+rv:b4_centrocadore_belluno	 B4_CentroCadore_Belluno
+rv:b5_pescatoriagordino_belluno	 B5_PescatoriAgordino_Belluno
+rv:b6_maepiave_belluno	 B6_Mae-Piave_Belluno
+rv:b7_alpago_belluno	 B7_Alpago_Belluno
+rv:b8_piave_belluno	 B8_Piave_Belluno
+rv:comuni_accordi	 Comuni_Accordi
+rv:c11021240152_vefiumiv	 Corsi d'acqua interessati dal vincolo paesaggistico della Citt� Metropolitana di Venezia ai sensi del D.Lgs. 42/2004
+rv:dreamcarp_venezia	 DreamCarp_Venezia
+rv:galzignano_terme	 Galzignano_Terme
+rv:lafario_treviso	 LaFario_Treviso
+rv:oliveti_2009_prov	 Oliveti_2009
+rv:rifiuti_comuni_2015	 Rifiuti_Comuni_2015
+rv:rifiuti_comuni_2016	 Rifiuti_Comuni_2016
+rv:rifiuti_comuni_2018	 Rifiuti_Comuni_2018
+rv:rifiuti_comuni_2019	 Rifiuti_Comuni_2019
+rv:rifiuti_comuni_2020	 Rifiuti_Comuni_2020
+rv:unione_comuni	 Unione_Comuni
+rv:zona_extraurbana_11_2024	 Zona_ExtraUrbana_11_2024
+rv:zona_urbana_11_2024	 Zona_Urbana_11_2024
+rv:c11023040641_pianiga	 c11023040641_Pianiga
+rv:cave_attive_ott_2025	 cave_attive_ott_2025
+rv:c1103015189_rivieraberica	103015189_RivieraBerica.shp
+rv:c1103018013_ricognizionepaesaggivenetoperimetri	103018013_RicognizionePaesaggiVenetoPerimetri.shp
+rv:1929igm	1929igm title
+rv:1943raf	1943raf title
+rv:1945igm	1945igm title
+rv:1947igm	1947igm title
+rv:1949igm	1949igm title
+rv:1954gai	1954gai title
+rv:1957igm	1957igm title
+rv:1960igm	1960igm title
+rv:1961igm	1961igm title
+rv:1962igm	1962igm title
+rv:1967igm	1967igm title
+rv:1974montedison	1974montedison title
+rv:1975benedetti	1975benedetti title
+rv:1978reven	1978reven title
+rv:1980belluno	1980belluno title
+rv:1981reven	1981reven title
+rv:1981tombolo	1981tombolo title
+rv:1982montagna	1982montagna title
+rv:1982veneziabn	1982veneziabn title
+rv:1982veneziacol	1982veneziacol title
+rv:1983pd_ro	1983pd_ro
+rv:1983ve_tv	1983ve_tv
+rv:1983venezia	1983venezia title
+rv:1983verona	1983verona title
+rv:1987cs	1987cs title
+rv:1987cu	1987cu title
+rv:1987reven	1987reven title
+rv:1990reven	1990reven title
+rv:1991montagna	1991montagna title
+rv:1994padova	1994padova title
+rv:1994venezia	1994venezia title
+rv:1995bimpiave	1995bimpiave title
+rv:1997bassano	1997bassano title
+rv:1997comelico	1997comelico title
+rv:1997isolavi	1997isolavi title
+rv:1997padova	1997padova title
+rv:1997veronanord	1997veronanord title
+rv:1997veronasud	1997veronasud title
+rv:1998veronanord	1998veronanord title
+rv:1999cadore	1999cadore title
+rv:1999venetocent	1999venetocent title
+rv:1999venezia	1999venezia title
+rv:1999vicenza	1999vicenza title
+rv:2000montagna	2000montagna title
+rv:2000vicenzasud	2000vicenzasud title
+rv:2001arzignano	2001arzignano title
+rv:2001belluno	2001belluno title
+rv:2001bl_tv	2001bl_tv
+rv:2001vicenza	2001vicenza title
+rv:2003belluno	2003belluno title
+rv:2003treviso	2003treviso title
+rv:2004trevisonord	2004trevisonord title
+rv:2004trevisoovest	2004trevisoovest title
+rv:2004venezia	2004venezia title
+rv:2004veronaovest	2004veronaovest title
+rv:2004veronasud	2004veronasud title
+rv:2005chioggia	2005chioggia title
+rv:2005isolavi	2005isolavi title
+rv:2005mirano	2005mirano title
+rv:2005sandona	2005sandona title
+rv:2005venezia	2005venezia title
+rv:2006cortina_va	2006cortina_va
+rv:2006cortina_vb	2006cortina_vb
+rv:2006foceadige	2006foceadige title
+rv:2007comelico_va	2007comelico_va
+rv:2007comelico_vb	2007comelico_vb
+rv:2007padova	2007padova title
+rv:2007verona	2007verona title
+rv:2008deltapo_va	2008deltapo_va
+rv:2008deltapo_vb	2008deltapo_vb
+rv:2008padova	2008padova title
+rv:2008rovigo_va	2008rovigo_va
+rv:2008rovigo_vb	2008rovigo_vb
+rv:2008treviso	2008treviso title
+rv:2009cadore_va	2009cadore_va
+rv:2009cadore_vb	2009cadore_vb
+rv:2009deltapo	2009deltapo title
+rv:2009padovasud	2009padovasud title
+rv:2009passante	2009passante title
+rv:2009veronanord	2009veronanord title
+rv:2009vicenza	2009vicenza title
+rv:2010asiago	2010asiago title
+rv:2010cadore	2010cadore title
+rv:2010portogruaro	2010portogruaro title
+rv:2010venezia_va	2010venezia_va
+rv:2010venezia_vb	2010venezia_vb
+rv:2010veronaest	2010veronaest title
+rv:2010veronaovest	2010veronaovest title
+rv:2010vicenzasud	2010vicenzasud title
+rv:2012agordo_va	2012agordo_va
+rv:2012agordo_vb	2012agordo_vb
+rv:2012alpago	2012alpago title
+rv:2013asiago	2013asiago title
+rv:2017schio	2017schio
+rv:2018treviso	2018treviso
+rv:amtattive	AMT-ATTIVE
+rv:appv_verona	APPV_Verona
+rv:apsmeschio_treviso	APSMeschio_Treviso
+rv:apsvo_venezia	APSVO_Venezia
+rv:c01070740031_accessibilfor	Accessibilit� al bosco
+rv:acque_principali_sdp_01_v1	Acque principali
+rv:c11030140423_6aereoportipr	Aereoporti Principali
+rv:aestivum_copertura_forestale	Aestivum copertura forestale
+rv:aestivum_vocazionalita	Aestivum vocazionalit�
+rv:agnochiampo_vicenza	AgnoChiampo Vicenza
+rv:ambienti_compatibili_sdp_011	Ambienti_Compatibili_SDP_01_1
+rv:ambito_calcari	Ambiti Estrattivi PRAC - Calcari
+rv:ambito_detriti	Ambiti Estrattivi PRAC - Detriti
+rv:ambito_ghiaia	Ambiti Estrattivi PRAC - Ghiaia
+rv:pfvr_agg23_istituti	Ambiti e riserve di caccia
+rv:amo_doro_treviso	Amo_dOro_Treviso
+rv:anoplophora_glabripennis	Anoplophora glabripennis
+rv:architetture_novecento_11082023	Architetture del Novecento - allegati fotografici
+rv:c1103015332_architetturenovecento	Architetture del Novecento. PTRC 2020
+rv:area2_gbo	Area 2
+rv:area_riposo_biologico_aeroportove	Area Riposo Biologico Aeroporto VE
+rv:aree_sid_2025	Aree SID 2025
+rv:valichi	Aree a valenza ambientale
+rv:c1105351_pbfnobon	Aree con acque nel sottosuolo non inquinate
+rv:parchi_riserve_foreste	Aree di valenza ambientale
+rv:p0102021_areericovero	Aree ricovero
+rv:aree_autorizzabili_per_pesca_con_reti_fisse_sdp_01	Aree_Autorizzabili_per_Pesca_con_Reti_Fisse_SDP_01
+rv:aree_idonee_venericoltura_sdp_011	Aree_Idonee_Venericoltura_SDP_01.1
+rv:aree_nursery_venericoltura_sdp_011	Aree_Nursery_Venericoltura_SDP_01.1
+rv:aree_raccolta_banchi_naturali_sdp_01	Aree_Raccolta_Banchi_Naturali_SDP_01
+rv:aree_riposo_biologico_sdp_linea_01_v1	Aree_Riposo_Biologico_SDP_Linea
+rv:aree_riposo_biologico_sdp_poligono_00	Aree_Riposo_Biologico_SDP_Poligono_00
+rv:asticoleogra_vicenza	AsticoLeogra Vicenza
+rv:b12_lagocorlocismon_belluno	B12_LagoCorlo-Cismon_Belluno
+rv:b1_comelicoaltopiave_belluno	B1_Comelico-AltoPiave_Belluno
+rv:b2_pescatoribacinoansiei_belluno	B2_PescatoriBacinoAnsiei_Belluno
+rv:b9_piavecordevole_belluno	B9_Piave-Cordevole_Belluno
+rv:bacini_laminazione	Bacini_Laminazione
+rv:bacino_zonab_vicenza	Bacino_zonaB Vicenza
+rv:c0506121_ccs2012s	Banca dati della Carta della Copertura del Suolo aggiornamento 2012
+rv:c0506171_ccs2021	Banca dati della Carta della Copertura del Suolo aggiornamento 2021
+rv:bilancioni_sdp_linea_00	Bilancioni_SDP_Linea_00
+rv:bilancioni_sdp_poligono_00	Bilancioni_SDP_Poligono_00
+rv:bilancioni_sdp_punto_00	Bilancioni_SDP_Punto_00
+rv:c1013183_bivcas	Bivacchi e casere di montagna della Regione Veneto
+rv:borchii_copertura_forestale	Borchii copertura forestale
+rv:borchii_vocazionalita	Borchii vocazionalit�
+rv:bostrico_aree_prioritarie_accessibili	Bostrico aree prioritarie accessibili
+rv:bostrico_aree_prioritarie_non_accessibili	Bostrico aree prioritarie non accessibili
+rv:brumale_copertura_forestale	Brumale copertura forestale
+rv:brumale_vocazionalita	Brumale vocazionalit�
+rv:caf_verona	CAF_Verona
+rv:c11023040651_cmaggiore	CM
+rv:campi_gara_tipo_a_sdp_00	Campi_Gara_Tipo_A_SDP_00
+rv:campi_gara_tipo_b_sdp_011	Campi_Gara_Tipo_B_SDP_01.1
+rv:miniere_cantieri_2020	Cantieri minerari
+rv:carta_n_terreni_aca_sra_20	Carta Terreni
+rv:c0506141_ccs2015	Carta di Copertura del Suolo 2015
+rv:c1102241_rischioincendi	Carta rischio incendi boschivi
+rv:c1103015061_caselliautostradali	Caselli autostradali. PTRC 2020
+rv:ciclabili_adriatica_fondo_tracciato	Ciclabile Adriatica (fondo tracciato)
+rv:ciclabili_adriatica_tipologia	Ciclabile Adriatica (tipologia di pista)
+rv:ciclabili_claudia_augusta_fondo_tracciato	Ciclabile Claudia Augusta (fondo tracciato)
+rv:ciclabili_claudia_augusta_tipologia	Ciclabile Claudia Augusta (tipologia di pista)
+rv:ciclabili_eurovelo8_fondo_tracciato	Ciclabile Eurovelo 8 (fondo tracciato)
+rv:ciclabili_eurovelo8_tipologia	Ciclabile Eurovelo 8 (tipologia di pista)
+rv:ciclabili_monaco_venezia_fondo_tracciato	Ciclabile Monaco - Venezia (fondo tracciato)
+rv:ciclabili_monaco_venezia_tipologia	Ciclabile Monaco - Venezia (tipologia di pista)
+rv:ciclabili_treviso_ostiglia_fondo_tracciato	Ciclabile Treviso - Ostiglia (fondo tracciato)
+rv:ciclabili_treviso_ostiglia_tipologia	Ciclabile Treviso-Ostiglia (tipologia di pista)
+rv:cliclabili_vento_fondo_tracciato	Ciclabile Vento (fondo tracciato)
+rv:cliclabili_vento_tipologia	Ciclabile Vento (tipologia di pista)
+rv:ciclabili_veneto_completo	Ciclabili nel Veneto - livello provinciale
+rv:ciclabili_ciclovia_del_garda_fondo_tracciato	Ciclovia del Garda (fondo tracciato)
+rv:ciclabili_ciclovia_del_garda_tipologia	Ciclovia del Garda (tipologia di pista)
+rv:ciclabili_ciclovia_del_sole_fondo_tracciato	Ciclovia del Sole (fondo tracciato)
+rv:ciclabili_ciclovia_del_sole_tipologia	Ciclovia del Sole (tipologia di pista)
+rv:c0508011_classsismica	Classificazione sismica dei comuni della Regione del Veneto
+rv:c1102311_pcomuniusocivico	Comuni interessati dalla presenza di terre di uso civico
+rv:comuni_geometrie	Comuni_Geometrie
+rv:fipsas_padova	Concessioni pesca sportiva FIPSAS Padova
+rv:c11023040711_concordiasagittaria	ConcordiaSagittaria
+rv:c11030140992_9confiniprov	Confini Province
+rv:consiglibacino_rifiuti	ConsigliBacino_Rifiuti
+rv:consigliobacino_gestore	Consiglio di Bacino e Gestore del servizio
+rv:c11021240032_blfiumiv	Corsi d'acqua interessati dal vincolo paesaggistico della provincia di Belluno ai sensi del D.Lgs. 42/2004
+rv:c11021240092_rofiumiv	Corsi d'acqua interessati dal vincolo paesaggistico della provincia di Rovigo ai sensi del D.Lgs. 42/2004
+rv:c11021240212_vrfiumiv	Corsi d'acqua interessati dal vincolo paesaggistico della provincia di Verona  ai sensi del D.Lgs. 42/2004
+rv:c11021240182_vifiumiv	Corsi d'acqua interessati dal vincolo paesaggistico della provincia di Vicenza  ai sensi del D.Lgs. 42/2004
+rv:c11021240132_vefiuminv	Corsi d'acqua non interessati dal vincolo paesaggistico della Citt� Metropolitana di Venezia ai sensi del D.Lgs. 42/2004
+rv:c11021240072_rofiuminv	Corsi d'acqua non interessati dal vincolo paesaggistico della provincia di Rovigo ai sensi del D.Lgs. 42/2004
+rv:c11021240192_vrfiuminv	Corsi d'acqua non interessati dal vincolo paesaggistico della provincia di Verona ai sensi del D.Lgs. 42/2004
+rv:c11021240162_vifiuminv	Corsi d'acqua non interessati dal vincolo paesaggistico della provincia di Vicenza ai sensi del D.Lgs. 42/2004
+rv:c11021240142_vefiumipv	Corsi d'acqua parzialmente interessati dal vincolo paesaggistico della Citt� Metropolitana di Venezia ai sensi del D.Lgs. 42/2004
+rv:c11021240082_rofiumipv	Corsi d'acqua parzialmente interessati dal vincolo paesaggistico della provincia di Rovigo ai sensi del D.Lgs. 42/2004
+rv:c11021240202_vrfiumipv	Corsi d'acqua parzialmente interessati dal vincolo paesaggistico della provincia di Verona  ai sensi del D.Lgs. 42/2004
+rv:c11021240172_vifiumipv	Corsi d'acqua parzialmente interessati dal vincolo paesaggistico della provincia di Vicenza  ai sensi del D.Lgs. 42/2004
+rv:c11021900101_vodoc	Delimitazione del Patrimonio antico della Regola Grande dei Monti di Vodo di Cadore,  in Comune di Vodo di Cadore, Val di Zoldo e Valle di Cadore   (BL)
+rv:c11021940171_collesl_grande	Delimitazione del Patrimonio antico della Regola Grande, in Comune di Colle S. Lucia  (BL)
+rv:c11021940161_vodoc_staccata	Delimitazione del Patrimonio antico della Regola Staccata di Vodo di Cadore,  in Comune di Vodo di Cadore   (BL)
+rv:c11021940151_borca_cancia	Delimitazione del Patrimonio antico della Regola di Cancia, frazione di Borca di Cadore, in Comune di Vodo di Cadore (BL)
+rv:c11021940181_collesl_mezzo	Delimitazione del Patrimonio antico della Regola di Mezzo, in Comune di Colle S. Lucia  (BL)
+rv:c11021940191_selvac_pescul	Delimitazione del Patrimonio antico della Regola di Pescul, in Comune di Selva di Cadore   (BL)
+rv:c11021940191_collesl_posalz	Delimitazione del Patrimonio antico della Regola di Posalz, in Comune di Colle S. Lucia  (BL)
+rv:c11021940091_vigoc	Delimitazione del Patrimonio antico della Regola di Vigo, Laggio, Pini� e Peloso di Cadore nei Comuni di Vigo di C., Auronzo di C. e Lorenzago di Cadore   (BL)
+rv:c11021940141_fornoz	Delimitazione del Patrimonio antico delle Regole di Astragal e Bragarezza  in Comune di Val di Zoldo (BL) (ex Forno di Zoldo)
+rv:c11021940031_chiesa	Delimitazione del Patrimonio antico delle Regole di Montanes, Funes, Pedol, Fam. Munaro da Molini, Monte Salatis, Irrighe , Cruden e Fedarola,  Regola di Chies, in Comune di Chies d'Alpago (BL)
+rv:c11021940131_pievea	Delimitazione del Patrimonio antico delle Regole di Plois e Curago in Comune di Alpago (BL) , ex Comune di Pieve d'Alpago
+rv:diritti_esclusivi_comunecaorle	Diritti_esclusivi_ComuneCaorle
+rv:c0104131_distrettisan_10_19	Distretti del Servizio Sanitario Regionale
+rv:divieto_semine_sanitario_pfas_sdp_poligono_00	Divieto_Semine_Sanitario_PFAS_SDP_Poligono_00
+rv:EDIFC	EDIFC
+rv:edifici_veneto_feb2022	Edifici del Veneto
+rv:enalcaccia_padova	Enalcaccia Padova
+rv:_webgis_comuni_erwinia_20231124_3003	Erwinia_zone_cuscinetto
+rv:ciclabili_escursioni_regionali_fondo_tracciato	Escursioni regionali (fondo tracciato)
+rv:ciclabili_escursioni_regionali_tipologia	Escursioni regionali (tipologia di pista)
+rv:fipsas_rovigo	FIPSAS_Rovigo
+rv:fipsas_treviso	FIPSAS_Treviso
+rv:fipsas_venezia	FIPSAS_Venezia
+rv:fipsas_verona	FIPSAS_Verona
+rv:fipsas_vicenza	FIPSAS_Vicenza
+rv:zone_semina_adulto_fario_sdp_01_v1	Fario
+rv:federpesca_padova	Federpesca Padova
+rv:test_point_wgs84_conidenome	File di Test per Gestione Allegati
+rv:fd_veneto_2025	Flavescenza Dorata
+rv:frantoi	Franoti
+rv:gestori_confini	Gestori_confini
+rv:it3210002_ha_agg	IT3210002_ha_agg
+rv:it3210003_ha	IT3210003
+rv:it3210004_ha_agg	IT3210004_ha_agg
+rv:it3210006_ha_agg	IT3210006_ha_agg
+rv:it3210007_ha	IT3210007
+rv:it3210008_ha	IT3210008
+rv:it3210012_ha	IT3210012
+rv:it3210013_ha	IT3210013
+rv:it3210014_ha	IT3210014
+rv:it3210015_ha	IT3210015
+rv:it3210016_ha	IT3210016
+rv:it3210018_ha	IT3210018
+rv:it3210019_ha	IT3210019
+rv:it3210021_ha_agg	IT3210021_ha_agg
+rv:it3210039_ha	IT3210039
+rv:it3210040_ha_agg	IT3210040_ha_agg
+rv:it3210041_ha	IT3210041
+rv:it3210042_ha	IT3210042
+rv:it3210043_ha_agg	IT3210043_ha_agg
+rv:it3220002_ha	IT3220002
+rv:it3220005_ha	IT3220005
+rv:it3220007_ha	IT3220007
+rv:it3220008_ha	IT3220008
+rv:it3220013_ha	IT3220013
+rv:it3220036_ha	IT3220036
+rv:it3220037_ha_agg	IT3220037_ha_agg
+rv:it3220038_ha	IT3220038
+rv:it3220039_ha	IT3220039
+rv:it3220040_ha	IT3220040
+rv:it3230003_ha	IT3230003
+rv:it3230005_ha	IT3230005
+rv:it3230006_ha	IT3230006
+rv:it3230017_ha	IT3230017
+rv:it3230019_ha	IT3230019
+rv:it3230022_ha_agg	IT3230022_ha_agg
+rv:it3230025_ha	IT3230025
+rv:it3230026_ha	IT3230026
+rv:it3230027_ha	IT3230027
+rv:it3230031_ha	IT3230031
+rv:it3230032_ha	IT3230032
+rv:it3230035_ha	IT3230035
+rv:it3230042_ha	IT3230042
+rv:it3230043_ha	IT3230043
+rv:it3230044_ha	IT3230044
+rv:it3230045_ha	IT3230045
+rv:it3230047_ha	IT3230047
+rv:it3230060_ha	IT3230060
+rv:it3230063_ha	IT3230063
+rv:it3230067_ha	IT3230067
+rv:it3230068_ha	IT3230068
+rv:it3230071_ha	IT3230071
+rv:it3230077_ha	IT3230077
+rv:it3230078_ha	IT3230078
+rv:it3230080_ha	IT3230080
+rv:it3230081_ha	IT3230081
+rv:it3230083_ha	IT3230083
+rv:it3230084_ha	IT3230084
+rv:it3230085_ha	IT3230085
+rv:it3230086_ha	IT3230086
+rv:it3230087_ha	IT3230087
+rv:it3230088_ha	IT3230088
+rv:it3230089_ha	IT3230089
+rv:it3230090_ha	IT3230090
+rv:it3240002_ha_agg_2	IT3240002_ha_agg_2
+rv:it3240003_ha	IT3240003
+rv:it3240004_ha_agg	IT3240004_HA_agg
+rv:it3240005_ha	IT3240005
+rv:it3240006_ha	IT3240006
+rv:it3240008_ha	IT3240008
+rv:it3240011_ha	IT3240011
+rv:it3240012_ha	IT3240012
+rv:it3240013_ha	IT3240013
+rv:it3240014_ha	IT3240014
+rv:it3240015_ha	IT3240015
+rv:it3240016_ha	IT3240016
+rv:it3240017_ha	IT3240017
+rv:it3240019_ha	IT3240019
+rv:it3240023_ha	IT3240023
+rv:it3240024_ha	IT3240024
+rv:it3240025_ha	IT3240025
+rv:it3240026_ha	IT3240026
+rv:it3240028_ha	IT3240028
+rv:it3240029_ha	IT3240029
+rv:it3240030_ha	IT3240030
+rv:it3240031_ha	IT3240031
+rv:it3240032_ha	IT3240032
+rv:it3240033_ha	IT3240033
+rv:it3240034_ha	IT3240034
+rv:it3240035_ha	IT3240035
+rv:it3250003_ha	IT3250003
+rv:it3250006_ha	IT3250006
+rv:it3250008_ha	IT3250008
+rv:it3250010_ha	IT3250010
+rv:it3250012_ha	IT3250012
+rv:it3250013_ha	IT3250013
+rv:it3250016_ha	IT3250016
+rv:it3250017_ha	IT3250017
+rv:it3250021_ha	IT3250021
+rv:it3250022_ha	IT3250022
+rv:it3250023_ha	IT3250023_ha
+rv:it3250030_ha	IT3250030
+rv:it3250031_ha	IT3250031
+rv:it3250032_ha_agg	IT3250032_ha_agg
+rv:it3250033_ha	IT3250033
+rv:it3250034_ha	IT3250034
+rv:it3250040_ha	IT3250040
+rv:it3250041_ha	IT3250041
+rv:it3250042_ha	IT3250042
+rv:it3250043_ha	IT3250043
+rv:it3250044_ha	IT3250044
+rv:it3250045_ha	IT3250045
+rv:it3250046_ha	IT3250046
+rv:it3260001_ha	IT3260001
+rv:it3260017_ha	IT3260017
+rv:it3260018_ha	IT3260018
+rv:it3260020_ha	IT3260020
+rv:it3260021_ha	IT3260021
+rv:it3260022_ha	IT3260022
+rv:it3260023_ha	IT3260023
+rv:it3270003_ha	IT3270003
+rv:it3270004_ha	IT3270004
+rv:it3270005_ha	IT3270005
+rv:it3270006_ha	IT3270006
+rv:it3270007_ha	IT3270007
+rv:it3270017_ha_it3270023_ha	IT3270017_IT3270023
+rv:it3270022_ha	IT3270022
+rv:it3270024_ha	IT3270024
+rv:idrografia_zone_int_alieutico_prevalente_01	Idrografia_Zone_Int_Alieutico_Prevalente_01
+rv:impianti_fune	Impianti a fune - Tematismi derivati dalla Carta Tecnica Regionale
+rv:impianti_smaltimento_rifiuti	Impianti_smaltimento_rifiuti
+rv:fasce_idv_bl	Indice densita venatoria
+rv:interventi_ias	Interventi_IAS
+rv:ciclabili_itinerario_regionale_1_fondo_tracciato	Itinerario regionale 1 (fondo tracciato)
+rv:ciclabili_itinerario_regionale_1_tipologia	Itinerario regionale 1 (tipologia di pista)
+rv:ciclabili_itinerario_regionale_2_fondo_tracciato	Itinerario regionale 2 (fondo tracciato)
+rv:ciclabili_itinerario_regionale_2_tipologia	Itinerario regionale 2 (tipologia di pista)
+rv:ciclabili_itinerario_regionale_3_fondo_tracciato	Itinerario regionale 3 (fondo tracciato)
+rv:ciclabili_itinerario_regionale_3_tipologia	Itinerario regionale 3 (tipologia di pista)
+rv:ciclabili_itinerario_regionale_4_fondo_tracciato	Itinerario regionale 4 (fondo tracciato)
+rv:ciclabili_itinerario_regionale_4_tipologia	Itinerario regionale 4 (tipologia di pista)
+rv:lau_2024_deg_1_2	LAU. Citt�, piccole citt� e sobborghi.
+rv:lapiave_treviso	LaPiave_Treviso
+rv:lasorgente_padova	LaSorgente Padova
+rv:c1103015330_villepalladioperimetri	Le Ville del Palladio - Perimetri. PTRC 2020
+rv:c0104031_regione	Limite Amministrativo poligonale della Regione Veneto
+rv:linee_elettriche	Linee elettriche - Tematismi derivati dalla Carta Tecnica Regionale
+rv:c0501031_litologiareg_	Litologia
+rv:c1013043_locinfrastaero	Localizzazione delle aviosuperfici sul territorio regionale
+rv:macrosporum_copertura_forestale	Macrosporum copertura forestale
+rv:macrosporum_vocazionalita	Macrosporum vocazionalit�
+rv:magnatum_copertura_forestale	Magnatum copertura forestale
+rv:magnatum_vocazionalita	Magnatum vocazionalit�
+rv:boschi_da_seme_definitivo	Mappa boschi da seme
+rv:c0605121_boschi_da_seme	Mappa dei boschi da seme
+rv:regioni_di_provenienza	Mappatura delle Regioni di Provenienza
+rv:marcatrevigiana_treviso	MarcaTrevigiana_Treviso
+rv:mediopiave_treviso	MedioPiave_Treviso
+rv:melanosporum_copertura_forestale	Melanosporum copertura forestale
+rv:melanosporum_vocazionalita	Melanosporum vocazionalita
+rv:mesentericum_copertura_forestale	Mesentericum copertura forestale
+rv:mesentericum_vocazionalita	Mesentericum vocazionalit�
+rv:miniere_2020	Miniere - 2020
+rv:c0605111_bostrico_2021_v2	Monitoraggio bostrico
+rv:c0605121_bostrico_2022	Monitoraggio infestazione bostrico 2022
+rv:c060511103_bostrico_2023	Monitoraggio infestazione bostrico 2023
+rv:c060511104_bostrico_2024	Monitoraggio infestazione bostrico 2024
+rv:moschatum_copertura_forestale	Moschatum copertura forestale
+rv:moschatum_vocazionalita	Moschatum vocazionalit�
+rv:area1_3003	Move_in_Area1
+rv:musonvecchio_padova	MusonVecchio Padova
+rv:nuclei_bostrico_19_settembre_2022_rev	Nuclei bostrico 2022
+rv:nuclei_bostrico_18_08_2023	Nuclei bostrico 2023
+rv:nuclei__bostrico_2024	Nuclei bostrico 2024
+rv:odv_aib	OdV_AIB
+rv:odv_pc_elencoterritoriale	OdV_PC_elencoterritoriale
+rv:ccs2023_filter_223	Oliveti
+rv:ostacolialvolo_lineari	Ostacoli al Volo - LINEARI
+rv:ostacolialvolo_puntuali	Ostacoli al Volo - Ostacoli Puntuali
+rv:pabat_vicenza	PABAT Vicenza
+rv:pali_tralicci	Pali e tralicci - Tematismi derivati dalla Carta Tecnica Regionale
+rv:parchi_di_interesse_locale_2026	Parchi_di_interesse_locale_2026
+rv:c0605101_schiantivaia	Perimetrazione dei danni al patrimonio forestale arrecati dalla tempesta Vaia.
+rv:auc_lr14_2017_gbo_082025	Perimetri AUC lr14_2017
+rv:perimetri_rn2000_agg_2	Perimetri_RN2000_agg_2
+rv:c1105051_bacscol	Perimetro Bacino Scolante Laguna di Venezia
+rv:c0104081_ulss	Perimetro delle aziende ULSS (Allegato A della L.R. 19/2016)
+rv:c0503051_permessidiricercageoterimici	PermessiDiRicercaGeoterimici
+rv:pescatorisile_treviso	PescatoriSile_Treviso
+rv:ciclabili_adriatica	Piste Ciclabili - Adriatica
+rv:ciclabili_ciclovia_del_garda	Piste Ciclabili - Ciclovia del Garda
+rv:ciclabili_ciclovia_del_sole	Piste Ciclabili - Ciclovia del Sole
+rv:ciclabili_claudia_augusta	Piste Ciclabili - Claudia Augusta
+rv:ciclabili_escursioni_regionali	Piste Ciclabili - Escursioni regionali
+rv:ciclabili_eurovelo8	Piste Ciclabili - Eurovelo 8
+rv:ciclabili_itinerario_regionale_1	Piste Ciclabili - Itinerario regionale 1
+rv:ciclabili_itinerario_regionale_2	Piste Ciclabili - Itinerario regionale 2
+rv:ciclabili_itinerario_regionale_3	Piste Ciclabili - Itinerario regionale 3
+rv:ciclabili_itinerario_regionale_4	Piste Ciclabili - Itinerario regionale 4
+rv:ciclabili_monaco_venezia	Piste Ciclabili - Monaco-Venezia
+rv:ciclabili_treviso_ostiglia	Piste Ciclabili - Treviso-Ostiglia
+rv:cliclabili_vento	Piste Ciclabili - Vento
+rv:ponte_nelle_alpi	Ponte nelle Alpi
+rv:aree_delimitate_popillia_2025_rev2_2026	Popillia japonica
+rv:c1105243_pzsa	Posizione dei piezometri con elenco degli analiti in superamento dei limiti HOT SPOTS, nelle aree di progetto
+rv:c0503063_pozzigeotermici	PozziGeotermici
+rv:presenza_gambero_di_fiume_2020_00	Presenza_Gambero_di_Fiume_2020_00
+rv:presenza_lampreda_padana_2020_00	Presenza_Lampreda_Padana_2020_00
+rv:c1105041_ante47199	Progetti di bonifica autorizzati ante DM 471/99
+rv:c1105263_pbtcert	Progetti di bonifica dei terreni conclusi e certificati
+rv:c1105331_pbfcert	Progetti di bonifica delle acque del sottosuolo conclusi e certificati
+rv:c1105201_pbfconc	Progetti di bonifica delle acque del sottosuolo conclusi, non certificati
+rv:c1105341_pbfvalcds	Progetti di bonifica delle acque del sottosuolo valutati in Conferenza dei Servizi
+rv:c0101021_ctr10000	Quadro d'unione sezioni CTR a scala 1:10.000
+rv:rifiuti_veneto	Rifiuti Totali Veneto
+rv:rifiuti_comuni_2014	Rifiuti_Comuni_2014
+rv:rifiuti_comuni_2017	Rifiuti_Comuni_2017
+rv:rifiuti_comuni_2021	Rifiuti_Comuni_2021
+rv:rotolon20231012	Rotolon
+rv:SCARPT	SCARPT
+rv:santambrogiodivalpolicella_def	SantAmbrogioDiValpolicella
+rv:c1013172_sentalpini	Sentieri Alpini della Regione del Veneto
+rv:c1101121_natura_2000	Siti di Importanza Comunitaria e Zone di Protezione Speciale
+rv:specie_aliene_invasive_ias_agg_9	Specie_aliene_invasive_IAS_agg_9
+rv:c1103015067_stazioniferroviarie	Stazioni ferroviarie. PTRC 2020
+rv:c0404053_stazlividro	Stazioni livello idrometrico
+rv:c11023040321_belluno	Terre di uso civico a Belluno (BL)
+rv:c11023040621_brendola	Terre di uso civico a Brendola (VI)
+rv:c11023040031_caltrano	Terre di uso civico a Caltrano (VI)
+rv:c11023040041_campolongo	Terre di uso civico a Campolongo sul B.
+rv:c11023040331_canaleagordo	Terre di uso civico a Canale d'Agordo (BL)
+rv:c11023040061_cartigliano	Terre di uso civico a Cartigliano (VI)
+rv:c11023040341_cencenighe	Terre di uso civico a Cencenighe Agordino (BL)
+rv:c11023040081_chiampo	Terre di uso civico a Chiampo (VI)
+rv:c11023040091_cismon	Terre di uso civico a Cismon del Grappa, ora Valbrenta (VI)
+rv:c11023040351_cortinaamp	Terre di uso civico a Cortina d'Ampezzo (BL)
+rv:c11023040511_costermano	Terre di uso civico a Costermano  (VR)
+rv:c11023040591_domeggecadore	Terre di uso civico a Domegge di Cadore  (BL)
+rv:c11023040121_enego	Terre di uso civico a Enego (VI)
+rv:c11023040361_falcade	Terre di uso civico a Falcade (BL)
+rv:c11023040371_fornozoldo	Terre di uso civico a Forno di Zoldo, ora Comune di Val di Zoldo (BL)
+rv:c11023040541_foza	Terre di uso civico a Foza (VI)
+rv:c11023040491_fregona	Terre di uso civico a Fregona (TV)
+rv:c11023040131_gallio	Terre di uso civico a Gallio (VI)
+rv:c11023040611_grantorto	Terre di uso civico a Grantorto (PD)
+rv:c11023040601_isolavicentina	Terre di uso civico a Isola Vicentina (VI)
+rv:c11023040381_lavalleag	Terre di uso civico a La Valle Agordina (BL)
+rv:c11023040141_lastebasse	Terre di uso civico a Lastebasse (VI)
+rv:c11023040391_livinallongo	Terre di uso civico a Livinallongo del Col di Lana (BL)
+rv:c11023040401_longarone	Terre di uso civico a Longarone (BL)
+rv:c11023040161_lusiana	Terre di uso civico a Lusiana (VI)
+rv:c11023040521_malcesine	Terre di uso civico a Malcesine (VR)
+rv:c11023040171_maranov	Terre di uso civico a Marano Vicentino (VI)
+rv:c11023040501_padernog	Terre di uso civico a Paderno del Grappa (TV)
+rv:c11023040181_pedemonte	Terre di uso civico a Pedemonte (VI)
+rv:c11023040411_pievealpago	Terre di uso civico a Pieve d'Alpago (BL)
+rv:c11023040691_pievedelgrappa_def	Terre di uso civico a Pieve del Grappa
+rv:c11023040581_pievecadore	Terre di uso civico a Pieve di Cadore (BL)
+rv:c11023040201_recoaro	Terre di uso civico a Recoaro Terme (VI)
+rv:c11023040421_roccapietore	Terre di uso civico a Rocca Pietore (BL)
+rv:c11023040561_roverever	Terre di uso civico a Rover� Veronese (VR)
+rv:c11023040441_stomasoag	Terre di uso civico a San Tomaso Agordino (BL)
+rv:c11023040531_szenom	Terre di uso civico a San Zeno di Montagna (VR)
+rv:c11023040431_sgiustinab	Terre di uso civico a Santa Giustina Bellunese (BL)
+rv:c11023040231_schio	Terre di uso civico a Schio (VI)
+rv:c11023040241_sossano	Terre di uso civico a Sossano (VI)
+rv:c11023040451_tambrealpago	Terre di uso civico a Tambre d'Alpago (BL)
+rv:c11023040251_tonezza	Terre di uso civico a Tonezza del Cimone (VI)
+rv:c11023040261_valdagno	Terre di uso civico a Valdagno (VI)
+rv:c11023040271_vallip	Terre di uso civico a Valli del Pasubio (VI)
+rv:c11023040281_valstagna	Terre di uso civico a Valstagna (VI)
+rv:c11023040461_vigocadore	Terre di uso civico a Vigo di Cadore (BL)
+rv:c11023040481_vigonza	Terre di uso civico a Vigonza (PD)
+rv:c11023040471_zoldoalto	Terre di uso civico a Zoldo Alto, ora Comune di Val di Zoldo (BL)
+rv:c11023040311_alleghe	Terre di uso civico ad Alleghe (BL)
+rv:c11023040011_arsiero	Terre di uso civico ad Arsiero (VI)
+rv:trappole_abete_ips_typographs_2021	Trappole Abete - Ips Typographus 2021
+rv:trappole_bostrico_2022	Trappole bostrico 2022
+rv:trappole_bostrico_2023	Trappole bostrico 2023
+rv:trappole_bostrico_2024	Trappole bostrico 2024
+rv:uncinatum_copertura_forestale	Uncinatum copertura forestale
+rv:uncinatum_vocazionalita	Uncinatum vocazionalit�
+rv:variante_id_gauo	VARIANTE_ID
+rv:pfvr_agg23_valichi_1km	Valichi_PFVR
+rv:valle_delsoligo_treviso	Valle_delSoligo_Treviso
+rv:s1_ps_veneto_est_asc_04feb2023	Velocit� media di deformazione del terreno (orbita est ascendente) - aggiornamento Febbraio 2023
+rv:s1_ps_veneto_est_asc_16nov2022	Velocit� media di deformazione del terreno (orbita est ascendente) - aggiornamento Novembre 2022
+rv:s1_ps_veneto_est_desc_03feb2023	Velocit� media di deformazione del terreno (orbita est discendente) - aggiornamento Febbraio 2023
+rv:s1_ps_veneto_est_desc_16nov2022	Velocit� media di deformazione del terreno (orbita est discendente) - aggiornamento Novembre 2022
+rv:s1_ps_veneto_ovest_asc_04feb2023	Velocit� media di deformazione del terreno (orbita ovest ascendente) - aggiornamento Febbraio 2023
+rv:s1_ps_veneto_ovest_asc_16nov2022	Velocit� media di deformazione del terreno (orbita ovest ascendente) - aggiornamento Novembre 2022
+rv:s1_ps_veneto_ovest_desc_27gen2023	Velocit� media di deformazione del terreno (orbita ovest discendente) - aggiornamento Febbraio 2023
+rv:s1_ps_veneto_ovest_desc_16nov2022	Velocit� media di deformazione del terreno (orbita ovest discendente) - aggiornamento Novembre 2022
+rv:c1103015324_venezialagunaunesco	Venezia e la sua Laguna Unesco. PTRC 2020
+rv:c01070740011_viasilvopast	Viabilit� silvo pastorale
+rv:c1103015306_villepalladio	Villa del Palladio. PTRC 2020
+rv:zona_c_sdp_00_v1	Zona C
+rv:zona_semina_persico_reale_polig_v1	Zona Persico Reale
+rv:manufatti_arch_ind_completo_12_10_2023	Zona Semina Adulto Fario SDR 01
+rv:zona_semina_adulto_fario_sdr_01_polig_v1	Zona Semina Adulto Fario SDR 01
+rv:zona_semina_adulto_fario_sdr_01_polig_v2	Zona Semina Adulto Fario SDR 01
+rv:zona_semina_adulto_iridea_sdp_00_polig_v1	Zona Semina Adulto Iridea SDP 00
+rv:zona_semina_adulto_iridea_sdp_00_polig_v2	Zona Semina Adulto Iridea SDP 00
+rv:zona_semina_marmorata_2020_00_polig	Zona Semina Marmorata 2020
+rv:zona_semina_non_adulto_fario_polig	Zona Semina Non Adulto Fario 
+rv:za_veneto	Zona alpi
+rv:zona_semina_carpa_tinca_luccio_polig_v1	Zona presenza Carpa Tinca Luccio
+rv:zona_semina_coregone_lavarello_polig	Zona presenza Coregone Lavarello
+rv:zona_semina_storione_cobice_polig	Zona presenza Storione Cobice
+rv:zona_a_sdp_00	Zona_A_SDP_00
+rv:zona_b_sdp_contenuta_in_a_00	Zona_B_SDP_contenuta_in_A_00
+rv:zonazione_immissione_specieittiche	Zonazione
+rv:zone_speciali_sdp_linea_011_v1	Zone Speciali
+rv:zona_semina_temolo_2020_00_polig	Zone presenza Temolo
+rv:zone_ramsar_con_divieto_di_caccia	Zone ramsar con divieto di caccia
+rv:zone_marmorata_2020_00	Zone_Marmorata_2020_00
+rv:zone_semina_adulto_iridea_sdp_01_v1	Zone_Semina_Adulto_Iridea_SDP_01
+rv:zone_speciali_sdp_poligono_01	Zone_Speciali_SDP_Poligono_01
+rv:zone_temolo_2020_00	Zone_Temolo_2020_00
+rv:ambiti_10000_d	ambiti_10000_d
+rv:ambiti_5000_d	ambiti_5000_d
+rv:ocdpc558_aree_rischio_valanghivo	aree a rischio valanghivo ocdpc558
+rv:p0102031_areeammassamento	aree ammassamento
+rv:atc_veneto	aree territoriali di caccia
+rv:p1012011_areeattesa	areeattesa
+rv:art_142_lettera_c	art_142_lettera_c
+rv:egato	ato
+rv:bcaa4_2023_webgis_3003_rev2023	bcaa4_2023_aree_rev2023
+rv:buffer_100_metri_aree_ramsar_esterno_	buffer 100 metri aree ramsar
+rv:buffer_100_metri_aree_umide_divieto	buffer 100 metri aree umide
+rv:c0101011_ctr5000	c0101011 - Quadro d'unione Elementi CTR 1:5000
+rv:c0101031_ctr20000	c0101031 - Quadro d'unione Quadranti CTR 1:20000
+rv:c0101041_igm25000	c0101041 - Quadro d'unione Tavolette IGM 1:25000
+rv:c0101051_igm50000	c0101051 - Quadro d'unione Fogli IGM 1:50000
+rv:c0101061_igm100000	c0101061 - Quadro d'unione Fogli IGM 1:100000
+rv:c0101071_lidar5m	c0101071_Lidar5m
+rv:c0101101_lotti_dbgt	c0101101_lotti_dbgt
+rv:c0103032_isoipse	c0103032_isoipse title
+rv:c0103053_puntiquotati3d	c0103053_puntiquotati3d title
+rv:c0104011_comuni	c0104011_comuni
+rv:c0104021_province	c0104021_province
+rv:c0104052_statol	c0104052_statol title
+rv:c0104061_comunitamontane	c0104061_comunitamontane title
+rv:c0104071_unimont	c0104071_unimont title
+rv:c0104101_consbonifica	c0104101_consbonifica title
+rv:c0104111_comuni_montani	c0104111_Comuni_Montani
+rv:c01070240012_elementostradale	c01070240012_elementostradale title
+rv:c01070340013_intferroviar	c01070340013_intferroviar title
+rv:c01070340022_trtferroviar	c01070340022_trtferroviar title
+rv:c01070640012_tratte	c01070640012_tratte title
+rv:c01070640023_stazioni	c01070640023_stazioni title
+rv:c01070740021_sistesbosco	c01070740021_sistesbosco
+rv:c0109013_cslregione	c0109013_cslregione title
+rv:c0109023_csligm	c0109023_csligm title
+rv:c0109033_vtrregione	c0109033_vtrregione
+rv:c0202021_emissionicomune	c0202021_Mappa delle emissioni da INEMAR
+rv:c0401031_laghi_agg2020	c0401031_Laghi_agg2020
+rv:c0401042_limitecosta	c0401042_limitecosta title
+rv:c0401071_lagunavenezia	c0401071_lagunavenezia title
+rv:c0401081_baciniidrogrprra	c0401081_baciniidrogrprra title
+rv:c0401091_baciniidrogrpta	c0401091_baciniidrogrpta title
+rv:c0502141_areecarsiche	c0502141_areecarsiche title
+rv:c0503041_concessionigeotermiche	c0503041_ConcessioniGeotermiche
+rv:c0505021_bioce	c0505021_BIOCE
+rv:c0505031_purttav1	c0505031_PURT-TAV1
+rv:c0506021_copsuolo	c0506021_copsuolo title
+rv:c0506041_copsuopasmes	c0506041_copsuopasmes
+rv:c0506111_ccs2007splus_v2	c0506111_ccs2007splus_v2
+rv:c0506131_ccs2012s_cl1	c0506131_ccs2012s_cl1
+rv:c0506151_ccs2018	c0506151_ccs2018
+rv:c0506161_ccs2020	c0506161_ccs2020
+rv:c0506181_ccs2022	c0506181_ccs2022
+rv:c0506191_ccs2023	c0506191_ccs2023
+rv:c05080240011_blarpo	c05080240011_blarpo title
+rv:c05080240021_bldgpvpo	c05080240021_bldgpvpo title
+rv:c05080240032_bldirez	c05080240032_bldirez title
+rv:c05080240041_blfrpo	c05080240041_blfrpo title
+rv:c05080240053_bliffi	c05080240053_bliffi title
+rv:c05080240061_pdarpo	c05080240061_pdarpo title
+rv:c05080240071_pddgpvpo	c05080240071_pddgpvpo title
+rv:c05080240082_pddirez	c05080240082_pddirez title
+rv:c05080240091_pdfrpo	c05080240091_pdfrpo title
+rv:c05080240103_pdiffi	c05080240103_pdiffi title
+rv:c05080240111_tvarpo	c05080240111_tvarpo title
+rv:c05080240122_tvdirez	c05080240122_tvdirez title
+rv:c05080240131_tvfrpo	c05080240131_tvfrpo title
+rv:c05080240143_tviffi	c05080240143_tviffi title
+rv:c05080240151_viarpo	c05080240151_viarpo title
+rv:c05080240162_vidirez	c05080240162_vidirez title
+rv:c05080240171_vifrpo	c05080240171_vifrpo title
+rv:c05080240183_viiffi	c05080240183_ViIffi
+rv:c05080240191_vrarpo	c05080240191_vrarpo title
+rv:c05080240202_vrdirez	c05080240202_vrdirez title
+rv:c05080240211_vrfrpo	c05080240211_vrfrpo title
+rv:c05080240223_vriffi	c05080240223_vriffi title
+rv:c0508053_terremotistorici	c0508053_terremotistorici title
+rv:c0508063_terremotistrum	c0508063_terremotistrum title
+rv:c0508073_nodiaccelera	c0508073_nodiaccelera title
+rv:c0508081_fasceaccelera	c0508081_fasceaccelera title
+rv:c0605011_categforestali_c	c0605011_categforestali_c
+rv:c0605021_categforestalici	c0605021_categforestalici title
+rv:c0605081_boschiprotezione	c0605081 - Boschi di protezione
+rv:c0605091_foreste1954	c0605091_foreste1954
+rv:c0801021_centristoriciatl	c0801021_CentriStoriciAtl
+rv:c0801033_centristoricminat	c0801033_centristoricminat title
+rv:c0802011_villevenete	c0802011_villevenete title
+rv:c09040340042_statprovld	c09040340042_statprovld title
+rv:c09040340052_statprovln	c09040340052_statprovln title
+rv:c09040540012_ferrovield	c09040540012_ferrovield title
+rv:c09040540022_ferrovieln	c09040540022_ferrovieln title
+rv:c10131440012_escursioni	c10131440012_escursioni title
+rv:c10131440022_itinerari	c10131440022_itinerari title
+rv:c10131440033_segnaletica	c10131440033_segnaletica title
+rv:c1016231_doc	c1016231_doc title
+rv:c1016241_dop	c1016241_dop title
+rv:c1016251_igp	c1016251_igp title
+rv:c1016261_igt	c1016261_igt title
+rv:c1016271_docg	c1016271 - Delimitazione aree DOCG
+rv:c1016301_ambiti_malghe_1983	c1016301_Ambiti_Malghe_1983
+rv:c1016303_fabbr_malghe_1983	c1016303_Fabbr_Malghe_1983
+rv:c1101031_iba	c1101031_iba title
+rv:c1101133_albmo	c1101133 - Localizzazione degli alberi monumentali del Veneto
+rv:c1102011_vincoloidrogeolog	c1102011_vincoloidrogeolog title
+rv:c1102031_ambiti1600m	c1102031_ambiti1600m title
+rv:c1102051_parchiistituiti	c1102051_parchiistituiti
+rv:c1102061_riserveistituite	c1102061_riserveistituite title
+rv:c1102071_vincoloforestale	c1102071_vincoloforestale title
+rv:c1102101_vincolosismico	c1102101_vincolosismico title
+rv:c11021240012_blfiuminv	c11021240012_blfiuminv title
+rv:c11021240022_blfiumipv	c11021240022_blfiumipv title
+rv:c11021240042_pdfiuminv	c11021240042_pdfiuminv title
+rv:c11021240052_pdfiumipv	c11021240052_pdfiumipv title
+rv:c11021240062_pdfiumiv	c11021240062_pdfiumiv title
+rv:c11021240102_tvfiuminv	c11021240102_tvfiuminv title
+rv:c11021240112_tvfiumipv	c11021240112_tvfiumipv title
+rv:c11021240122_tvfiumiv	c11021240122_tvfiumiv title
+rv:c11021940011_auronzoc	c11021940011_auronzoc title
+rv:c11021940021_borcac	c11021940021_borcac title
+rv:c11021940041_cortinaa	c11021940041_cortinaa title
+rv:c11021940051_pievecpoz	c11021940051_pievecpoz
+rv:c11021940061_pievectaiv	c11021940061_pievectaiv
+rv:c11021940071_sanvitoc	c11021940071_sanvitoc title
+rv:c11021940081_selvac	c11021940081_selvac title
+rv:c11021940121_casotto	c11021940121_casotto title
+rv:c1102201_aree_incendi_2025	c1102201_aree_incendi_2025
+rv:combustibili_incendi	c1102251_combustibili_forestali
+rv:c11023040221_sangermanob	c110230221_SanGermanoB
+rv:c11023040021_bassano	c11023040021_Bassano
+rv:c11023040051_carre	c11023040051_Carre
+rv:c11023040071_cassol	c11023040071_Cassol
+rv:c11023040101_cogollo	c11023040101_Cogollo
+rv:c11023040111_conco	c11023040111_Conco
+rv:c11023040151_lugvic	c11023040151_LugoVic
+rv:c11023040191_povegrappa	c11023040191_PoveGrappa
+rv:c11023040211_rosa	c11023040211_Rosa
+rv:c11023040291_zugliano	c11023040291_Zugliano
+rv:c11023040301_agordo	c11023040301_Agordo
+rv:c11023040551_posina	c11023040551_Posina
+rv:c11023040631_roana	c11023040631_Roana
+rv:c11023040661_illasi	c11023040661_Illasi
+rv:c11023040721_voltagoagordino	c11023040721_VoltagoAgordino
+rv:c11030140542_6sismoblivie	c11030140542_6sismoblivie
+rv:c11030140563_6termflumarpl	c11030140563_6termflumarpl
+rv:c11030140931_9aistprisnatr	c11030140931_9aistprisnatr
+rv:c11030140941_9aistpnatarcr	c11030140941_9aistpnatarcr
+rv:c11030140951_9ambistpasagc	c11030140951_9ambistpasagc
+rv:c11030140961_9ambistrarinr	c11030140961_9ambistrarinr
+rv:c11030140971_9atutpaeircel	c11030140971_9atutpaeircel
+rv:c11030140981_9atutpaeircpr	c11030140981_9atutpaeircpr
+rv:c11030141002_9limitiparea	c11030141002_9limitiparea
+rv:c11030141012_9lineacosta	c11030141012_9lineacosta
+rv:c11030141021_10agrocentura	c11030141021_10agrocentura
+rv:c11030141032_10agrocenturl	c11030141032_10agrocenturl
+rv:c11030141041_10ambnatlivrg	c11030141041_10ambnatlivrg
+rv:c11030141053_10arlitorarre	c11030141053_10arlitorarre
+rv:c11030141063_10arlitoravan	c11030141063_10arlitoravan
+rv:c11030141071_10arlitsubsid	c11030141071_10arlitsubsid
+rv:c11030141081_10arsup1300m	c11030141081_10arsup1300m
+rv:c11030141091_10arsup1600m	c11030141091_10arsup1600m
+rv:c11030141101_10arvincidrog	c11030141101_10arvincidrog
+rv:c11030141111_10arvi1497_39	c11030141111_10arvi1497_39
+rv:c11030141121_10arvinca1089	c11030141121_10arvinca1089
+rv:c11030141131_10centristora	c11030141131_10centristora
+rv:c11030141143_10centristopp	c11030141143_10centristopp
+rv:c11030141153_10centristorp	c11030141153_10centristorp
+rv:c11030141162_10fprof300mlb	c11030141162_10fprof300mlb
+rv:c11030141181_10pervinlaghi	c11030141181_10pervinlaghi
+rv:c11030141193_10zonear1089p	c11030141193_10zonear1089p
+rv:c11030141201_10risintstato	c11030141201_10risintstato
+rv:c11030141212_10straderoman	c11030141212_10straderoman
+rv:c11030141223_10varfondaccu	c11030141223_10varfondaccu
+rv:c11030141233_10varfonderos	c11030141233_10varfonderos
+rv:c11030141241_10vincolidrog	c11030141241_10vincolidrog
+rv:c11030141251_10zonebosc431	c11030141251_10zonebosc431
+rv:c11030141261_10zoneselvag	c11030141261_10zoneselvag
+rv:c1103015183_percorsipolesine	c1103014183_PercorsiPolesine.shp
+rv:c1103015001_pianiareaapprovati	c1103015001_PianiAreaApprovati.shp
+rv:c1103015003_parcrisintlocalapprovate	c1103015003_ParcRisIntLocalApprovate.shp
+rv:c1103015004_ambitiintnatambientale	c1103015004_AmbitiIntNatAmbientale.shp
+rv:c1103015005_ambitiintarcheologico	c1103015005_AmbitiIntArcheologico.shp
+rv:c1103015006_ambitoregionale	c1103015006_AmbitoRegionale.shp
+rv:c1103015007_areeagricoltura	c1103015007_AreeAgricoltura.shp
+rv:c1103015008_pratistabili	c1103015008_PratiStabili.shp
+rv:c1103015009_forestaaltovalorenat	c1103015009_ForestaAltoValoreNat.shp
+rv:c1103015010_areaapascolonat	c1103015010_AreaAPascoloNat.shp
+rv:c1103015015_corsoacquasignificativo	c1103015015_CorsoAcquaSignificativo.shp
+rv:c1103015017_produzioneidricadiffusa	c1103015017_ProduzioneIdricaDiffusa.shp
+rv:c1103015018_fasciarisorgive	c1103015018_FasciaRisorgive.shp
+rv:c1103015022_dorsaleacquedotti	c1103015022_DorsaleAcquedotti.shp
+rv:c1103015023_arealaminazione	c1103015023_AreaLaminazione.shp
+rv:c1103015024_sorgentepubblicoacquedotto	c1103015024_SorgentePubblicoAcquedotto.shp
+rv:c1103015025_pozzopubblicoacquedotto	c1103015025_PozzoPubblicoAcquedotto.shp
+rv:c1103015026_sitoacquageotermica	c1103015026_SitoAcquaGeotermica.shp
+rv:c1103015027_sitoacquatermale	c1103015027_SitoAcquaTermale.shp
+rv:c1103015028_sitoacquaminerale	c1103015028_SitoAcquaMinerale.shp
+rv:c1103015029_areabacinoeuganeo	c1103015029_AreaBacinoEuganeo.shp
+rv:c1103015030_comunifaldevincidro	c1103015030_ComuniFaldeVincIdro.shp
+rv:c1103015031_areatutelaquantacquiferi	c1103015031_AreaTutelaQuantAcquiferi.shp
+rv:c1103015032_areapericidraulica	c1103015032_AreaMaggiorePericIdraulica.shp
+rv:c1103015034_areepericidraulica	c1103015034_AreePericIdraulica.shp
+rv:c1103015035_areepericgeologica	c1103015035_AreePericGeologica.shp
+rv:c1103015037_bacinisollmeccancio	c1103015037_BaciniSollMeccancio.shp
+rv:c1103015038_idrovore	c1103015038_Idrovore.shp
+rv:c1103015040_supalluvionisessanta	c1103015040_SupAlluvioniSessanta.shp
+rv:c1103015043_reteconsortile	c1103015043_ReteConsortile.shp
+rv:c1103015044_supirrigua	c1103015044_SupIrrigua.shp
+rv:c1103015047_areenucleo	c1103015047_AreeNucleo.shp
+rv:c1103015049_corridoiecologici	c1103015049_CorridoiEcologici.shp
+rv:c1103015050_grotte	c1103015050_Grotte.shp
+rv:c1103015051_tegnue	c1103015051_Tegnue.shp
+rv:c1103015052_diversitaspazioagrario	c1103015052_DiversitaSpazioAgrario.shp
+rv:c1103015058_areeradon	c1103015058_AreeRadon.shp
+rv:c1103015059_centraletermfosaut	c1103015059_CentraleTermFosAut.shp
+rv:c1103015060_autostrsuperstripotesiconnes	c1103015060_AutostrSuperstrIpotesiConnes.shp
+rv:c1103015063_reteavac	c1103015063_ReteAVAC.shp
+rv:c1103015064_ipotesiconnavac	c1103015064_IpotesiConnAVAC.shp
+rv:c1103015065_ipotesiconnferroviaria	c1103015065_IpotesiConnFerroviaria.shp
+rv:c1103015068_assepotenzialeconn	c1103015068_AssePotenzialeConn.shp
+rv:c1103015069_connlocalbalneari	c1103015069_ConnLocalBalneari.shp
+rv:c1103015070_connintervalliva	c1103015070_ConnIntervalliva.shp
+rv:c1103015070_potenzialitaconn	c1103015070_PotenzialitaConn.shp
+rv:c1103015072_lineasublagunare	c1103015072_LineaSublagunare.shp
+rv:c1103015073_stradaromantica	c1103015073_StradaRomantica.shp
+rv:c1103015074_hubmonocentrico	c1103015074_HubMonocentrico.shp
+rv:c1103015075_hubmonocentricoarea	c1103015075_HubMonocentricoArea.shp
+rv:c1103015076_hubpolicentrico	c1103015076_HubPolicentrico.shp
+rv:c1103015078_hubpolicentricoarea	c1103015078_HubPolicentricoArea.shp
+rv:c1103015079_terminalintermodprimario	c1103015079_TerminalIntermodPrimario.shp
+rv:c1103015080_terminalintermodipotesi	c1103015080_TerminalIntermodIpotesi.shp
+rv:c1103015081_cittadellaaeroportuale	c1103015081_CittadellaAeroportuale.shp
+rv:c1103015083_aeroporti	c1103015083_Aeroporti.shp
+rv:c1103015084_portualitaveneziana	c1103015084_PortualitaVeneziana.shp
+rv:c1103015086_portooffshore	c1103015086_PortoOffshore.shp
+rv:c1103015087_portopeschereccio	c1103015087_PortoPeschereccio.shp
+rv:c1103015088_portofluviale	c1103015088_PortoFluviale.shp
+rv:c1103015089_areacrocieristica	c1103015089_AreaCrocieristica.shp
+rv:c1103015090_autostrademare	c1103015090_AutostradeMare.shp
+rv:c1103015091_retemetromare	c1103015091_ReteMetromare.shp
+rv:c1103015092_retenavigabile	c1103015092_ReteNavigabile.shp
+rv:c1103015093_macroambnautdiporto	c1103015093_MacroAmbNautDiporto.shp
+rv:c1103015094_polaritanautdiporto	c1103015094_PolaritaNautDiporto.shp
+rv:c1103015095_areecantieristica	c1103015095_AreeCantieristica.shp
+rv:c1103015096_densitaterritoriale	c1103015096_DensitaTerritoriale.shp
+rv:c1103015103_ambitipianifcoord	c1103015103_AmbitiPianifCoord.shp
+rv:c1103015104_terrurbcompl	c1103015104_TerrUrbCompl.shp
+rv:c1103015105_terrgeostrutt	c1103015105_TerrGeoStrutt.shp
+rv:c1103015106_areeprodcorreu	c1103015106_AreeProdCorrEu.shp
+rv:c1103015107_piattprodcomplreg	c1103015107_PiattProdComplReg.shp
+rv:c1103015108_areeprodmulticomm	c1103015108_AreeProdMultiComm.shp
+rv:c1103015109_strademercato	c1103015109_StradeMercato.shp
+rv:c1103015110_ambitoartserv	c1103015110_AmbitoArtServ.shp
+rv:c1103015111_ambitomeccatronica	c1103015111_AmbitoMeccatronica.shp
+rv:c1103015112_nodinanotec	c1103015112_NodiNanotec.shp
+rv:c1103015113_parchiscentec	c1103015113_ParchiScenTec.shp
+rv:c1103015114_poloricteccamp	c1103015114_PoloRicTecCamp.shp
+rv:c1103015115_nodiricerca	c1103015115_NodiRicerca.shp
+rv:c1103015116_polosiderurgico	c1103015116_PoloSiderurgico.shp
+rv:c1103015117_ambitoottica	c1103015117_AmbitoOttica.shp
+rv:c1103015118_ambitolegno	c1103015118_AmbitoLegno.shp
+rv:c1103015119_ambagroal	c1103015119_AmbAgroal.shp
+rv:c1103015120_ambitoretidig	c1103015120_AmbitoRetiDig.shp
+rv:c1103015121_polofieristicoreg	c1103015121_PoloFieristicoReg.shp
+rv:c1103015122_incidsupindustcom	c1103015122_IncidSupIndustCom.shp
+rv:c1103015128_eccellenzaturistica	c1103015128_EccellenzaTuristica.shp
+rv:c1103015129_sistturlocale	c1103015129_SistTurLocale.shp
+rv:c1103015130_piazzavirtualeaccesso	c1103015130_PiazzaVirtualeAccesso.shp
+rv:c1103015132_cittamurate	c1103015132_CittaMurate.shp
+rv:c1103015133_sitoarcheologico	c1103015133_SitoArcheologico.shp
+rv:c1103015134_sitoarcheolvisit	c1103015134_SitoArcheolVisit.shp
+rv:c1103015135_ambsciicoll	c1103015135_AmbSciiColl.shp
+rv:c1103015136_ambsciiarea	c1103015136_AmbSciiArea.shp
+rv:c1103015137_luoghicompneve	c1103015137_LuoghiCompNeve.shp
+rv:c1103015139_cittaalpine	c1103015139_CittaAlpine.shp
+rv:c1103015140_parcoagrsapori	c1103015140_ParcoAgrSapori.shp
+rv:c1103015141_ambprodtipiche	c1103015141_AmbProdTipiche.shp
+rv:c1103015142_viamalghe	c1103015142_ViaMalghe.shp
+rv:c1103015143_stradasapori	c1103015143_StradaSapori.shp
+rv:c1103015146_retelaghialpini	c1103015146_ReteLaghiAlpini.shp
+rv:c1103015147_visionealtaquota	c1103015147_VisioneAltaQuota.shp
+rv:c1103015148_luoghieccnaturalistica	c1103015148_LuoghiEccNaturalistica.shp
+rv:c1103015149_turismorurale	c1103015149_TurismoRurale.shp
+rv:c1103015150_turismoslow	c1103015150_TurismoSlow.shp
+rv:c1103015151_luoghimemoria	c1103015151_LuoghiMemoria.shp
+rv:c1103015152_paesilegno	c1103015152_PaesiLegno.shp
+rv:c1103015153_ambitoattivtradizionali	c1103015153_AmbitoAttivTradizionali.shp
+rv:c1103015154_turismoreligioso	c1103015154_TurismoReligioso.shp
+rv:c1103015155_turismocongressuale	c1103015155_TurismoCongressuale.shp
+rv:c1103015156_cittatermale	c1103015156_CittaTermale.shp
+rv:c1103015157_ambitotermale	c1103015157_AmbitoTermale.shp
+rv:c1103015158_polotermale	c1103015158_PoloTermale.shp
+rv:c1103015159_cittabalneare	c1103015159_CittaBalneare.shp
+rv:c1103015160_turismocostspec	c1103015160_TurismoCostSpec.shp
+rv:c1103015161_naturasportcroce	c1103015161_NaturaSportCroce.shp
+rv:c1103015162_reteaviosuperfici	c1103015162_ReteAviosuperfici.shp
+rv:c1103015163_impiantipolisportivi	c1103015163_ImpiantiPolisportivi.shp
+rv:c1103015164_numprodtipici	c1103015164_NumProdTipici.shp
+rv:c1103015167_coordinterreg	c1103015167_CoordInterreg.shp
+rv:c1103015168_coordinterprov	c1103015168_CoordInterprov.shp
+rv:c1103015169_minoranzelinguistiche	c1103015169_MinoranzeLinguistiche.shp
+rv:c1103015170_diagonaleostiglia	c1103015170_DiagonaleOstiglia.shp
+rv:c1103015171_corridoiopiave	c1103015171_CorridoioPiave.shp
+rv:c1103015172_retecanalistorici	c1103015172_ReteCanaliStorici.shp
+rv:c1103015173_retegrandifiumi	c1103015173_ReteGrandiFiumi.shp
+rv:c1103015174_percorsoarcheologicolinea	c1103015174_PercorsoArcheologicoLinea.shp
+rv:c1103015175_straderomane	c1103015175_StradeRomane.shp
+rv:c1103015176_stradaalemagna	c1103015176_StradaAlemagna.shp
+rv:c1103015177_luoghipalladio	c1103015177_LuoghiPalladio.shp
+rv:c1103015179_luoghinovecento	c1103015179_LuoghiNovecento.shp
+rv:c1103015180_percorsinovecento	c1103015180_PercorsiNovecento.shp
+rv:c1103015181_luoghiarcheoindustriale	c1103015181_LuoghiArcheoIndustriale.shp
+rv:c1103015182_itineraristoricoambientali	c1103015182_ItinerariStoricoAmbientali.shp
+rv:c1103015185_lineaveneziacalalzo	c1103015185_LineaVeneziaCalalzo.shp
+rv:c1103015186_greenway	c1103015186_Greenway.shp
+rv:c1103015187_girapiave	c1103015187_GiraPiave.shp
+rv:c1103015188_rivierabacchiglione	c1103015188_RivieraBacchiglione.shp
+rv:c1103015190_percorsocortibenedettinepunto	c1103015190_PercorsoCortiBenedettinePunto.shp
+rv:c1103015191_percorsocortibenedettinelinea	c1103015191_PercorsoCortiBenedettineLinea.shp
+rv:c1103015192_urbanlaborrovigo	c1103015192_UrbanLaborRovigo.shp
+rv:c1103015193_incubatoreveneto	c1103015193_IncubatoreVeneto.shp
+rv:c1103015194_ambitonuoviparchi	c1103015194_AmbitoNuoviParchi.shp
+rv:c1103015195_boscomestre	c1103015195_BoscoMestre.shp
+rv:c1103015196_areenatlagunari	c1103015196_AreeNatLagunari.shp
+rv:c1103015197_giardinomoranzani	c1103015197_GiardinoMoranzani.shp
+rv:c1103015198_vallevecchiabrussa	c1103015198_ValleVecchiaBrussa.shp
+rv:c1103015199_centroculturaadige	c1103015199_CentroCulturaAdige.shp
+rv:c1103015200_parcoculturaleletterario	c1103015200_ParcoCulturaleLetterario.shp
+rv:c1103015201_parcotradizionirurali	c1103015201_ParcoTradizioniRurali.shp
+rv:c1103015202_parcomarino	c1103015202_ParcoMarino.shp
+rv:c1103015203_parcocasoninicesolo	c1103015203_ParcoCasoniNicesolo.shp
+rv:c1103015204_patrimonioumanita	c1103015204_PatrimonioUmanita.shp
+rv:c1103015205_luoghigrandeguerra	c1103015205_LuoghiGrandeGuerra.shp
+rv:c1103015207_museogalleggiante	c1103015207_MuseoGalleggiante.shp
+rv:c1103015208_museiruralietnografici	c1103015208_MuseiRuraliEtnografici.shp
+rv:c1103015209_paesefiabe	c1103015209_PaeseFiabe.shp
+rv:c1103015210_borgoicona	c1103015210_BorgoIcona.shp
+rv:c1103015211_isolatrimelone	c1103015211_IsolaTrimelone.shp
+rv:c1103015212_villadraghi	c1103015212_VillaDraghi.shp
+rv:c1103015213_museocarta	c1103015213_MuseoCarta.shp
+rv:c1103015214_portamareterra	c1103015214_PortaMareTerra.shp
+rv:c1103015215_amuseo	c1103015215_Amuseo.shp
+rv:c1103015216_villacontarini	c1103015216_VillaContarini.shp
+rv:c1103015217_roccamonselice	c1103015217_RoccaMonselice.shp
+rv:c1103015218_ospedaleintegrato	c1103015218_OspedaleIntegrato.shp
+rv:c1103015219_ospedaleeccellenza	c1103015219_OspedaleEccellenza.shp
+rv:c1103015220_comunifasce	c1103015220_ComuniFasce.shp
+rv:c1103015221_percorsoarcheologicopunto	c1103015221_PercorsoArcheologicoPunto.shp
+rv:c1103015224_coordtransfpianifhp	c1103015224_CoordTransfPianif.hp
+rv:c1103015225_coordtransregpianif	c1103015225_CoordTransRegPianif.shp
+rv:c1103015226_coordinterprovpianif	c1103015226_CoordInterProvPianif.shp
+rv:c1103015227_sisteminsediatvalle	c1103015227_SistemInsediatValle.shp
+rv:c1103015228_riordinofondovalle	c1103015228_RiordinoFondovalle.shp
+rv:c1103015229_progettoaltopiano	c1103015229_ProgettoAltopiano.shp
+rv:c1103015230_retecittaalpina	c1103015230_ReteCittaAlpina.shp
+rv:c1103015231_cittaalpina	c1103015231_CittaAlpina.shp
+rv:c1103015232_nodoricerca	c1103015232_NodoRicerca.shp
+rv:c1103015233_poloformazione	c1103015233_PoloFormazione.shp
+rv:c1103015235_poloprodalpino	c1103015235_PoloProdAlpino.shp
+rv:c1103015236_ambitiagrimontagna	c1103015236_AmbitiAgriMontagna.shp
+rv:c1103015237_pascolomonticato	c1103015237_PascoloMonticato.shp
+rv:c1103015239_produzioniqualita	c1103015239_ProduzioniQualita.shp
+rv:c1103015240_poloricettmontano	c1103015240_PoloRicettMontano.shp
+rv:c1103015241_turismotermalemontano	c1103015241_TurismoTermaleMontano.shp
+rv:c1103015243_rusticisparsi	c1103015243_RusticiSparsi.shp
+rv:c1103015246_archeologiamineraria	c1103015246_ArcheologiaMineraria.shp
+rv:c1103015248_parchimontani	c1103015248_ParchiMontani.shp
+rv:c1103015249_portacittaalpine	c1103015249_PortaCittaAlpine.shp
+rv:c1103015250_nuovocollferroviario	c1103015250_NuovoCollFerroviario.shp
+rv:c1103015251_ammodferroviario	c1103015251_AmmodFerroviario.shp
+rv:c1103015252_aeroportomontagna	c1103015252_AeroportoMontagna.shp
+rv:c1103015256_areapedemontana	c1103015256_AreaPedemontana.shp
+rv:c1103015257_areamontana	c1103015257_AreaMontana.shp
+rv:c1103015264_sistemametroreg	c1103015264_SistemaMetroReg.shp
+rv:c1103015265_ambitoadigepopunto	c1103015265_AmbitoAdigePoPunto.shp
+rv:c1103015266_ambitoadigepolinea	c1103015266_AmbitoAdigePoLinea.shp
+rv:c1103015267_ambitoadigepoarea	c1103015267_AmbitoAdigePoArea.shp
+rv:c1103015270_cittacostalagomarepunto	c1103015270_CittaCostaLagoMarePunto.shp
+rv:c1103015271_cittacostalagomarelinea	c1103015271_CittaCostaLagoMareLinea.shp
+rv:c1103015272_ambitorieqterr	c1103015272_AmbitoRieqTerr.shp
+rv:c1103015273_areaaltaintinsed	c1103015273_AreaAltaIntInsed.shp
+rv:c1103015274_retecitta	c1103015274_ReteCitta.shp
+rv:c1103015275_archiverdimetro	c1103015275_ArchiVerdiMetro.shp
+rv:c1103015277_corridoieuropei	c1103015277_CorridoiEuropei.shp
+rv:c1103015281_ambitofluviale	c1103015281_AmbitoFluviale.shp
+rv:c1103015282_centriextraregpunto	c1103015282_CentriExtraRegPunto.shp
+rv:c1103015283_centriextrareglinea	c1103015283_CentriExtraRegLinea.shp
+rv:c1103015290_areesottolivellomare	c1103015290_AreeSottoLivelloMare.shp
+rv:c1103015294_ipotesitracciatoviario	c1103015294_IpotesiTracciatoViario.shp
+rv:c1103015296_corsoacquaintregionale	c1103015296_CorsoAcquaIntRegionale.shp
+rv:c1103015298_testafontanile	c1103015298_TestaFontanile.shp
+rv:c1103015307_castello	c1103015307_Castello.shp
+rv:c1103015308_luoghimanufattiguerra	c1103015308_LuoghiManufattiGuerra.shp
+rv:c1103015309_paesaggiagraristorici	c1103015309_PaesaggiAgrariStorici.shp
+rv:c1103015310_paesaggiterrazzati	c1103015310_PaesaggiTerrazzati.shp
+rv:c1103015311_boschiserenissima	c1103015311_BoschiSerenissima.shp
+rv:c1103015312_boscolitoraneo	c1103015312_BoscoLitoraneo.shp
+rv:c1103015313_boscopianura	c1103015313_BoscoPianura.shp
+rv:c1103015314_duneconsboscfoss	c1103015314_DuneConsBoscFoss.shp
+rv:c1103015319_ambitipaesaggio	c1103015319_AmbitiPaesaggio.shp
+rv:c1103015320_dolomitiunescocore	c1103015320_DolomiUnescoCore.shp
+rv:c1103015321_dolomitiunescobuffer	c1103015321_DolomitiUnescoBuffer.shp
+rv:c1103015322_ortobotanicopadovaunesco	c1103015322_OrtoBotanicoPadovaUnesco.shp
+rv:c1103015323_sitipalafitticoliunesco	c1103015323_SitiPalafitticoliUnesco.shp
+rv:c1103015325_veronaunesco	c1103015325_VeronaUnesco.shp
+rv:c1103015326_vicenzavillepalladiounesco	c1103015326_VicenzaVillePalladioUnesco.shp
+rv:c1103015327_collineproseccounescocore	c1103015327_CollineProsecoUnescoCore.shp
+rv:c1103015328_collineproseccounescobuffer	c1103015328_CollineProseccoUnescoBuffer.shp
+rv:c1103015329_villevenete	c1103015329_VilleVenete.shp
+rv:c1103015331_operedifesavenezianeunesco	c1103015331_OpereDifesaVenezianeUnesco.shp
+rv:c1103015334_fortimanufattidifensivi	c1103015334_FortiManufattiDifensivi.shp
+rv:c1103015335_archeologiaindustriale	c1103015335_ArcheologiaIndustriale
+rv:c1103015336_centraletermfosdis	c1103015336_CentraleTermFosDis.shp
+rv:c1103015337_centraletermrinaut	c1103015337_CentraleTermRinAut.shp
+rv:c1103015338_centraleidroaut	c1103015338_CentraleIdroAut.shp
+rv:c1103015339_inceneritore	c1103015339_Inceneritore.shp
+rv:c1103015341_sitoinquinatointnaz	c1103015341_SitoInquinatoIntNaz.shp
+rv:c1103015342_altaconinqeletromag	c1103015342_AltaConInqEletromag.shp
+rv:c1103015343_elettrodotto	c1103015343_Elettrodotto.shp
+rv:c1103015344_rigassificatore	c1103015344_Rigassificatore.shp
+rv:c1103015345_sistdistrgas	c1103015345_SistDistrGas.shp
+rv:c1103015346_inquinamentonox	c1103015346_InquinamentoNOX.shp
+rv:c1103015347_cicliaffreschipadovaunescocore	c1103015347_CicliAffreschiPadovaUnescoCore.shp
+rv:c1103015348_cicliaffreschipadovaunescobuffer	c1103015348_CicliAffreschiPadovaUnescoBuffer.shp
+rv:c1103015400_tessutourbanizzato	c1103015400_TessutoUrbanizzato.shp
+rv:c11030540011_ftcalluvioni	c11030540011_ftcalluvioni
+rv:c11030540021_ftcscolomec	c11030540021_ftcscolomec
+rv:c11030540041_lemscolomec	c11030540041_lemscolomec
+rv:c11030540061_spplscolomec	c11030540061_spplscolomec
+rv:c11030540091_fenom2007	c11030540091_fenom2007
+rv:c1103071_vincolonitratia	c1103071_vincolonitratia title
+rv:c1103073_vincolonitratip	c1103073_vincolonitratip title
+rv:c1105011_exsin	c1105011_exsin title
+rv:c1105021_sin2014	c1105021_sin2014 title
+rv:c1105061_palav	c1105061_palav title
+rv:c1105071_disaut	c1105071_disaut title
+rv:c1105081_misp	c1105081_misp title
+rv:c1105091_padp	c1105091_padp title
+rv:c1105101_pcesitipr	c1105101_pcesitipr title
+rv:c1105111_pcesitiva	c1105111_pcesitiva title
+rv:c1105121_pcappr	c1105121_pcappr title
+rv:c1105131_pcvalcds	c1105131_pcvalcds title
+rv:c1105141_pbtdec	c1105141_pbtdec title
+rv:c1105151_pbtavv	c1105151_pbtavv title
+rv:c1105161_pbtconc	c1105161_pbtconc title
+rv:c1105171_pcpracq	c1105171_pcpracq title
+rv:c1105181_pbfdec	c1105181_pbfdec title
+rv:c1105191_pbfavv	c1105191_pbfavv title
+rv:c1105223_pz	c1105223_pz title
+rv:c1105233_iaante47199	c1105233_iaante47199 title
+rv:c1105253_son	c1105253_son title
+rv:c1105273_sonsa	c1105273_sonsa title
+rv:c1105291_pbtvalcds	c1105291_pbtvalcds title
+rv:c1105301_pbtnobon	c1105301_pbtnobon title
+rv:c1105311_arappr	c1105311_arappr title
+rv:c1105321_arvalcds	c1105321_arvalcds title
+rv:capitelli_croci_isolate_v2	capitelli_croci_isolate_v2
+rv:cave_cessate_ott_2025	cave_cessate_ott_2025
+rv:cave_estinte_ott_2025	cave_estinte_ott_2025
+rv:ciclabili_veneto_fondo_tracciato	ciclabili_veneto_fondo_tracciato
+rv:ciclabili_veneto_tipo_tracciato	ciclabili_veneto_tipo_tracciato
+rv:ciclabili_veneto_tipologia	ciclabili_veneto_tipologia
+rv:ciclovie_ciclabili_del_veneto_unito	ciclovie_ciclabili_del_veneto_unito
+rv:comuni_interessati_art_8_reg_1991_2024	comuni_art_8_reg_1991_2024
+rv:comuni_ztl	comuni_ztl
+rv:curve_livello_s_25m_cortina	curve_livello_s_25m_cortina
+rv:dissolto02_04_2024_30m_ter	dissolto02_04_2024_30m_ter
+rv:edifici_scolastici	edifici_scolastici
+rv:habitat_4pda_rev2023	habitat_4pda_rev2023
+rv:incendi_boschivi_1981_2024	incendi_boschivi_1981_2024
+rv:interventi_ocdpc_558_aggiornato_dicembre_2019_ver5	interventi_ocdpc_558_aggiornato_dicembre_2019_ver5
+rv:itinerari_regionali_veneto_unito	itinerari_regionali_veneto_unito
+rv:nuovi_nuclei_bostrico_2021_lug_ago	nuovi nuclei lug ago
+rv:veneto_oasi_2022_01_31	oasi_veneto
+rv:ocdpc558_delimitazione_degli_schianti	ocdpc558 delimitazione degli schianti
+rv:ocdpc558_piano_2020_1028	ocdpc558_piano_2020_1028
+rv:ocdpc558_piano_2020_24quater	ocdpc558_piano_2020_24quater
+rv:paesaggi_rurali_storici_masaf	paesaggi_rurali_storici_masaf
+rv:poligoni_esempio_veneto_4326	poligoni_esempio_veneto_4326
+rv:c11030540081_lvescolomec	prova_c11030540081_lvescolomec
+rv:c11021940111_zoldoalto	prova_permessi_zoldoalto title
+rv:rdv_specie_2014	rdv_specie_2014
+rv:rete_principale_cfd	rete_principale_CFD
+rv:rimodulazioni_interventi_ocdpc_558	rimodulazioni_interventi_ocdpc_558
+rv:s1_ps_veneto_est_asc_03apr2021	s1_ps_veneto_est_asc_03apr2021
+rv:s1_ps_veneto_est_asc_11mag2023	s1_ps_veneto_est_asc_11mag2023
+rv:s1_ps_veneto_est_asc_22lug2023	s1_ps_veneto_est_asc_22lug2023
+rv:s1_ps_veneto_est_desc_02apr2021	s1_ps_veneto_est_desc_02apr2021
+rv:s1_ps_veneto_est_desc_10mag2023	s1_ps_veneto_est_desc_10mag2023
+rv:s1_ps_veneto_est_desc_21lug2023	s1_ps_veneto_est_desc_21lug2023
+rv:s1_ps_veneto_ovest_asc_03apr2021	s1_ps_veneto_ovest_asc_03apr2021
+rv:s1_ps_veneto_ovest_asc_11mag2023	s1_ps_veneto_ovest_asc_11mag2023
+rv:s1_ps_veneto_ovest_asc_22lug2023	s1_ps_veneto_ovest_asc_22lug2023
+rv:s1_ps_veneto_ovest_desc_01apr2021	s1_ps_veneto_ovest_desc_01apr2021
+rv:s1_ps_veneto_ovest_desc_03mag2023	s1_ps_veneto_ovest_desc_03mag2023
+rv:s1_ps_veneto_ovest_desc_14lug2023	s1_ps_veneto_ovest_desc_14lug2023
+rv:schianti_2018_agg_21_02_2021_comune	schianti
+rv:sovrapposizione_limiti	sovrapposizione_limiti
+rv:trappole_pino_ips_acuminatus_2021	trappole pino ips acuminatus 2021
+rv:zona_semina_anguilla_polig_v1	zona_semina_anguilla_polig_v1
+rv:zone_di_accelerazione	zone di accelerazione 
+rv:zone_di_allerta	zone di allerta Protezione Civile
+rv:veneto_zrc_2022_01_31	zone di ripopolamento
+rv:ocdpc558_punti_rischio_valanghivo	zone puntuali a rischio valanghivo ocdpc558
+rv:zone_umide_divieto_munizioni_piombo_20230927	zone_umide_divieto_munizioni_piombo_20230927
+rv:zonizzazione_072026	zonizzazione_072026

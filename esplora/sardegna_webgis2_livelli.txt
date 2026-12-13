@@ -1,0 +1,362 @@
+dbu:agr_consorzi_irrigui_bonif_comprensori	AGR - Consorzi di Bonifica - delimitazioni comprensori irrigui
+dbu:agr_consorzi_irrigui_bonif_distretti	AGR - Consorzi di Bonifica - delimitazioni distretti irrigui
+dbu:agr_consorzi_irrigui_bonif_enti	AGR - Consorzi di Bonifica - enti
+dbu:agr_sra_18_aree_ammissibili	AGR - SRA18 Aree ammissibili
+dbu:agr_sra_18_aree_non_ammissibili	AGR - SRA18 Aree non ammissibili
+dbu:abb_nodo_idrico_view	Abbanoa - Nodo della rete di approvvigionamento idrico (view)
+dbu:abb_tratto_idrico_view	Abbanoa - Tratto della rete di approvvigionamento idrico (view)
+dbu:areemarineprotetteinternaz	Aree Marine Protette Internazionali della Sardegna - Santuario per i Mammiferi marini (dati indicativi)
+dbu:areebonifica_rev	Aree della bonifica (rev)
+dbu:aree_vincolate_ex_art136	Aree dichiarate di notevole interesse pubblico vincolate con provvedimento amministrativo
+dbu:areemarineprotette	Aree marine protette (dati indicativi)
+dbu:art142_fascia_150m_fiumi_indic	Art. 142 - Fascia di 150 m dai fiumi (dati indicativi)
+dbu:art142_fiumi_torr_acq_el_indic	Art. 142 - Fiumi, torrenti, corsi d'acqua (dati indicativi)
+dbu:art142_mont_oltre_1200m_indic	Art. 142 - Montagne oltre 1200 metri (dati indicativi)
+dbu:art142_parchi_ris_naz_reg_indic	Art. 142 - Parchi e riserve nazionali o regionali (dati indicativi)
+dbu:art142_territ_cont_laghi_indic	Art. 142 - Territori contermini ai laghi (dati indicativi)
+dbu:art142_territ_cost_300m_indic	Art. 142 - Territori costieri fascia 300 metri (dati indicativi)
+dbu:art142_vulcani_indic	Art. 142 - Vulcani (dati indicativi)
+dbu:art142_zone_int_arch_indic	Art. 142 - Zone di interesse archeologico (dati indicativi)
+dbu:art142_zone_umide_dpr_448_76_indic	Art. 142 - Zone umide D.P.R. 448/76 (dati indicativi)
+dbu:atlante_toponomastico	Atlante toponomastico sardo
+dbu:anagrafe_biblioteche_view	Biblioteche della Sardegna
+dbu:areeincendiateperim2005	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2005
+dbu:areeincendiateperim2006	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2006
+dbu:areeincendiateperim2007	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2007
+dbu:areeincendiateperim2008	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2008
+dbu:areeincendiateperim2009	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2009
+dbu:areeincendiateperim2010	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2010
+dbu:areeincendiateperim2011	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2011
+dbu:areeincendiateperim2012	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2012
+dbu:areeincendiateperim2013	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2013
+dbu:areeincendiateperim2014	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2014
+dbu:areeincendiateperim2015	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2015
+dbu:areeincendiateperim2016	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2016
+dbu:areeincendiateperim2017	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2017
+dbu:areeincendiateperim2018	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2018
+dbu:areeincendiateperim2019	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2019
+dbu:areeincendiateperim2020	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2020
+dbu:areeincendiateperim2021	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2021
+dbu:areeincendiateperim2022	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2022
+dbu:areeincendiateperim2023	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2023
+dbu:areeincendiateperim2024	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2024
+dbu:areeincendiateperim2025	CFVA - Perimetri dei soprassuoli percorsi dal fuoco - 2025
+dbu:areeincendiatetipol2011	CFVA - Tipologie dei soprassuoli percorsi dal fuoco -  2011
+dbu:areeincendiatetipol2012	CFVA - Tipologie dei soprassuoli percorsi dal fuoco -  2012
+dbu:areeincendiatetipol2013	CFVA - Tipologie dei soprassuoli percorsi dal fuoco -  2013
+dbu:areeincendiatetipol2005	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2005
+dbu:areeincendiatetipol2006	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2006
+dbu:areeincendiatetipol2007	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2007
+dbu:areeincendiatetipol2008	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2008
+dbu:areeincendiatetipol2009	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2009
+dbu:areeincendiatetipol2010	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2010
+dbu:areeincendiatetipol2014	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2014
+dbu:areeincendiatetipol2015	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2015
+dbu:areeincendiatetipol2016	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2016
+dbu:areeincendiatetipol2017	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2017
+dbu:areeincendiatetipol2018	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2018
+dbu:areeincendiatetipol2019	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2019
+dbu:areeincendiatetipol2020	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2020
+dbu:areeincendiatetipol2021	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2021
+dbu:areeincendiatetipol2022	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2022
+dbu:areeincendiatetipol2023	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2023
+dbu:areeincendiatetipol2024	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2024
+dbu:areeincendiatetipol2025	CFVA - Tipologie dei soprassuoli percorsi dal fuoco - 2025
+dbu:campi_dunari_sist_spiaggia	Campi dunari e sistemi di spiaggia
+dbu:for_cartaforestale	Carta Forestale del Distretto Arci-Grighine
+dbu:carta_litologica2019	Carta Litologica della Sardegna 1:25000
+dbu:exp_pericolo_23	Carta del Pericolo AIB 2023-2025
+dbu:exp_rischio_23	Carta del Rischio AIB 2023-2025
+dbu:pericoloincendioboschivo_2017	Carta del pericolo incendio boschivo e di interfaccia 2017
+dbu:rischioincendioboschivo_2017	Carta del rischio incendio boschivo e di interfaccia 2017
+dbu:usosuolo2008_lineari	Carta dell'Uso del Suolo 2008 - linee
+dbu:usosuolo2008_areali	Carta dell'Uso del Suolo 2008 - poligoni
+dbu:usosuolo2003	Carta dell'Uso del Suolo in scala 1:25.000 - 2003
+dbu:land_capability	Carta della capacita' d'uso dei suoli
+dbu:carta_permeabilita_2019	Carta della permeabilita' dei substrati della Sardegna 1:25000
+dbu:cut2_sardegna_agris_ras_view	Carta delle Unità delle Terre e della Capacità d'uso dei suoli della Sardegna
+dbu:cut2_trexenta_agris_ras_view	Carta delle Unità delle Terre e della Capacità d'uso dei suoli della Trexenta
+dbu:unita_terre	Carta delle Unità di Terre
+dbu:unita_terre_generale	Carta delle Unità di Terre generale
+dbu:usosuolocolture2008	Carta delle colture dell'Uso del Suolo
+dbu:geologiaareali	Carta geologica - Elementi areali
+dbu:geologialineari	Carta geologica - Elementi lineari
+dbu:geologiapuntuali	Carta geologica - Elementi puntuali
+dbu:acque	Catasto - Acque
+dbu:confini	Catasto - Confini
+dbu:fabbricati	Catasto - Fabbricati
+dbu:fiduciali	Catasto - Fiduciali
+dbu:linee	Catasto - Linee
+dbu:particelle	Catasto - Particelle
+dbu:simboli	Catasto - Simboli
+dbu:centri_antica_prima_formaz_rev	Centri di antica e prima formazione (rev)
+dbu:civici_accessibilita_cu	Civici centri urbani - Accessibilita'
+dbu:dbgt_10k_22_v05_00_caposaldo	DBGT10K_22_v05 - 00 Caposaldo
+dbu:dbgt_10k_22_v05_00_metainformazione	DBGT10K_22_v05 - 00 Metainformazione
+dbu:dbgt_10k_22_v05_00_porzione_territorio_restituito	DBGT10K_22_v05 - 00 Porzione Territorio Restituito
+dbu:dbgt_10k_22_v05_00_punto_appoggio_fotogrammetrico	DBGT10K_22_v05 - 00 Punto Appoggio Fotogrammetrico
+dbu:dbgt_10k_22_v05_00_vertice_rete	DBGT10K_22_v05 - 00 Vertice Rete
+dbu:dbgt_10k_22_v05_01_area_circolazione_ciclabile	DBGT10K_22_v05 - 01 Area Circolazione Ciclabile
+dbu:dbgt_10k_22_v05_01_area_circolazione_pedonale	DBGT10K_22_v05 - 01 Area Circolazione Pedonale
+dbu:dbgt_10k_22_v05_01_area_circolazione_veicolare	DBGT10K_22_v05 - 01 Area Circolazione Veicolare
+dbu:dbgt_10k_22_v05_01_area_stradale	DBGT10K_22_v05 - 01 Area Stradale
+dbu:dbgt_10k_22_v05_01_binario_industriale	DBGT10K_22_v05 - 01 Binario Industriale
+dbu:dbgt_10k_22_v05_01_elemento_ciclabile	DBGT10K_22_v05 - 01 Elemento Ciclabile
+dbu:dbgt_10k_22_v05_01_elemento_ferroviario	DBGT10K_22_v05 - 01 Elemento Ferroviario
+dbu:dbgt_10k_22_v05_01_elemento_stradale	DBGT10K_22_v05 - 01 Elemento Stradale
+dbu:dbgt_10k_22_v05_01_elemento_tranviario	DBGT10K_22_v05 - 01 Elemento Tranviario
+dbu:dbgt_10k_22_v05_01_elemento_viabilita_mista_secondaria	DBGT10K_22_v05 - 01 Elemento Viabilita Mista Secondaria
+dbu:dbgt_10k_22_v05_01_giunzione_ciclabile	DBGT10K_22_v05 - 01 Giunzione Ciclabile
+dbu:dbgt_10k_22_v05_01_giunzione_ferroviaria	DBGT10K_22_v05 - 01 Giunzione Ferroviaria
+dbu:dbgt_10k_22_v05_01_giunzione_stradale	DBGT10K_22_v05 - 01 Giunzione Stradale
+dbu:dbgt_10k_22_v05_01_giunzione_tranviaria	DBGT10K_22_v05 - 01 Giunzione Tranviaria
+dbu:dbgt_10k_22_v05_01_giunzione_viabilita_mista_secondaria	DBGT10K_22_v05 - 01 Giunzione Viabilita Mista Secondaria
+dbu:dbgt_10k_22_v05_01_rete_ciclabile	DBGT10K_22_v05 - 01 Rete Ciclabile
+dbu:dbgt_10k_22_v05_01_rete_ferroviaria	DBGT10K_22_v05 - 01 Rete Ferroviaria
+dbu:dbgt_10k_22_v05_01_rete_stradale	DBGT10K_22_v05 - 01 Rete Stradale
+dbu:dbgt_10k_22_v05_01_rete_viabilita_mista_secondaria	DBGT10K_22_v05 - 01 Rete Viabilita Mista Secondaria
+dbu:dbgt_10k_22_v05_01_sede_trasporto_ferro	DBGT10K_22_v05 - 01 Sede Trasporto Ferro
+dbu:dbgt_10k_22_v05_01_viabilita_mista_secondaria_arc	DBGT10K_22_v05 - 01 Viabilita Mista Secondaria Arc
+dbu:dbgt_10k_22_v05_01_viabilita_mista_secondaria_plg	DBGT10K_22_v05 - 01 Viabilita Mista Secondaria Plg
+dbu:dbgt_10k_22_v05_02_area_attrezzata	DBGT10K_22_v05 - 02 Area Attrezzata
+dbu:dbgt_10k_22_v05_02_argine_arc	DBGT10K_22_v05 - 02 Argine Arc
+dbu:dbgt_10k_22_v05_02_argine_plg	DBGT10K_22_v05 - 02 Argine Plg
+dbu:dbgt_10k_22_v05_02_attrezzatura_sportiva	DBGT10K_22_v05 - 02 Attrezzatura Sportiva
+dbu:dbgt_10k_22_v05_02_conduttura	DBGT10K_22_v05 - 02 Conduttura
+dbu:dbgt_10k_22_v05_02_diga_arc	DBGT10K_22_v05 - 02 Diga Arc
+dbu:dbgt_10k_22_v05_02_diga_plg	DBGT10K_22_v05 - 02 Diga Plg
+dbu:dbgt_10k_22_v05_02_edificio_ingombro_suolo	DBGT10K_22_v05 - 02 Edificio Ingombro Suolo
+dbu:dbgt_10k_22_v05_02_edificio_massima_estensione	DBGT10K_22_v05 - 02 Edificio Massima Estensione
+dbu:dbgt_10k_22_v05_02_edificio_minore_ingombro_suolo	DBGT10K_22_v05 - 02 Edificio Minore Ingombro Suolo
+dbu:dbgt_10k_22_v05_02_edificio_minore_massima_estensione	DBGT10K_22_v05 - 02 Edificio Minore Massima Estensione
+dbu:dbgt_10k_22_v05_02_elemento_copertura	DBGT10K_22_v05 - 02 Elemento Copertura
+dbu:dbgt_10k_22_v05_02_elemento_divisorio	DBGT10K_22_v05 - 02 Elemento Divisorio
+dbu:dbgt_10k_22_v05_02_galleria	DBGT10K_22_v05 - 02 Galleria
+dbu:dbgt_10k_22_v05_02_localizzazione_manufatto_industriale	DBGT10K_22_v05 - 02 Localizzazione Manufatto Industriale
+dbu:dbgt_10k_22_v05_02_localizzazione_manufatto_edilizio	DBGT10K_22_v05 - 02 Localizzazione manufatto edilizio
+dbu:dbgt_10k_22_v05_02_manufatto_industriale_plg	DBGT10K_22_v05 - 02 Manufatto Industriale Plg
+dbu:dbgt_10k_22_v05_02_manufatto_industriale_pts	DBGT10K_22_v05 - 02 Manufatto Industriale Pts
+dbu:dbgt_10k_22_v05_02_manufatto_monumentale_plg	DBGT10K_22_v05 - 02 Manufatto Monumentale Plg
+dbu:dbgt_10k_22_v05_02_manufatto_monumentale_pts	DBGT10K_22_v05 - 02 Manufatto Monumentale Pts
+dbu:dbgt_10k_22_v05_02_manufatto_trasporto_arc	DBGT10K_22_v05 - 02 Manufatto Trasporto Arc
+dbu:dbgt_10k_22_v05_02_manufatto_trasporto_plg	DBGT10K_22_v05 - 02 Manufatto Trasporto Plg
+dbu:dbgt_10k_22_v05_02_muro_divisione_arc	DBGT10K_22_v05 - 02 Muro Divisione Arc
+dbu:dbgt_10k_22_v05_02_muro_sostegno_arc	DBGT10K_22_v05 - 02 Muro Sostegno Arc
+dbu:dbgt_10k_22_v05_02_muro_sostegno_plg	DBGT10K_22_v05 - 02 Muro Sostegno Plg
+dbu:dbgt_10k_22_v05_02_opera_idraulica_regolazione_arc	DBGT10K_22_v05 - 02 Opera Idraulica Regolazione Arc
+dbu:dbgt_10k_22_v05_02_opera_idraulica_regolazione_plg	DBGT10K_22_v05 - 02 Opera Idraulica Regolazione Plg
+dbu:dbgt_10k_22_v05_02_opera_portuale_arc	DBGT10K_22_v05 - 02 Opera Portuale Arc
+dbu:dbgt_10k_22_v05_02_opera_portuale_plg	DBGT10K_22_v05 - 02 Opera Portuale Plg
+dbu:dbgt_10k_22_v05_02_palo	DBGT10K_22_v05 - 02 Palo
+dbu:dbgt_10k_22_v05_02_ponte_viadotto_cavalcavia	DBGT10K_22_v05 - 02 Ponte Viadotto Cavalcavia
+dbu:dbgt_10k_22_v05_02_sostegno_traliccio_plg	DBGT10K_22_v05 - 02 Sostegno Traliccio Plg
+dbu:dbgt_10k_22_v05_02_sostegno_traliccio_pts	DBGT10K_22_v05 - 02 Sostegno Traliccio Pts
+dbu:dbgt_10k_22_v05_03_estesa_amministrativa_pertinenza	DBGT10K_22_v05 - 03 Estesa Amministrativa Pertinenza
+dbu:dbgt_10k_22_v05_03_estesa_amministrativa_tracciato	DBGT10K_22_v05 - 03 Estesa Amministrativa Tracciato
+dbu:dbgt_10k_22_v05_04_affioramento_naturale_acqua	DBGT10K_22_v05 - 04 Affioramento Naturale Acqua
+dbu:dbgt_10k_22_v05_04_area_bagnata_corso_acqua_arc	DBGT10K_22_v05 - 04 Area Bagnata Corso Acqua Arc
+dbu:dbgt_10k_22_v05_04_area_bagnata_corso_acqua_plg	DBGT10K_22_v05 - 04 Area Bagnata Corso Acqua Plg
+dbu:dbgt_10k_22_v05_04_area_bagnata_corso_acqua_sponda	DBGT10K_22_v05 - 04 Area Bagnata Corso Acqua Sponda
+dbu:dbgt_10k_22_v05_04_asta_percorso	DBGT10K_22_v05 - 04 Asta Percorso
+dbu:dbgt_10k_22_v05_04_canale_percorso	DBGT10K_22_v05 - 04 Canale Percorso
+dbu:dbgt_10k_22_v05_04_canale_plg	DBGT10K_22_v05 - 04 Canale Plg
+dbu:dbgt_10k_22_v05_04_cascata	DBGT10K_22_v05 - 04 Cascata
+dbu:dbgt_10k_22_v05_04_condotta	DBGT10K_22_v05 - 04 Condotta
+dbu:dbgt_10k_22_v05_04_drenaggi_superficiali_arc	DBGT10K_22_v05 - 04 Drenaggi Superficiali Arc
+dbu:dbgt_10k_22_v05_04_drenaggi_superficiali_plg	DBGT10K_22_v05 - 04 Drenaggi Superficiali Plg
+dbu:dbgt_10k_22_v05_04_elemento_idrico	DBGT10K_22_v05 - 04 Elemento Idrico
+dbu:dbgt_10k_22_v05_04_invaso	DBGT10K_22_v05 - 04 Invaso
+dbu:dbgt_10k_22_v05_04_invaso_sponda	DBGT10K_22_v05 - 04 Invaso Sponda
+dbu:dbgt_10k_22_v05_04_linea_costa_marina	DBGT10K_22_v05 - 04 Linea Costa Marina
+dbu:dbgt_10k_22_v05_04_nodo_idrico	DBGT10K_22_v05 - 04 Nodo Idrico
+dbu:dbgt_10k_22_v05_04_reticolo_idrografico	DBGT10K_22_v05 - 04 Reticolo Idrografico
+dbu:dbgt_10k_22_v05_04_reticolo_idrografico_naturale	DBGT10K_22_v05 - 04 Reticolo Idrografico Naturale
+dbu:dbgt_10k_22_v05_04_specchio_acqua	DBGT10K_22_v05 - 04 Specchio Acqua
+dbu:dbgt_10k_22_v05_04_specchio_acqua_sponda	DBGT10K_22_v05 - 04 Specchio Acqua Sponda
+dbu:dbgt_10k_22_v05_05_area_in_trasformazione	DBGT10K_22_v05 - 05 Area In Trasformazione
+dbu:dbgt_10k_22_v05_05_area_scavo_discarica	DBGT10K_22_v05 - 05 Area Scavo Discarica
+dbu:dbgt_10k_22_v05_05_curva_livello	DBGT10K_22_v05 - 05 Curva Livello
+dbu:dbgt_10k_22_v05_05_forma_naturale_terreno_plg	DBGT10K_22_v05 - 05 Forma Naturale Terreno Plg
+dbu:dbgt_10k_22_v05_05_forma_naturale_terreno_pts	DBGT10K_22_v05 - 05 Forma Naturale Terreno Pts
+dbu:dbgt_10k_22_v05_05_punto_quotato	DBGT10K_22_v05 - 05 Punto Quotato
+dbu:dbgt_10k_22_v05_06_albero	DBGT10K_22_v05 - 06 Albero
+dbu:dbgt_10k_22_v05_06_area_priva_vegetazione	DBGT10K_22_v05 - 06 Area Priva Vegetazione
+dbu:dbgt_10k_22_v05_06_area_verde_arc	DBGT10K_22_v05 - 06 Area Verde Arc
+dbu:dbgt_10k_22_v05_06_area_verde_plg	DBGT10K_22_v05 - 06 Area Verde Plg
+dbu:dbgt_10k_22_v05_06_bosco	DBGT10K_22_v05 - 06 Bosco
+dbu:dbgt_10k_22_v05_06_coltura_agricola	DBGT10K_22_v05 - 06 Coltura Agricola
+dbu:dbgt_10k_22_v05_06_formazione_particolare	DBGT10K_22_v05 - 06 Formazione Particolare
+dbu:dbgt_10k_22_v05_06_pascolo_incolto	DBGT10K_22_v05 - 06 Pascolo Incolto
+dbu:dbgt_10k_22_v05_07_nodo_approvvigionamento_idrico	DBGT10K_22_v05 - 07 Nodo Approvvigionamento Idrico
+dbu:dbgt_10k_22_v05_07_nodo_rete_elettrica	DBGT10K_22_v05 - 07 Nodo Rete Elettrica
+dbu:dbgt_10k_22_v05_07_nodo_smaltimento_acque	DBGT10K_22_v05 - 07 Nodo Smaltimento Acque
+dbu:dbgt_10k_22_v05_07_tratta_approvvigionamento_idrico	DBGT10K_22_v05 - 07 Tratta Approvvigionamento Idrico
+dbu:dbgt_10k_22_v05_07_tratto_rete_elettrica	DBGT10K_22_v05 - 07 Tratto Rete Elettrica
+dbu:dbgt_10k_22_v05_08_scritta_cartografica_arc	DBGT10K_22_v05 - 08 Scritta Cartografica Arc
+dbu:dbgt_10k_22_v05_08_scritta_cartografica_pts	DBGT10K_22_v05 - 08 Scritta Cartografica Pts
+dbu:dbgt_10k_22_v05_09_citta_metropolitana	DBGT10K_22_v05 - 09 Citta Metropolitana
+dbu:dbgt_10k_22_v05_09_comune	DBGT10K_22_v05 - 09 Comune
+dbu:dbgt_10k_22_v05_09_comunita_montana	DBGT10K_22_v05 - 09 Comunita' montana
+dbu:dbgt_10k_22_v05_09_limite_comune	DBGT10K_22_v05 - 09 Limite Comune
+dbu:dbgt_10k_22_v05_09_provincia	DBGT10K_22_v05 - 09 Provincia
+dbu:dbgt_10k_22_v05_09_regione	DBGT10K_22_v05 - 09 Regione
+dbu:dbgt_10k_22_v05_10_area_estrattiva	DBGT10K_22_v05 - 10 Area Estrattiva
+dbu:dbgt_10k_22_v05_10_area_servizio_aeroportuale	DBGT10K_22_v05 - 10 Area Servizio Aeroportuale
+dbu:dbgt_10k_22_v05_10_unita_insediativa	DBGT10K_22_v05 - 10_unita_insediativa
+dbu:dbgt_10k_22_v05_simbologia_arc	DBGT10K_22_v05 - Simbologia arc
+dbu:dbgt_10k_22_v05_simbologia_plg	DBGT10K_22_v05 - Simbologia plg
+dbu:dbgt_10k_22_v05_simbologia_pts	DBGT10K_22_v05 - Simbologia pts
+dbu:ingombro_DTM_DSM_Alghero2008	DTM e DSM Alghero2008
+dbu:QU2k_DTM_DSM1m_centri_urbani_2013	DTM e DSM passo 1 metro dei centri urbani interni della Sardegna volo 2013
+dbu:distrettiasl	Distretti ASL
+dbu:elemento_idrico_strahler	Elemento idrico Strahler
+dbu:alberi_monumentali_2024_11_04	Elenco regionale Alberi monumentali d'Italia (agg. 04.11.2024)
+dbu:alberi_monumentali_2021_05_05	Elenco regionale Alberi monumentali d'Italia (agg. 05.05.2021)
+dbu:alberi_monumentali_2023_09_18	Elenco regionale Alberi monumentali d'Italia (agg. 18.09.2023)
+dbu:alberi_monumentali_2019_04_19	Elenco regionale Alberi monumentali d'Italia (agg. 19.04.2019)
+dbu:alberi_monumentali_2025_10_23	Elenco regionale Alberi monumentali d'Italia (agg. 23.10.2025)
+dbu:alberi_monumentali_2020_07_24	Elenco regionale Alberi monumentali d'Italia (agg. 24.07.2020)
+dbu:alberi_monumentali_2022_07_26	Elenco regionale Alberi monumentali d'Italia (agg. 26.07.2022)
+dbu:poisentierienteforeste	Ente Foreste - Punti di interesse (sentieri)
+dbu:poienteforeste	Ente Foreste - Punti di interesse P.O.R. 4.14 (2000-2006)
+dbu:sentieri	Ente Foreste - Sentieri P.O.R. 4.14 (2000-2006)
+dbu:unitagestionalibase	Ente Foreste - Unità gestionali di base
+dbu:graficovolo1998_sitfa	Foto Aeree della fascia costiera 1998 - grafici di  volo
+dbu:graficovolo1968_sitfa	Foto aeree EIRA 1968 - grafici di volo
+dbu:graficovolo1987_sitfa	Foto aeree dei centri urbani 1987 - grafici di volo
+dbu:graficovolocosta1987_sitfa	Foto aeree della fascia costiera 1987 - grafici di volo
+dbu:graficovolo1995_sitfa	Foto aeree della fascia costiera 1995 - grafici di volo
+dbu:graficovolo1999_sitfa	Foto aeree della fascia costiera 1999 - grafici di volo
+dbu:graficovolo2001_sitfa	Foto aeree della fascia costiera 2001 - grafici di volo
+dbu:graficovolo2002_sitfa	Foto aeree della fascia costiera 2002 - grafici di volo
+dbu:graficoacquisizionespot5xs	Immagini satellitari SPOT 5 - Grafico di acquisizione immagini multispettrali
+dbu:graficoacquisizionespot5p	Immagini satellitari SPOT 5 - Grafico di acquisizione immagini pancromatiche
+dbu:ingombro_DTM_DSM_MATTM	Ingombro effettivo dei DTM e DSM del MATTM
+dbu:INVILUPPIIMMAGINI	Inviluppi foto aeree e immagini satellitari
+dbu:limiti_amministr_com_ctr	Limiti amministrativi comunali CTR
+dbu:limiti_amministr_prov_ctr	Limiti amministrativi provinciali CTR
+dbu:limiti_amministr_prov_lr2003	Limiti amministrativi provinciali LR2003
+dbu:limite_amministr_reg_ctr	Limiti amministrativi regionali CTR
+dbu:linee_separazione_dbgt2k	Linee di separazione dei DBGT comunali
+dbu:luoghi_della_cultura_view_archeologia_industriale	Luoghi della cultura: archeologia industriale
+dbu:luoghi_della_cultura_view_parco_archeologico	Luoghi della cultura: area o parco archeologico
+dbu:luoghi_della_cultura_view_monumenti_naturali	Luoghi della cultura: monumenti naturali
+dbu:luoghi_della_cultura_view_monumenti	Luoghi della cultura: monumenti o complessi monumentali
+dbu:luoghi_della_cultura_view_musei	Luoghi della cultura: musei
+dbu:curve_number	Mappa del Curve Number a scala regionale
+dbu:strum_urb_20_01_2026_view	Monitoraggio strumenti urbanistici comunali
+dbu:pai_danno_potenziale_rev_72	PAI - Danno Potenziale Rev. Dic. 25
+dbu:pai_danno_potenziale_rev_dic_23	PAI - Danno Potenziale Rev. Dic_23
+dbu:pai_pericolo_geomorfologico_rev_72	PAI - Pericolo Geomorfologico Rev. Dic. 25
+dbu:pai_pericolo_geomorfologico_rev_dic_23	PAI - Pericolo Geomorfologico Rev. Dic_23
+dbu:pai_pericolo_idraulico_rev_72	PAI - Pericolo Idraulico Rev. Dic. 25
+dbu:pai_pericolo_idraulico_rev_dic_23	PAI - Pericolo Idraulico Rev. Dic_23
+dbu:pai_rischio_geomorfologico_rev_72	PAI - Rischio Geomorfologico Rev. Dic. 25
+dbu:pai_rischio_geomorfologico_rev_dic_23	PAI - Rischio Geomorfologico Rev. Dic_23
+dbu:pai_rischio_idraulico_rev_72	PAI - Rischio Idraulico Rev. Dic. 25
+dbu:pai_rischio_idraulico_rev_dic_23	PAI - Rischio Idraulico Rev. Dic_23
+dbu:alberimonumentali	PPR06 - Alberi monumentali
+dbu:ambitipaesaggio	PPR06 - Ambiti di paesaggio
+dbu:ambitipaesaggiostampa	PPR06 - Ambiti di paesaggio - Limiti d'ambito
+dbu:areequotasuperiore900m	PPR06 - Aree a quota superiore ai 900 m s.l.m.
+dbu:areebonifica	PPR06 - Aree della bonifica
+dbu:areeorganizzazionemineraria	PPR06 - Aree della organizzazione mineraria
+dbu:areesalinestoriche	PPR06 - Aree delle saline storiche
+dbu:areeinteressebotanicofitogeogr	PPR06 - Aree di notevole interesse botanico-fitogeografico
+dbu:areeinteressefaunistico	PPR06 - Aree di notevole interesse faunistico
+dbu:componentiinsediativo_b	PPR06 - Aree estrattive
+dbu:areegestspecialeenteforeste	PPR06 - Aree gestione speciale ente foreste
+dbu:areeinteressateimpiantieolici	PPR06 - Aree interessate da impianti eolici
+dbu:areeminerariedismesse	PPR06 - Aree minerarie dismesse
+dbu:beniidentitari	PPR06 - Beni identitari storico culturali puntuali ex artt. 5 e 9 N.T.A.
+dbu:benipaesaggisticiexart143_plg	PPR06 - Beni paesaggistici storico culturali areali ex art. 143 D.Lgs. 42/04 e succ. mod.
+dbu:benipaesaggisticiexart143_pts	PPR06 - Beni paesaggistici storico culturali puntuali ex art. 143 D.Lgs. 42/04 e succ. mod.
+dbu:benipaesaggisticiexart136_142	PPR06 - Beni paesaggistici storico culturali puntuali ex artt. 136 e 142 D.Lgs. 42/04 e succ. mod.
+dbu:centraleelettrica	PPR06 - Centrale elettrica
+dbu:componentiinsediativo_a	PPR06 - Centri abitati
+dbu:ciclorifiuti	PPR06 - Ciclo dei rifiuti
+dbu:componentiambientali	PPR06 - Componenti di paesaggio a valenza ambientale
+dbu:condottaidrica	PPR06 - Condotta idrica
+dbu:curvelivello25k	PPR06 - Curve di livello 25K
+dbu:depuratori	PPR06 - Depuratori
+dbu:discariche	PPR06 - Discariche
+dbu:edificatoctr	PPR06 - Edificato CTR
+dbu:fasciacostiera	PPR06 - Fascia costiera
+dbu:fascia_costiera_dbgt10k_22	PPR06 - Fascia costiera poligonale su DBGT_10K_22_V02
+dbu:fiumitorrenti_plg	PPR06 - Fiumi torrenti e altri corsi d'acqua (Elementi areali)
+dbu:fiumitorrenti_arc	PPR06 - Fiumi torrenti e altri corsi d'acqua (Elementi lineari)
+dbu:grandiareeindustriali	PPR06 - Grandi Aree Industriali
+dbu:grandiareeindustriali_rev	PPR06 - Grandi Aree Industriali (rev)
+dbu:grandiareeindus_dgr1624_280317	PPR06 - Grandi Aree Industriali D.G.R. n 16/24 del 28/03/2017
+dbu:grottecaverne	PPR06 - Grotte e caverne
+dbu:impiantiferroviari	PPR06 - Impianti ferroviari lineari
+dbu:laghiinvasistagni	PPR06 - Laghi naturali, invasi artificiali, stagni e lagune
+dbu:lineacostappr	PPR06 - Linea costa
+dbu:lineaelettrica	PPR06 - Linee elettriche
+dbu:monumentinatistituitilr31_89	PPR06 - Monumenti naturali istituiti dalla L.R. 31/89
+dbu:noditrasporti	PPR06 - Nodi dei trasporti
+dbu:oasipermanentiprotfaunistica	PPR06 - Oasi permanenti di protezione faunistica
+dbu:parchiareeprotettenazlqn394_91	PPR06 - Parchi e aree protette nazionali l.q.n. 394/91
+dbu:parchieolici	PPR06 - Parchi eolici
+dbu:parcogeomambstor_dm08092016	PPR06 - Parco geominerario Storico Ambientale DM 08.09.2016
+dbu:parcogeomambientalestorico	PPR06 - Parco geominerario ambientale e storico
+dbu:retestradale	PPR06 - Rete stradale
+dbu:saline	PPR06 - Saline
+dbu:scavi	PPR06 - Scavi
+dbu:sistemaregionaleparchi	PPR06 - Sistema regionale parchi, riserve, e monumenti naturali
+dbu:sitiinteressecomunitario	PPR06 - Siti di interesse comunitario
+dbu:sitiinquinati	PPR06 - Siti inquinati
+dbu:toponimippr	PPR06 - Toponimi
+dbu:componentiinsediativo_c	PPR06 - Turistico produttivo infrastrutture
+dbu:vulcani	PPR06 - Vulcani
+dbu:zoneprotezionespeciale	PPR06 - Zone di protezione speciale
+dbu:parchinazionali	Parchi Nazionali della Sardegna (dati indicativi)
+dbu:graficovolo_centrimatrice	Piano di volo delle foto dei centri matrice (pictometry)
+dbu:graficovolo_centrimatrice_e	Piano di volo delle foto dei centri matrice (pictometry) - Vista Est
+dbu:graficovolo_centrimatrice_z	Piano di volo delle foto dei centri matrice (pictometry) - Vista zenitale
+dbu:graficovolo_centrimatrice_n	Piano di volo delle foto dei centri matrice (pictometry) - vista Nord
+dbu:graficovolo_centrimatrice_ne	Piano di volo delle foto dei centri matrice (pictometry) - vista Nord-Est
+dbu:graficovolo_centrimatrice_no	Piano di volo delle foto dei centri matrice (pictometry) - vista Nord-Ovest
+dbu:graficovolo_centrimatrice_w	Piano di volo delle foto dei centri matrice (pictometry) - vista Ovest
+dbu:graficovolo_centrimatrice_s	Piano di volo delle foto dei centri matrice (pictometry) - vista Sud
+dbu:graficovolo_centrimatrice_se	Piano di volo delle foto dei centri matrice (pictometry) - vista Sud-Est
+dbu:graficovolo_centrimatrice_so	Piano di volo delle foto dei centri matrice (pictometry) - vista Sud-Ovest
+dbu:poigenerici	Punti di interesse generici
+dbu:poistruttureturistiche	Punti di interesse strutture turistiche
+dbu:QU_ROMA40_NOR	QU_ROMA40_NOR
+dbu:QU50k_DTM10m	Quadro d'unione del DTM passo 10m
+dbu:QU2k_fasciacostiera2008_DTM5m	Quadro d'unione del modello digitale passo 5 m fascia costiera 2008
+dbu:QU10k_MATTM_fascefluviali	Quadro di unione alla scala 1:10.000 dei DSM FIRST e LAST e del DTM con passo 1 m relativi alle fasce fluviali
+dbu:QU10k_MATTM_costagallura	Quadro di unione alla scala 1:10.000 dei DSM sia FIRST che LAST e del DTM con passo 1m relativi alla costa della Gallura
+dbu:QU10k_MATTM_areecritiche	Quadro di unione alla scala 1:10.000 del DTM e dei DSM con passo 1 m relativi alle aree critiche
+dbu:qu10k_orto_date	Quadro di unione alla scala 1:10.000 delle ortofoto della Sardegna
+dbu:qu_dbgt2k_cu	Quadro di unione dei mosaici 2K dei DBGT comunali
+dbu:quadrounione_ortozenit_cm	Quadro di unione dei mosaici delle ortofoto dei centri matrice della Sardegna
+dbu:QU2k_fasciacostiera2008_DTM_DSM1m	Quadro di unione del modello digitale passo 1m fascia costiera 2008
+dbu:QU2k_date_voli_ortofoto	Quadro di unione delle mappe alla scala 1:2000 della Sardegna per la consultazione delle date dei voli
+dbu:qu5k_ctr_download	Quadro di unione delle sezioni della CTR della Sardegna alla scala 1:5.000
+dbu:qu10k_ctr_dbgt10k_download	Quadro di unione delle sezioni della CTR e del DBGT della Sardegna alla scala 1:10.000
+dbu:qu_orto5k_date	Quadro di unione ortofoto scala 1:5.000
+dbu:qualita_aria_agglom_cagliari	Qualita dell'aria - Agglomerato di Cagliari
+dbu:rep2017_beni_archeologici	Repertorio beni 2017 - Beni culturali archeologici
+dbu:rep2017_beni_architettonici	Repertorio beni 2017 - Beni culturali architettonici
+dbu:rep2017_beni_identitari	Repertorio beni 2017 - Beni identitari
+dbu:rep2017_beni_paesaggistici	Repertorio beni 2017 - Beni paesaggistici
+dbu:rep2017_piv	Repertorio beni 2017 - Proposte di Insussistenza vincolo
+dbu:sis_baie_prom_scog_isole_fal	Sistemi a baie e promontori, scogli e piccole isole, falesie e versanti costieri
+dbu:centroidi_chirotterofauna	Siti della chirotterofauna
+dbu:top_macrotoponimi	Toponimi dei capoluoghi comunali della Sardegna
+dbu:idt_tp09g_linee_base	Toponimi della Sardegna
+dbu:toponimi_stradali_cu	Toponimi stradali centri urbani
+dbu:unita_ammissione_boschi	Unità di ammissione (boschi) del registro regionale dei materiali di base ex D. Lgs 10.11.2003, n. 386
+dbu:vincolo_idrogeologico_sardegna_rdl_3267_1923	Vincolo Idrogeologico ai sensi del RDL 3267/1923
+dbu:zoneallertaidrogeologica	Zone di allerta identificate dalla Protezione civile - 2009
+dbu:zoneallertaincendiprai2016	Zone di allerta incendi - PRAI 2016
+dbu:usi_civici_regionali	Zone gravate da usi civici
+dbu:zone_umide_costiere	Zone umide costiere
+dbu:zone_umide_costiere_rev	Zone umide costiere (rev)
+dbu:adeguamento_puc	adeguamento_puc
+dbu:dbgt10k_scarpate_line	dbgt10k_scarpate_line
+dbu:dbgt_10k_22_v05_07_nodo_rete_telecomunicazione	dbgt_10k_22_v05_07_nodo_rete_telecomunicazione
+dbu:strade	strade
+dbu:testi	testi
