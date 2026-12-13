@@ -1,0 +1,16 @@
+{
+  "sardegna_webgis2": "https://webgis2.regione.sardegna.it/geoserver/ows?service=WFS&version=1.1.0&request=GetCapabilities",
+  "sardegna_webgis": "https://webgis.regione.sardegna.it/geoserver/ows?service=WFS&version=1.1.0&request=GetCapabilities",
+  "veneto_idt2": "https://idt2-geoserver.regione.veneto.it/geoserver/wfs?service=WFS&version=1.1.0&request=GetCapabilities",
+  "lombardia_geoportale": "https://www.cartografia.servizirl.it/arcgis2/services/territorio/PGT_TavolaPrevisioni/MapServer/WFSServer?request=GetCapabilities&service=WFS",
+  "lombardia_geoportale_alt": "https://www.geoportale.regione.lombardia.it/geoserver/ows?service=WFS&request=GetCapabilities",
+  "emilia_romagna": "https://servizigis.regione.emilia-romagna.it/wfs/uso_del_suolo?service=WFS&request=GetCapabilities",
+  "emilia_romagna_prg": "https://servizigis.regione.emilia-romagna.it/wfs/prg?service=WFS&request=GetCapabilities",
+  "piemonte_csi": "https://geoservices.csi.it/ms/wfs/taims/rp-01/taimswfs/prg?service=WFS&version=1.1.0&request=getCapabilities",
+  "torino_prg": "https://geomap.reteunitaria.piemonte.it/ws/siccms/coto-01/wfsg01/wfs_sicc23_prg_azzonamento?service=WFS&request=getCapabilities",
+  "bolzano": "https://geoservices1.civis.bz.it/geoserver/p_bz-Planning/ows?service=WFS&request=GetCapabilities",
+  "toscana": "https://www502.regione.toscana.it/wfsvector/com.rt.wfs.RTmap/wfs?map=wfspianificazione&service=WFS&request=GetCapabilities",
+  "liguria": "https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&request=GetCapabilities",
+  "marche": "https://wms.cartografia.marche.it/geoserver/ows?service=WFS&request=GetCapabilities",
+  "puglia": "http://webapps.sit.puglia.it/arcgis/services/BaseMaps/DBPRG/MapServer/WFSServer?request=GetCapabilities&service=WFS"
+}
