@@ -1,0 +1,49 @@
+veneto_zone_pi: errore HTTPSConnectionPool(host='idt2-geoserver.regione.veneto.it', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rv%3Azonizzazione_072026&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=5000&startIndex=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='idt2-geoserver.regione.veneto.it', port=443) at 0x707e66a7b610>, 'Connection to idt2-geoserver.regione.veneto.it timed out. (connect timeout=300)'))
+veneto_tessuto: errore HTTPSConnectionPool(host='idt2-geoserver.regione.veneto.it', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rv%3Ac1103015400_tessutourbanizzato&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=5000&startIndex=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='idt2-geoserver.regione.veneto.it', port=443) at 0x707e66a916d0>, 'Connection to idt2-geoserver.regione.veneto.it timed out. (connect timeout=300)'))
+sardegna_strumenti: 377 oggetti
+sardegna_centri_storici: 544 oggetti
+liguria_M1788_L5501: 456 oggetti
+liguria_M1787_L5479: 664 oggetti
+liguria_M1791_L5549: 418 oggetti
+liguria_M1783_L5398: 55 oggetti
+liguria_M1780_L5346: 342 oggetti
+liguria_M1790_L5527: 290 oggetti
+liguria_M1779_L5324: 336 oggetti
+liguria_M1903_L6247: 126 oggetti
+liguria_M2131_L7284: 299 oggetti
+liguria_M1778_L5302: 385 oggetti
+liguria_M1773_L5244: 180 oggetti
+liguria_M1777_L5280: 448 oggetti
+liguria_M2297_L8576: 189 oggetti
+liguria_M2296_L8553: 84 oggetti
+liguria_M2294_L8521: 114 oggetti
+liguria_M2288_L8452: 226 oggetti
+liguria_M2377_L8921: 106 oggetti
+liguria_M2376_L8899: 567 oggetti
+liguria_M2375_L8877: 750 oggetti
+liguria_M1786_L5457: 413 oggetti
+liguria_M1785_L5435: 34 oggetti
+  M2289:L8478: '<?xml version="1.0" encoding="UTF-8"?><ows:ExceptionReport xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0.0" xsi:schemaLocation="http://www.opengis.net/ows/1.1 http://geoservizi.regione.liguria'
+liguria_M2289_L8478: errore 400 Client Error:  for url: https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=M2289%3AL8478&outputFormat=application%2Fjson&srsName=EPSG%3A4326
+  M1768:L5173: '<?xml version="1.0" encoding="UTF-8"?><ows:ExceptionReport xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0.0" xsi:schemaLocation="http://www.opengis.net/ows/1.1 http://geoservizi.regione.liguria'
+liguria_M1768_L5173: errore 400 Client Error:  for url: https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=M1768%3AL5173&outputFormat=application%2Fjson&srsName=EPSG%3A4326
+liguria_M1784_L5402: 4 oggetti
+liguria_M1796_L5592: 47 oggetti
+liguria_M1792_L5553: 0 oggetti
+liguria_M1781_L5350: 0 oggetti
+liguria_M1782_L5365: 0 oggetti
+liguria_M2287_L8423: 0 oggetti
+liguria_M2286_L8407: 121 oggetti
+liguria_M2285_L8392: 0 oggetti
+liguria_M2284_L8377: 0 oggetti
+liguria_M2283_L8361: 0 oggetti
+liguria_M2291_L8490: 243 oggetti
+liguria_M2282_L8346: 60 oggetti
+liguria_M2280_L8331: 6 oggetti
+liguria_M1769_L5177: 47 oggetti
+  M1772:L5210: '<?xml version="1.0" encoding="UTF-8"?><ows:ExceptionReport xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0.0" xsi:schemaLocation="http://www.opengis.net/ows/1.1 http://geoservizi.regione.liguria'
+liguria_M1772_L5210: errore 400 Client Error:  for url: https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=M1772%3AL5210&outputFormat=application%2Fjson&srsName=EPSG%3A4326
+  M1770:L5192: '<?xml version="1.0" encoding="UTF-8"?><ows:ExceptionReport xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0.0" xsi:schemaLocation="http://www.opengis.net/ows/1.1 http://geoservizi.regione.liguria'
+liguria_M1770_L5192: errore 400 Client Error:  for url: https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=M1770%3AL5192&outputFormat=application%2Fjson&srsName=EPSG%3A4326
+  M1764:L5144: '<?xml version="1.0" encoding="UTF-8"?><ows:ExceptionReport xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.0.0" xsi:schemaLocation="http://www.opengis.net/ows/1.1 http://geoservizi.regione.liguria'
+liguria_M1764_L5144: errore 400 Client Error:  for url: https://geoservizi.regione.liguria.it/geoserver/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=M1764%3AL5144&outputFormat=application%2Fjson&srsName=EPSG%3A4326
