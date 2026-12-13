@@ -35,6 +35,12 @@ for nome, url in fonti.items():
         report.append(f"- non raggiungibile: {str(e)[:200]}")
         report.append("")
         continue
+    if "request=getfeature" in url.lower():
+        # risposta grezza di una GetFeature (per livelli che non escono in GeoJSON)
+        (OUT / f"{nome}_risposta.txt").write_text(r.text[:20000], encoding="utf-8")
+        report.append(f"- GetFeature: {len(r.content)} byte, inizio: {r.text[:300]!r}")
+        report.append("")
+        continue
     if "f=json" in url:
         # catalogo ArcGIS REST: cartelle e servizi (MapServer/FeatureServer) da cercare
         try:

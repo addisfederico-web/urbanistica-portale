@@ -108,6 +108,11 @@ def scrivi_geojson(percorso, oggetti, fonte):
 def main():
     sorgenti = json.loads(Path("sorgenti.json").read_text(encoding="utf-8"))
     indice = []
+    # lettura precedente: se una fonte non risponde i suoi file restano e l'indice conserva i conteggi
+    precedente = {}
+    if (DATI / "indice_fonti.csv").exists():
+        with open(DATI / "indice_fonti.csv", encoding="utf-8") as f:
+            precedente = {r["id"]: r for r in csv.DictReader(f)}
     for s in sorgenti:
         cartella = DATI / nome_file(s["regione"].lower()) / s["tipo"]
         fonte = {"ente": f"Regione {s['regione']}", "servizio": s["wfs"], "livello": s["layer"]}
@@ -115,7 +120,15 @@ def main():
             oggetti = scarica_livello(s["wfs"], s["layer"])
         except Exception as e:  # noqa: BLE001
             print(f"{s['id']}: errore {e}")
-            indice.append({**s, "oggetti": 0, "letto_il": OGGI, "errore": str(e)[:200]})
+            prima = precedente.get(s["id"], {})
+            indice.append({**s, "oggetti": prima.get("oggetti", 0), "letto_il": prima.get("letto_il", ""),
+                           "errore": f"{OGGI}: {str(e)[:200]} (restano i dati letti il {prima.get('letto_il') or '-'})"})
+            continue
+        if not oggetti:
+            print(f"{s['id']}: nessun oggetto restituito")
+            prima = precedente.get(s["id"], {})
+            indice.append({**s, "oggetti": prima.get("oggetti", 0), "letto_il": prima.get("letto_il", ""),
+                           "errore": f"{OGGI}: nessun oggetto restituito"})
             continue
         if s.get("senza_geometria"):
             cartella.mkdir(parents=True, exist_ok=True)

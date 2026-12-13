@@ -1,6 +1,6 @@
 id,regione,tipo,wfs,layer,campo_comune,senza_geometria,oggetti,letto_il,errore
-veneto_zone_pi,Veneto,zone,https://idt2-geoserver.regione.veneto.it/geoserver/wfs,rv:zonizzazione_072026,cod_istat,,0,2026-12-13,"HTTPSConnectionPool(host='idt2-geoserver.regione.veneto.it', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rv%3Azonizzazione_072026&ou"
-veneto_tessuto,Veneto,tessuto_urbanizzato,https://idt2-geoserver.regione.veneto.it/geoserver/wfs,rv:c1103015400_tessutourbanizzato,,,0,2026-12-13,"HTTPSConnectionPool(host='idt2-geoserver.regione.veneto.it', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rv%3Ac1103015400_tessutourb"
+veneto_zone_pi,Veneto,zone,https://idt2-geoserver.regione.veneto.it/geoserver/wfs,rv:zonizzazione_072026,cod_istat,,386392,2026-12-13,2026-12-14: server regionale non raggiungibile (restano i dati letti il 2026-12-13)
+veneto_tessuto,Veneto,tessuto_urbanizzato,https://idt2-geoserver.regione.veneto.it/geoserver/wfs,rv:c1103015400_tessutourbanizzato,,,168724,2026-12-13,2026-12-14: server regionale non raggiungibile (restano i dati letti il 2026-12-13)
 sardegna_strumenti,Sardegna,strumenti,https://webgis2.regione.sardegna.it/geoserver/ows,dbu:strum_urb_20_01_2026_view,,True,377,2026-12-13,
 sardegna_centri_storici,Sardegna,centri_storici,https://webgis2.regione.sardegna.it/geoserver/ows,dbu:centri_antica_prima_formaz_rev,,,544,2026-12-13,
 liguria_M1788_L5501,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1788:L5501,,,456,2026-12-13,
@@ -43,5 +43,3 @@ liguria_M1769_L5177,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver
 liguria_M1772_L5210,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1772:L5210,,,0,2026-12-13,400: java.lang.RuntimeException: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.RuntimeException: Error retrieving FeatureType L5210Exception is: Cannot find JNDI data source
 liguria_M1770_L5192,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1770:L5192,,,0,2026-12-13,400: java.lang.RuntimeException: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.RuntimeException: Error retrieving FeatureType L5192Exception is: Cannot find JNDI data source
 liguria_M1764_L5144,Liguria,zone,https://geoservizi.regione.liguria.it/geoserver/ows,M1764:L5144,,,0,2026-12-13,400: java.lang.RuntimeException: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.RuntimeException: Error retrieving FeatureType L5144Exception is: Cannot find JNDI data source
-bolzano_zone_piano,bolzano,zone,https://geoservices8.civis.bz.it/geoserver/p_bz-Inspire/ows,p_bz-Inspire:LandUse.ZoningElement,,,0,2026-12-13,
-bolzano_piani,bolzano,piani,https://geoservices8.civis.bz.it/geoserver/p_bz-Inspire/ows,p_bz-Inspire:LandUse.SpatialPlan,,,0,2026-12-13,

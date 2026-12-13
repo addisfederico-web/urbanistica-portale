@@ -308,19 +308,5 @@
     "tipo": "zone",
     "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
     "layer": "M1764:L5144"
-  },
-  {
-    "id": "bolzano_zone_piano",
-    "regione": "bolzano",
-    "tipo": "zone",
-    "wfs": "https://geoservices8.civis.bz.it/geoserver/p_bz-Inspire/ows",
-    "layer": "p_bz-Inspire:LandUse.ZoningElement"
-  },
-  {
-    "id": "bolzano_piani",
-    "regione": "bolzano",
-    "tipo": "piani",
-    "wfs": "https://geoservices8.civis.bz.it/geoserver/p_bz-Inspire/ows",
-    "layer": "p_bz-Inspire:LandUse.SpatialPlan"
   }
 ]
