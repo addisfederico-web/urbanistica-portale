@@ -1,5 +1,5 @@
-veneto_zone_pi: 386392 oggetti
-veneto_tessuto: 168724 oggetti
+veneto_zone_pi: errore HTTPSConnectionPool(host='idt2-geoserver.regione.veneto.it', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rv%3Azonizzazione_072026&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=5000&startIndex=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='idt2-geoserver.regione.veneto.it', port=443) at 0x7b3719ca1590>, 'Connection to idt2-geoserver.regione.veneto.it timed out. (connect timeout=300)'))
+veneto_tessuto: errore HTTPSConnectionPool(host='idt2-geoserver.regione.veneto.it', port=443): Max retries exceeded with url: /geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rv%3Ac1103015400_tessutourbanizzato&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=5000&startIndex=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='idt2-geoserver.regione.veneto.it', port=443) at 0x7b3719ca1450>, 'Connection to idt2-geoserver.regione.veneto.it timed out. (connect timeout=300)'))
 sardegna_strumenti: 377 oggetti
 sardegna_centri_storici: 544 oggetti
 liguria_M1788_L5501: 456 oggetti
@@ -47,3 +47,5 @@ liguria_M1770_L5192: errore 400: java.lang.RuntimeException: com.google.common.u
 com.google.common.util.concurrent.UncheckedExecut
 liguria_M1764_L5144: errore 400: java.lang.RuntimeException: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.RuntimeException: Error retrieving FeatureType L5144Exception is: Cannot find JNDI data source: java:comp/env/jdbc/sug_savona:datasiel_db@10.20.4.125
 com.google.common.util.concurrent.UncheckedExecut
+bolzano_zone_piano: 0 oggetti
+bolzano_piani: 0 oggetti
