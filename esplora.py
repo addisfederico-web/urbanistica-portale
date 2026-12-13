@@ -31,9 +31,35 @@ for nome, url in fonti.items():
     try:
         r = requests.get(url, headers=UA, timeout=90)
         r.raise_for_status()
-        xml = etree.fromstring(r.content)
     except Exception as e:  # noqa: BLE001
         report.append(f"- non raggiungibile: {str(e)[:200]}")
+        report.append("")
+        continue
+    if "f=json" in url:
+        # catalogo ArcGIS REST: cartelle e servizi (MapServer/FeatureServer) da cercare
+        try:
+            cat = r.json()
+        except ValueError:
+            report.append(f"- risposta non JSON: {r.text[:200]!r}")
+            report.append("")
+            continue
+        servizi = [f"{x.get('name')} ({x.get('type')})" for x in cat.get("services", [])]
+        cartelle = cat.get("folders", [])
+        (OUT / f"{nome}_catalogo.txt").write_text("\n".join(cartelle + servizi), encoding="utf-8")
+        report.append(f"- cartelle: {', '.join(cartelle[:60])}")
+        report.append(f"- servizi: {len(servizi)}; urbanistici: " + ", ".join(x for x in servizi if PAROLE.search(x))[:1500])
+        report.append("")
+        continue
+    try:
+        xml = etree.fromstring(r.content)
+    except Exception as e:  # noqa: BLE001
+        report.append(f"- risposta non XML: {str(e)[:120]} {r.text[:150]!r}")
+        report.append("")
+        continue
+    if "service=WMS" in url.upper().replace("SERVICE=WMS", "service=WMS") or xml.tag.endswith("WMS_Capabilities") or xml.tag.endswith("WMT_MS_Capabilities"):
+        nomi = [(l.findtext("{*}Name") or "", l.findtext("{*}Title") or "") for l in xml.iter("{*}Layer")]
+        (OUT / f"{nome}_livelli_wms.txt").write_text("\n".join(f"{n}\t{t}" for n, t in nomi), encoding="utf-8")
+        report.append(f"- WMS (solo immagini) con {len(nomi)} livelli: " + "; ".join(f"{n} {t}" for n, t in nomi[:30])[:1500])
         report.append("")
         continue
     livelli = []
@@ -46,7 +72,7 @@ for nome, url in fonti.items():
     (OUT / f"{nome}_livelli.txt").write_text("\n".join(f"{n}\t{t}" for n, t, _ in livelli), encoding="utf-8")
     trovati = [l for l in livelli if PAROLE.search(" ".join(l))]
     report.append(f"- livelli urbanistici candidati: {len(trovati)}")
-    for n, t, a in trovati[:40]:
+    for n, t, a in trovati[:25]:
         report.append(f"  - `{n}` — {t}")
         try:
             d = requests.get(con_parametri(url, request="DescribeFeatureType", typeName=n), headers=UA, timeout=60)
