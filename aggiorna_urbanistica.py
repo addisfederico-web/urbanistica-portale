@@ -10,6 +10,7 @@ import datetime as dt
 import json
 import math
 import re
+import time
 from collections import defaultdict
 from pathlib import Path
 
@@ -29,22 +30,41 @@ def arrotonda(coord):
     return [arrotonda(c) for c in coord]
 
 
+def richiesta(wfs, par, timeout):
+    """GET con nuovi tentativi sugli errori di rete e del server (i geoserver regionali cadono spesso)."""
+    for tentativo in range(5):
+        try:
+            r = requests.get(wfs, params=par, headers=UA, timeout=timeout)
+            if r.status_code < 500:
+                return r
+        except requests.RequestException:
+            if tentativo == 4:
+                raise
+        time.sleep(30 * (tentativo + 1))
+    return r
+
+
+def errore_wfs(r):
+    m = re.search(r"<ows:ExceptionText>(.*?)</ows:ExceptionText>", r.text, flags=re.S)
+    return f"{r.status_code}: {(m.group(1) if m else r.text)[:300].strip()}"
+
+
 def scarica_livello(wfs, layer):
     oggetti, start = [], 0
     while True:
         par = {"service": "WFS", "version": "2.0.0", "request": "GetFeature", "typeNames": layer,
                "outputFormat": "application/json", "srsName": "EPSG:4326", "count": PAGINA, "startIndex": start}
-        r = requests.get(wfs, params=par, headers=UA, timeout=300)
+        r = richiesta(wfs, par, 300)
         if r.status_code == 400 and start == 0:
             # livelli senza chiave primaria (viste): GeoServer non sa paginarli, si scaricano in una volta
             par.pop("count")
             par.pop("startIndex")
-            r = requests.get(wfs, params=par, headers=UA, timeout=600)
-            if r.status_code == 400:
-                print(f"  {layer}: {r.text[:300]!r}")
-            r.raise_for_status()
+            r = richiesta(wfs, par, 600)
+            if r.status_code != 200:
+                raise RuntimeError(errore_wfs(r))
             return r.json().get("features", [])
-        r.raise_for_status()
+        if r.status_code != 200:
+            raise RuntimeError(errore_wfs(r))
         blocco = r.json().get("features", [])
         oggetti.extend(blocco)
         if len(blocco) < PAGINA:
