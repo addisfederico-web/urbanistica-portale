@@ -1,0 +1,11 @@
+PRGAzzonamento	Citta' di Torino - PRG Azzonamento
+PUSP	Progetti unitari su suolo pubblico
+AreeDiPiano	Aree di piano
+Servizi	Servizi
+ServiziLabel	Servizi label
+LimitiZP	Limiti delle zone di piano
+ZonediPiano	Zone di piano
+PertStor	Pertinenze storiche
+EdifTessSt	Edifici caratterizzanti il tessuto storico
+FrontiEdTessSt	Fronti di edifici caratterizzanti il tessuto storico
+EdIntStor	Edifici di particolare interesse storico

@@ -1,0 +1,253 @@
+geonode:aoi_deformazioni	AOI - Deformazioni del suolo
+geonode:cus_2016	Aggiornamento Carta di Uso del Suolo - Scala 1:25.000 - v. 2016
+geonode:lazio_agglomerati_dgr877_20230	Agglomerati di Acque Reflue Urbane
+geonode:alberi_monumentali	Alberi monumentali
+geonode:geolocalizzazione_aromia_buffer_2km	Area cuscinetto indenne da Aromia bungii - 2km
+geonode:geolocalizzazione_aromia_buffer_100m	Area infestata da Aromia bungii - 100m
+geonode:c_platanii_area_del_2026_10605410c3348583508831a8b9e30231	Aree delimitate Ceratocystis platani
+geonode:paunil	Atlante uccelli nidificanti
+geonode:produttori_nic	Aziende produttori marchio Natura in Campo
+geonode:batimetria_vico1	Batimetria Lago di Vico
+geonode:Biodiversit_ittica_acque_correnti	Biodiversità ittica delle acque correnti del Lazio
+geonode:CBLN_COMPRENSORIO	CBLN - Limite amministrativo
+geonode:cig_basi_geologiche	CIG - Basi geologiche
+geonode:cig_buffer_gas_1000m	CIG - Buffer gas 1000m
+geonode:cig_carbonatico	CIG - Carbonatico
+geonode:cig_naturale_vocazione	CIG - Naturale vocazione
+geonode:cig_rischio_frana	CIG - Rischio frana
+geonode:carta_geologica_wgs84	Carta Geologica 1:25.000
+geonode:cgt_geoidr	Carta Geologico Tecnica - Elementi geologici ed idrogeologici
+geonode:cgt_elineari	Carta Geologico Tecnica - Elementi tettonico strutturali
+geonode:cgt_epuntuali	Carta Geologico Tecnica - Forme di superficie e sepolte - Elementi puntuali
+geonode:cgt_forme	Carta Geologico Tecnica - Forme di superficie e sepolte - Elemento poligonale
+geonode:cgt_instab_geotec	Carta Geologico Tecnica - Instabilità di versante
+geonode:cgt_geotec	Carta Geologico Tecnica - Terreni di copertura e Substrato geologico
+geonode:arsial_ssp_250K_suoli_lazio	Carta dei Suoli del Lazio - Scala 1:250.000 - v. 2019
+geonode:arsial_lcc_250K_suoli_lazio	Carta della capacità d’uso dei suoli del Lazio - Scala 1:250.000 - v. 2019
+geonode:ci_ind_ln	Carta delle Indagini - Linee
+geonode:ci_ind_pu	Carta delle Indagini - Punti
+geonode:a__2000_carta_uso_suolo	Carta di Uso del Suolo - Scala 1:25.000 - v. 2000
+geonode:tipi_forestali2	Carta forestale su base tipologica
+geonode:carta_idrogeologica_complessi_idrogeologici	Carta idrogeologica - Complessi idrogeologici
+geonode:carta_idrogeologica_decrementi_portata_alveo	Carta idrogeologica - Decrementi portata alveo
+geonode:carta_idrogeologica_direttrici_flusso	Carta idrogeologica - Direttrici di flusso
+geonode:carta_idrogeologica_isopieze	Carta idrogeologica - Isopieze
+geonode:carta_idrogeologica_lineamenti_tettonici	Carta idrogeologica - Lineamenti tettonici
+geonode:carta_idrogeologica_manifestazioni_gassose	Carta idrogeologica - Manifestazioni gassose
+geonode:carta_idrogeologica_sorgenti_lineari	Carta idrogeologica - Sorgenti lineari
+geonode:carta_idrogeologica_sorgenti_puntuali	Carta idrogeologica - Sorgenti puntuali
+geonode:carta_idrogeologica_sorgenti_sottomarine	Carta idrogeologica - Sorgenti sottomarine
+geonode:carta_idrogeologica_sottobacini_unita_vulcani	Carta idrogeologica - Sottobacini unità vulcaniche
+geonode:carta_idrogeologica_stazioni	Carta idrogeologica - Stazioni monitoraggio
+geonode:carta_idrogeologica_unita_idrogeologiche	Carta idrogeologica - Unità idrogeologiche
+geonode:catasto_delle_cavita_naturali	Catasto delle cavità naturali
+geonode:geositi_areali_55c54706a98f36fedda1cb8c9eefb584	Catasto geositi areali
+geonode:geositi_puntuali_d61434d5fde90df4ed6b5d4ded98bf0a	Catasto geositi puntuali
+geonode:lazio_censimento_depuratori_2024	Censimento Depuratori  di Acque Reflue Urbane - 2024
+geonode:lepre_italica3	Censimento della Lepre italica (Lepus corsicanus)
+geonode:COC7	Centri Operativi di Protezione Civile
+geonode:Chirotteri_agg_2021	Chirotteri
+geonode:Cinema_teatri_25833	Cinema e teatri
+geonode:Comuni_CampoEstensione	Comuni_CampoEstensione
+geonode:nuovo_confine_piano_1512	Confine PTP 15/12 Appia
+geonode:contratti_di_fiume	Contratti di Fiume
+geonode:aree_controlli_23_24_25_26_79697546ab24a9139fed0880203bf2f9	Controllo applicazione misure fitosanitarie - Aree campionate
+geonode:cosmoskymed_asc	CosmoSkyMed - Ascending - Monitoraggio delle deformazioni al suolo tramite Interferometria Satellitare
+geonode:cosmoskymed_desc	CosmoSkyMed - Descending - Monitoraggio delle deformazioni al suolo tramite Interferometria Satellitare
+geonode:web_040104_af_acq_p	DBGT v. 2014 - Classe "Affioramento naturale dell'acqua"
+geonode:web_020206_aatt_a	DBGT v. 2014 - Classe "Area attrezzata del suolo"
+geonode:web_040101_ab_cda_l	DBGT v. 2014 - Classe "Area bagnata di corso di acqua"
+geonode:web_010103_ac_cic_a	DBGT v. 2014 - Classe "Area di circolazione ciclabile"
+geonode:web_050303_sc_dis_a	DBGT v. 2014 - Classe "Area di scavo o discarica"
+geonode:web_060106_cl_agr_a	DBGT v. 2014 - Classe "Coltura agricola"
+geonode:limiti_comunali	DBGT v. 2014 - Classe "Comune" - Rev.
+geonode:curve_livello	DBGT v. 2014 - Classe "Curva di livello"
+geonode:wms_diga_a	DBGT v. 2014 - Classe "Diga"
+geonode:wms_edi_min_a	DBGT v. 2014 - Classe "Edificio minore"
+geonode:web_020104_ele_cp_a	DBGT v. 2014 - Classe "Elemento di copertura"
+geonode:web_010202_el_fer_l	DBGT v. 2014 - Classe "Elemento ferroviario"
+geonode:web_040103_invaso_a	DBGT v. 2014 - Classe "Invaso artificiale"
+geonode:web_020212_mn_arr_p	DBGT v. 2014 - Classe "Localizzazione di manufatto edilizio o di arredo-igiene urbana"
+geonode:web_020214_mn_int_p	DBGT v. 2014 - Classe "Localizzazione di manufatto industriale di trasporto"
+geonode:web_020205_man_tr_l	DBGT v. 2014 - Classe "Manufatto di infrastruttura di trasporto"
+geonode:web_020201_mn_ind_p	DBGT v. 2014 - Classe "Manufatto industriale"
+geonode:web_020202_mn_mau_a	DBGT v. 2014 - Classe "Manufatto monumentale e di arredo urbano" - Poligonale
+geonode:web_020202_mn_mau_p	DBGT v. 2014 - Classe "Manufatto monumentale e di arredo urbano" - Puntuale
+geonode:web_020210_mu_div_a	DBGT v. 2014 - Classe "Muro o divisione in spessore"
+geonode:web_020503_op_reg_l	DBGT v. 2014 - Classe "Opera idraulica di regolazione"
+geonode:web_020301_ponte_a	DBGT v. 2014 - Classe "Ponte viadotto e cavalcavia"
+geonode:web_040102_sp_acq_l	DBGT v. 2014 - Classe "Specchio d'acqua"
+geonode:web_040102_sp_acq_a	DBGT v. 2014 - Classe "Specchio di acqua"
+geonode:web_070301_tr_ele_l	DBGT v. 2014 - Classe "Tratto di linea della rete elettrica"
+geonode:web_010105_ar_vms_l	DBGT v. 2014 - Classe "Viabilità mista secondaria" - Lineare
+geonode:web_010105_ar_vms_a	DBGT v. 2014 - Classe "Viabilità mista secondaria" - Poligonale
+geonode:toumeyella_parvicornis_ca1ea3f74e8dbc9442e6a4e8184e4b5f	Delimitazione Toumeyella parvicornis
+geonode:geolocalizzazione_piante_infette_450m0	Delimitazione a 450 metri delle piante infette da Xylella Fastidiosa
+geonode:Elementi_Strategici_Protezione_Civile8	Elementi Strategici Protezione Civile
+geonode:inv_31_particelle_e00_m	Fasce frangivento
+geonode:formazioni_naturali_e_seminaturali	Formazioni naturali e seminaturali
+geonode:geolocalizzazione_piante_infette	Geolocalizzazione piante infette da Xylella Fastidiosa
+geonode:cig_concessioni_permessi	Geotermia - Concessioni e Permessi
+geonode:habitat_zsc_marini_new	Habitat ZSC marine
+geonode:habitat_costieri	Habitat costieri
+geonode:iba_lazio8	Important Birds Areas (IBA)
+geonode:IPA	Important Plants Areas (IPA)
+geonode:Ittiodatabase	Ittiodatabase (banca dati bibliografica ittiologica)
+geonode:Lazio_aree_anomale_CO2	Lazio aree anomale CO2
+geonode:mammiferi0	Mammiferi
+geonode:orso_marsicano0	Mappatura degli eventi di presenza dell'orso bruno marsicano
+geonode:ms1_instab	Microzonazione Sismica Liv. 1 - Zone instabili
+geonode:ms1_stab	Microzonazione Sismica Liv. 1 - Zone stabili
+geonode:ms1_stab_amplificazione	Microzonazione Sismica Liv. 1 - Zone suscettibili di amplificazione
+geonode:ms23_instab	Microzonazione Sismica Liv. 2/3 - Zone instabili
+geonode:ms23_stab	Microzonazione Sismica Liv. 2/3 - Zone stabili
+geonode:moscardino	Moscardino
+geonode:Nidi_tartarughe_marine	Nidi tartaruga marina
+geonode:arsial_osservazioni_suoli_lazio	Osservazioni dei suoli del Lazio
+geonode:ptp_15_12_b76b34cb1b7b4ba747a253b5336beaa6	PTP 15/12 - Zonizzazione
+geonode:verificato_paesaggi_dgr_228_75c6863e4df4fbd127b458e7ff189c5c	PTPR - Tavola A - Paesaggi DGR 228
+geonode:verificato_paesaggi_dgr_228	PTPR - Tavola A - Paesaggi DGR 228
+geonode:piani_attuativi_valenza_paesistica	PTPR - Tavola A - Piani attuativi valenza paesistica
+geonode:punti_5_vincoli	PTPR - Tavola A - Punti 5 vincoli
+geonode:rispetto_5_vincoli	PTPR - Tavola A - Rispetto 5 vincoli
+geonode:visuali_5_vincoli0	PTPR - Tavola A - Visuali 5 vincoli
+geonode:acque_pubbliche0	PTPR - Tavola B - Acque pubbliche
+geonode:acque_pubbliche_rispetto_ok	PTPR - Tavola B - Acque pubbliche rispetto
+geonode:agro_identitario	PTPR - Tavola B - Agro identitario
+geonode:altimetria_1200	PTPR - Tavola B - Altimetria 1200
+geonode:aree_archeologiche	PTPR - Tavola B - Aree archeologiche
+geonode:aree_naturali_protette1	PTPR - Tavola B - Aree naturali protette
+geonode:aree_urbanizzate	PTPR - Tavola B - Aree urbanizzate
+geonode:borghi_identitari	PTPR - Tavola B - Borghi identitari
+geonode:boschi	PTPR - Tavola B - Boschi
+geonode:canali_bonifiche	PTPR - Tavola B - Canali bonifiche
+geonode:centri_storici	PTPR - Tavola B - Centri storici
+geonode:centri_storici_rispetto_150	PTPR - Tavola B - Centri storici rispetto 150
+geonode:costa_laghi	PTPR - Tavola B - Costa laghi
+geonode:costa_mare	PTPR - Tavola B - Costa mare
+geonode:decreti_archeologici	PTPR - Tavola B - Decreti archeologici
+geonode:ex_1497_ab	PTPR - Tavola B - Ex 1497 ab
+geonode:geomorfologici_tipizzati	PTPR - Tavola B - Geomorfologici tipizzati
+geonode:linee_archeologiche	PTPR - Tavola B - Linee archeologiche
+geonode:ptp_1512	PTPR - Tavola B - PTP 1512
+geonode:punti_archeologici	PTPR - Tavola B - Punti archeologici
+geonode:punti_archeologici_tipizzati3	PTPR - Tavola B - Punti archeologici tipizzati
+geonode:rispetto_geomorfologia	PTPR - Tavola B - Rispetto geomorfologia
+geonode:rispetto_linee_archeologiche	PTPR - Tavola B - Rispetto linee archeologiche
+geonode:rispetto_linee_archeologiche_tipizzate	PTPR - Tavola B - Rispetto linee archeologiche tipizzate
+geonode:rispetto_punti_archeologici	PTPR - Tavola B - Rispetto punti archeologici
+geonode:rispetto_punti_archeologici_tipizzati	PTPR - Tavola B - Rispetto punti archeologici tipizzati
+geonode:rispetto_rurali	PTPR - Tavola B - Rispetto rurali
+geonode:rurali_identitari	PTPR - Tavola B - Rurali identitari
+geonode:rurali_identitari0	PTPR - Tavola B - Rurali identitari
+geonode:usi_civici	PTPR - Tavola B - Usi civici
+geonode:zone_umide	PTPR - Tavola B - Zone umide
+geonode:PTP_15_12_Appia_Antica_quadro_unione	PTP_15_12_Appia_Antica_quadro_unione
+geonode:PTP_15_12_ZTO_A_e_B	PTP_15_12_ZTO_A_e_B
+geonode:PTP_15_12__L_1089_acquedotto	PTP_15_12__L_1089_acquedotto
+geonode:PTP_15_12_aree_catacombali_catacombe	PTP_15_12_aree_catacombali_catacombe
+geonode:PTP_15_12_beni_articolo_134_co_1_lett_c	PTP_15_12_beni_articolo_134_co_1_lett_c
+geonode:PTP_15_12_cavit_sotterranee_probabili	PTP_15_12_cavit_sotterranee_probabili
+geonode:PTP_15_12_elemento_isolato_archeogico	PTP_15_12_elemento_isolato_archeogico
+geonode:PTP_15_12_elemento_isolato_medievale	PTP_15_12_elemento_isolato_medievale
+geonode:PTP_15_12_fascia_di_rispetto0	PTP_15_12_fascia_di_rispetto0
+geonode:PTP_15_12_fascia_di_rispetto_medievali	PTP_15_12_fascia_di_rispetto_medievali
+geonode:PTP_15_12_fascia_di_rispetto_preventivo	PTP_15_12_fascia_di_rispetto_preventivo
+geonode:PTP_15_12_fascia_di_rispetto_preventivo_L1089	PTP_15_12_fascia_di_rispetto_preventivo_L1089
+geonode:PTP_15_12_manuf_su_resti_antichi	PTP_15_12_manuf_su_resti_antichi
+geonode:PTP_15_12_proposta_di_aree_143_comma_5	PTP_15_12_proposta_di_aree_143_comma_5
+geonode:PTP_15_12_ptp_appia_antica_e_caffarella_dm_o1	PTP_15_12_ptp_appia_antica_e_caffarella_dm_o1
+geonode:PTP_15_12_vincoli_1089	PTP_15_12_vincoli_1089
+geonode:PTP_15_12_vincoli_431_85_lettera_m_con_specif	PTP_15_12_vincoli_431_85_lettera_m_con_specif
+geonode:PTP_15_12_vincoli_ex_1497_39_ab	PTP_15_12_vincoli_ex_1497_39_ab
+geonode:PTP_15_12_vincoli_ex_1497_39_cd	PTP_15_12_vincoli_ex_1497_39_cd
+geonode:PTP_15_12_vincoli_sul_patrimonio_castellano_L	PTP_15_12_vincoli_sul_patrimonio_castellano_L
+geonode:geolocalizzazione_aromia	Piante infestate da Aromia Bungii
+geonode:geolocalizzazione_piante_infette_2550	Piante infettate da Xylella fastidiosa - 2.550 m
+geonode:geolocalizzazione_piante_infette_50	Piante infettate da Xylella fastidiosa - 50 m
+geonode:Prodotti_DOP_Regione_Lazio	Prodotti DOP Regione Lazio
+geonode:Prodotti_IGP_Regione_Lazio	Prodotti IGP Regione Lazio
+geonode:Pronti_Sport_Via	Pronti Sport Via - Programma Straordinario Impiantistica Sportiva
+geonode:qu_10k	Quadro di Unione - Scala 1:10.000
+geonode:qu_25k	Quadro di Unione - Scala 1:25.000
+geonode:qu_50k	Quadro di Unione - Scala 1:50.000
+geonode:qu_5k	Quadro di Unione - Scala 1:5000
+geonode:zonizzazione_aria2	Qualità dell'aria
+geonode:QuietArea_2025_RD_IT_0001	QuietArea_2025_RD_IT_0001
+geonode:cammino_naturale_parchi	RCL Cammino Naturale dei Parchi
+geonode:Cammino_Benedetto2	RCL Cammino di San Benedetto
+geonode:cammino_san_filippo_neri	RCL Cammino di San Filippo Neri
+geonode:Cammino_Francesco	RCL Cammino di San Francesco
+geonode:Via_Amerina20	RCL Via Amerina
+geonode:Via_Francigena	RCL Via Francigena
+geonode:rapaci	Rapaci
+geonode:Rete_Ecologica_Regionale_Ambiti_di_connession1	Rete Ecologica Regionale - ambiti di connessione
+geonode:aree_centrali_rete_ecologica	Rete Ecologica Regionale - aree centrali
+geonode:specie_acquatiche	Rete Ecologica Regionale - specie acquatiche
+geonode:specie_montane	Rete Ecologica Regionale - specie montane
+geonode:specie_planiziali	Rete Ecologica Regionale - specie planiziali
+geonode:rete_natura200000	Rete Natura 2000 (ZSC/ZPS)
+geonode:scuole_gens2	Scuole partecipanti ai progetti di educazione ambientale GENS
+geonode:sentinel_asc	Sentinel - Ascending - Monitoraggio delle deformazioni al suolo tramite Interferometria Satellitare
+geonode:sentinel_desc	Sentinel - Descending - Monitoraggio delle deformazioni al suolo tramite Interferometria Satellitare
+geonode:geositi_areali	Siti geologici areali di interesse regionale
+geonode:geositi_puntuali	Siti geologici puntuali di interesse regionale
+geonode:Spiaggiamenti_tartarughe_marine0	Spiaggiamenti tartaruga marina
+geonode:Sport_In_Movimento	Sport In Movimento - Programma Straordinario per l'impiantistica sportiva
+geonode:Sport_Senza_Barriere	Sport senza Barriere - Programma Straordinario Impiantistica Sportiva
+geonode:lazio_stato_chimico_acque_sotterranee_2015_20	Stato Chimico Acque Sotterranee 2015-2020 [ARPA Lazio]
+geonode:lazio_stato_chimico_acque_di_transizione_20151	Stato Chimico Acque di Transizione 2015-2020 [ARPA Lazio]
+geonode:lazio_stato_chimico_fiumi_2015_2020	Stato Chimico Fiumi 2015-2020 [ARPA Lazio]
+geonode:lazio_stato_chimico_laghi_2015_2020	Stato Chimico Laghi 2015-2020 [ARPA Lazio]
+geonode:lazio_stato_ecologico_acque_di_transizione_202	Stato Ecologico Acque di Transizione 2015-2020 [ARPA Lazio]
+geonode:lazio_stato_ecologico_mare_2015_2020	Stato Ecologico Corpi Idrici Marino Costieri 2015_2020 [ARPA Lazio]
+geonode:lazio_stato_ecologico_fiumi_2015_2020	Stato Ecologico Fiumi 2015-2020 [ARPA Lazio]
+geonode:lazio_stato_ecologico_laghi_2015_20201	Stato Ecologico Laghi 2015-2020 [ARPA Lazio]
+geonode:lazio_stato_ecologico_acque_di_transizione_200	Stato ecologico delle acque di transizione - 2015/2020
+geonode:lazio_stato_quantitativo_corpi_idrici_sotterr2	Stato quantitativo dei corpi idrici sotterranei 2015-2020
+geonode:tettonica	Tettonica associata alla Carta Geologica 1:25.000
+geonode:Vini_DOC_Regione_Lazio	Vini DOC Regione Lazio
+geonode:Vini_DOCG_Regione_Lazio	Vini DOCG Regione Lazio
+geonode:Vini_IGT_Regione_Lazio	Vini IGT Regione Lazio
+geonode:Lazio_ZVN_Totali_2023	ZVN - Zone Vulnerabili da Nitrati di origine agricola
+geonode:zone_Ramsar_della_Regione_Lazio	Zone Ramsar
+geonode:idoneita_molluschicoltura	Zone di mare idonee all'acquacoltura - Molluschicoltura
+geonode:idoneita_piscicoltura	Zone di mare idonee all’acquacoltura – Piscicoltura
+geonode:zone_precluse_molluschicoltura	Zone di mare precluse all’acquacoltura – Molluschicoltura
+geonode:zone_precluse_piscicoltura	Zone di mare precluse all’acquacoltura – Piscicoltura
+geonode:zonizzazione_pnalm	Zonizzazione P.N. Abruzzo Lazio e Molise
+geonode:zoning_pngsl	Zonizzazione P.N. Gran Sasso e Monti della Laga (versante laziale)
+geonode:zoning_appia_antica0	Zonizzazione P.N.R. Appia Antica
+geonode:zone_lucretili	Zonizzazione P.N.R. Monti Lucretili
+geonode:zoning_simbruini	Zonizzazione P.N.R. Monti Simbruini
+geonode:zoning_veio1	Zonizzazione P.N.R. Veio
+geonode:zoning_aguzzano	Zonizzazione P.R.U. Aguzzano
+geonode:zoning_pineto0	Zonizzazione P.R.U. Pineto
+geonode:zoning_monte_mario	Zonizzazione R.N.R Monte Mario
+geonode:tenuta_acquafredda0	Zonizzazione R.N.R Tenuta di Acquafredda
+geonode:zoning_insugherata0	Zonizzazione R.N.R. Insugherata
+geonode:zoning_laghi_lungo_ripasottile	Zonizzazione R.N.R. Laghi Lungo Ripasottile
+geonode:zoning_lago_posta_fibreno0	Zonizzazione R.N.R. Lago di Posta Fibreno
+geonode:zoning_montagne_duchessa0	Zonizzazione R.N.R. Montagne della Duchessa
+geonode:zoning_monte_catillo0	Zonizzazione R.N.R. Monte Catillo
+geonode:zoning_nazzano_tevere_farfa	Zonizzazione R.N.R. Nazzano Tevere-Farfa
+geonode:zoning_tenuta_massimi	Zonizzazione R.N.R. Tenuta dei Massimi
+geonode:zoning_valle_dei_casali	Zonizzazione R.N.R. Valle dei Casali
+geonode:zone_litorale_romano	Zonizzazione R.N.S Litorale Romano
+geonode:anagrafica_tt_vf	anagrafica_tt_vf
+geonode:aree_di_visuale_ee103b4e8b2564d4bbe52a58acca2b22	aree_di_visuale
+geonode:aree_tutela_dm_fd22c2897b182a1944d55df59668c635	aree_tutela_dm
+geonode:berillio_d5eb1acbd46b6753fde97a72d66e42d6	berillio
+geonode:berillio_set25	berillio_set25
+geonode:berillio_set25_4fc4394e4c2ce18b82567d707267348d	berillio_set25
+geonode:carg_roma	carg_roma
+geonode:dbgts_specchio_acqua	dbgts_specchio_acqua
+geonode:distrettibiologici_regionelazio_agg20251009	distrettibiologici_regionelazio_agg20251009
+geonode:franceso_valle_santa	franceso_valle_santa
+geonode:groundwaterbody_it_19092023_it12	groundwaterbody_it_19092023_it12
+geonode:piombo_set25_v1	piombo_set25_v1
+geonode:ptpr_tavola_b_ex_1497_cd_468ef73f428b4e868f9cac53359eee08cc922	ptpr_tavola_b_ex_1497_cd_468ef73f428b4e868f9cac53332be356
+geonode:report_point_3004	report_point_3004
+geonode:studi_di_fondo_approvati_set25	studi_di_fondo_approvati_set25
+geonode:surfacewaterbodyline_it_19092023_it12	surfacewaterbodyline_it_19092023_it12
+geonode:vanadio_set25	vanadio_set25

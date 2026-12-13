@@ -1,0 +1,13 @@
+	Banca_Dati_Regionale_PSC
+	Assetto
+S_ASS_PL	S_ASS_PL
+	Mobilita
+S_MOB_PL	S_MOB_PL
+S_MOB_LI	S_MOB_LI
+S_MOB_PT	S_MOB_PT
+	Dotazioni
+S_DOT_PL	S_DOT_PL
+S_DOT_LI	S_DOT_LI
+S_DOT_PT	S_DOT_PT
+	Macro_classificazione
+S_TER_PL	S_TER_PL

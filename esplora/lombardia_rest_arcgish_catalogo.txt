@@ -1,0 +1,16 @@
+agricoltura
+ambiente
+BENI
+cgr
+cruscottoemergenza
+DynamicRender
+gestcom
+getra
+infrastrutture
+PPC
+PPC_GP
+rlregisExtract
+sistemiverdi
+SIV
+trasversali
+Utilities

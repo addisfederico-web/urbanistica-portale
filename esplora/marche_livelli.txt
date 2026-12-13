@@ -1,0 +1,72 @@
+geoportale.intra:AutostradaA14	Autostrada A14
+geoportale.intra:BaciniIdrografici	BaciniIdrografici
+intra.regionemarche:sito_vanghivo	Catasto Valanghe: Sito Vanghivo
+geoportale.intra:CentriComunali	Centri Comunali
+it.regione.marche:innovazione_centri_trasferimento_tecnologico	Centri Trasferimento Tecnologico
+geoportale.intra:Ciclovie	Ciclovie
+LimitiAmministrativi:ConfiniAmministrativi	ConfiniAmministrativi
+geoportale.intra:CorsiAcqua	CorsiAcqua
+geoportale.intra:PassaggiLivello	Ferrovia: Passaggi a livello
+geoportale.intra:ReteFerroviaria	Ferrovia: Rete
+geoportale.intra:StazioniFerroviarie	Ferrovia: Stazioni ferroviarie
+Reticoli:FogliIGM25000	FogliIGM25000
+it.regione.marche:innovazione_hub_incubatori	Hub e Incubatori
+geoportale.intra:interventi_lineari	Interventi (dati lineari)
+geoportale.intra:interventi_puntuali	Interventi (dati puntuali)
+geoportale.intra:interventi_storico	Interventi (dati storici)
+it.regione.marche:turismo_interventi_borghi_storici	Interventi nei Borghi Storici
+geoportale.intra:LimitiAmministrativi	Limiti Amministrativi
+geoportale.intra:LimitiComunali	Limiti Comunali
+geoportale.intra:LimitiProvinciali	Limiti Provinciali
+geoportale.intra:LimitiRegionali	Limiti Regionali
+LimitiAmministrativi:LimitiComunali	LimitiComunali
+LimitiAmministrativi:LimitiProvinciali	LimitiProvinciali
+LimitiAmministrativi:LimitiRegionali	LimitiRegionali
+geoportale.intra:Ponti ciclopedonali	Ponti ciclopedonali
+geoportale.intra:Porti	Porti
+geoportale.intra:QuadroUnioneCTR10000DWG	Quadro Unione CTR 1:10.000 DWG
+geoportale.intra:Reticolo10000Fogli	Reticolo 10000 Fogli
+geoportale.intra:Reticolo10000Sezioni	Reticolo 10000 Sezioni
+geoportale.intra:ReticoloMarcheRDN1000m	Reticolo Marche RDN 1000m
+geoportale.intra:ReticoloMarcheRDN100m	Reticolo Marche RDN 100m
+geoportale.intra:ReticoloMarcheRDN10m	Reticolo Marche RDN 10m
+Reticoli:Reticolo10000	Reticolo10000
+Reticoli:Reticolo2000	Reticolo2000
+Reticoli:Reticolo5000	Reticolo5000
+Reticoli:Reticolo50000	Reticolo50000
+Reticoli:ReticoloRDN10000	ReticoloRDN10000
+Reticoli:ReticoloRDN50000	ReticoloRDN50000
+geoportale.intra:Scuole	Scuole
+geoportale.intra:StradeAnas	Strade Anas
+geoportale.intra:StradeComunali	Strade Comunali
+geoportale.intra:StradeProvinciali	Strade Provinciali
+geoportale.intra:StradeRegionali	Strade Regionali
+geoportale.intra:StruttureSanitarie	Strutture sanitarie
+Reticoli:TavoletteIGM25000	TavoletteIGM25000
+it.regione.marche:BorghiStorici	Turismo Borghi Storici
+geoportale.intra:UrbanizzatoPerAnno	UrbanizzatoPerAnno
+geoportale.intra:ainop	ainop
+geoportale.intra:ainop_opere_lineari	ainop_opere_lineari
+geoportale.intra:ambiente_costa_isoscoglio	ambiente_costa_isoscoglio
+it.regione.marche:destinazioni	destinazioni
+patrimonio.intra:ComplessiImmobiliari	estrazione_babylon_patrimonio_riepilogo
+patrimonio.intra:Sorgenti	estrazione_babylon_patrimonio_sorgenti
+patrimonio.intra:StradeRegionali	estrazione_babylon_patrimonio_strade
+intra.regionemarche:iffi_aree_individuazione_puntuale	iffi_aree_individuazione_puntuale
+intra.regionemarche:iffi_dgpv	iffi_dgpv
+intra.regionemarche:iffi_dgpv_individuazione_puntuale	iffi_dgpv_individuazione_puntuale
+intra.regionemarche:iffi_fenomeni_franosi_diffusi	iffi_fenomeni_franosi_diffusi
+intra.regionemarche:iffi_frane	iffi_frane
+intra.regionemarche:iffi_frane_individuazione_puntuale	iffi_frane_individuazione_puntuale
+intra.regionemarche:iffi_frane_non_cartografabili	iffi_frane_non_cartografabili
+geoportale.intra:interventi	interventi
+geoportale.intra:interventi_ptr	interventi_ptr
+it.regione.marche:public_ads_region	public_ads_region
+it.regione.marche:public_ads_relation	public_ads_relation
+intra.regionemarche:v_bacino_misa	v_bacino_misa
+intra.regionemarche:v_comuni_autsismiche_point	v_comuni_autsismiche_point
+intra.regionemarche:v_comuni_modello_c1	v_comuni_modello_c1
+intra.regionemarche:v_domande_autsismiche	v_domande_autsismiche
+intra.regionemarche:v_domande_modello_c1	v_domande_modello_c1
+patrimonio.intra:PatrimonioImmobiliare	v_estrazione_babylon_patrimonio
+intra.regionemarche:v_fiume_misa_e_nevola	v_fiume_misa_e_nevola

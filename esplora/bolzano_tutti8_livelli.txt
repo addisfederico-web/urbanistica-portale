@@ -1,0 +1,67 @@
+p_bz-Inspire:AM.FloodUnitOfManagement	AM.FloodUnitOfManagement
+p_bz-Inspire:AD.Address	Addresses
+p_bz-Inspire:AU.AdministrativeBoundary	Administrative Boundary
+p_bz-Inspire:AU.AdministrativeUnit	Administrative Unit
+p_bz-Inspire:TN.AirTransportNetwork.AerodromeArea	Aerodrome Area
+p_bz-Inspire:AF.AgriculturalHolding	Agricultural holding
+p_bz-Inspire:TN.AirTransportNetwork.AirspaceArea	Airspace area
+p_bz-Inspire:AM.AreaForDisposalOfWaste	Area for disposal of waste
+p_bz-Inspire:AM.BathingWaters	Bathing waters
+p_bz-Inspire:BR.Bio-geographicalRegions	Bio-geographicalRegions
+p_bz-Inspire:EL.BreakLine	Break Line
+p_bz-Inspire:BU.BuildingPart	Building parts
+p_bz-Inspire:BU.Building	Buildings
+p_bz-Inspire:TN.CableTransportNetwork.CablewayLink	Cableway Link
+p_bz-Inspire:CP.CadastralBoundary	Cadastral Boundary
+p_bz-Inspire:CP.CadastralParcel	Cadastral Parcel
+p_bz-Inspire:CP.CadastralZoning	Cadastral Zoning
+p_bz-Inspire:HY.PhysicalWaters.Catchments	Catchments
+p_bz-Inspire:EL.ContourLine	Contour Line
+p_bz-Inspire:AM.DrinkingWaterProtectionArea	Drinking water protection area
+p_bz-Inspire:EL.ElevationTIN	Elevation TIN
+p_bz-Inspire:US.EnvironmentalManagementInstallation	Environmental Management Installation
+p_bz-Inspire:EF.EnvironmentalMonitoringFacilities	Environmental monitoring facilities
+p_bz-Inspire:TN.WaterTransportNetwork.FairwayArea	Fairway Area
+p_bz-Inspire:AM.ForestManagementArea	Forest management area
+p_bz-Inspire:ER.FossilFuelResource	Fossil fuel resources
+p_bz-Inspire:TN.CommonTransportElements.TransportArea	Generic Transport Area
+p_bz-Inspire:TN.CommonTransportElements.TransportLink	Generic Transport Link
+p_bz-Inspire:TN.CommonTransportElements.TransportNode	Generic Transport Node
+p_bz-Inspire:GN.GeographicalNames	Geographical Names
+p_bz-Inspire:GE.GeologicFault	Geologic Fault
+p_bz-Inspire:GE.GeologicUnit	Geologic Unit
+p_bz-Inspire:HB.Habitat	Habitat
+p_bz-Inspire:HY.PhysicalWaters.HydroPointOfInterest	Hydro Point Of Interest
+p_bz-Inspire:HY.Network	Hydrographic Network
+p_bz-Inspire:EL.IsolatedArea	Isolated Area
+p_bz-Inspire:LC.LandCoverSurfaces	Land Cover Surfaces
+p_bz-Inspire:HY.PhysicalWaters.LandWaterBoundary	Land Water Boundary
+p_bz-Inspire:HY.PhysicalWaters.ManMadeObject	Man-Made Object
+p_bz-Inspire:MR.Mine	Mine
+p_bz-Inspire:OI.MosaicElement	Mosaic Element
+p_bz-Inspire:AM.NoiseRestrictionZone	Noise restriction zone
+p_bz-Inspire:LandUse.SpatialPlan	Planned Land Use
+p_bz-Inspire:LandUse.ZoningElement	Planned Zoning Element
+p_bz-Inspire:AM.PlantHealthProtectionZone	Plant health protection zone
+p_bz-Inspire:PF.ProductionBuilding	Production and industrial building
+p_bz-Inspire:PF.ProductionSite	Production and industrial site
+p_bz-Inspire:AM.ProspectingAndMiningPermitArea	Prospecting and mining permit area
+p_bz-Inspire:PS.ProtectedSite	Protected Sites
+p_bz-Inspire:TN.RailTransportNetwork.RailwayArea	Railway Area
+p_bz-Inspire:TN.RailTransportNetwork.RailwayLink	Railway Link
+p_bz-Inspire:ER.RenewableAndWasteResource	Renewable and waste resources
+p_bz-Inspire:TN.RoadTransportNetwork.RoadArea	Road Area
+p_bz-Inspire:TN.RoadTransportNetwork.RoadLink	Road Link
+p_bz-Inspire:TN.AirTransportNetwork.RunwayArea	Runway Area
+p_bz-Inspire:GE.SeismologicalStation	Seismological station
+p_bz-Inspire:HY.PhysicalWaters.Shore	Shore
+p_bz-Inspire:EL.SpotElevation	Spot Elevation
+p_bz-Inspire:PD.StatisticalDistribution	StatisticalDistribution
+p_bz-Inspire:LandUse.SupplementaryRegulation	Supplementary Regulation
+p_bz-Inspire:US.UtilityNetwork	Utility Network
+p_bz-Inspire:SU.VectorStatisticalUnit	Vector statistical units
+p_bz-Inspire:TN.RoadTransportNetwork.VehicleTrafficArea	Vehicle Traffic Area
+p_bz-Inspire:EL.VoidArea	Void Area
+p_bz-Inspire:AM.WaterBodyForWFD	Water body under the Water Framework Directive (2000/60/EC)
+p_bz-Inspire:HY.PhysicalWaters.Waterbodies	Waterbodies
+p_bz-Inspire:HY.PhysicalWaters.Wetland	Wetland
