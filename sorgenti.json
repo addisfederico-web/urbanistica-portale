@@ -1,0 +1,312 @@
+[
+ {
+  "id": "veneto_zone_pi",
+  "regione": "Veneto",
+  "tipo": "zone",
+  "wfs": "https://idt2-geoserver.regione.veneto.it/geoserver/wfs",
+  "layer": "rv:zonizzazione_072026",
+  "campo_comune": "cod_istat"
+ },
+ {
+  "id": "veneto_tessuto",
+  "regione": "Veneto",
+  "tipo": "tessuto_urbanizzato",
+  "wfs": "https://idt2-geoserver.regione.veneto.it/geoserver/wfs",
+  "layer": "rv:c1103015400_tessutourbanizzato"
+ },
+ {
+  "id": "sardegna_strumenti",
+  "regione": "Sardegna",
+  "tipo": "strumenti",
+  "wfs": "https://webgis2.regione.sardegna.it/geoserver/ows",
+  "layer": "dbu:strum_urb_20_01_2026_view",
+  "senza_geometria": true
+ },
+ {
+  "id": "sardegna_centri_storici",
+  "regione": "Sardegna",
+  "tipo": "centri_storici",
+  "wfs": "https://webgis2.regione.sardegna.it/geoserver/ows",
+  "layer": "dbu:centri_antica_prima_formaz_rev"
+ },
+ {
+  "id": "liguria_M1788_L5501",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1788:L5501"
+ },
+ {
+  "id": "liguria_M1787_L5479",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1787:L5479"
+ },
+ {
+  "id": "liguria_M1791_L5549",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1791:L5549"
+ },
+ {
+  "id": "liguria_M1783_L5398",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1783:L5398"
+ },
+ {
+  "id": "liguria_M1780_L5346",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1780:L5346"
+ },
+ {
+  "id": "liguria_M1790_L5527",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1790:L5527"
+ },
+ {
+  "id": "liguria_M1779_L5324",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1779:L5324"
+ },
+ {
+  "id": "liguria_M1903_L6247",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1903:L6247"
+ },
+ {
+  "id": "liguria_M2131_L7284",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2131:L7284"
+ },
+ {
+  "id": "liguria_M1778_L5302",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1778:L5302"
+ },
+ {
+  "id": "liguria_M1773_L5244",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1773:L5244"
+ },
+ {
+  "id": "liguria_M1777_L5280",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1777:L5280"
+ },
+ {
+  "id": "liguria_M2297_L8576",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2297:L8576"
+ },
+ {
+  "id": "liguria_M2296_L8553",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2296:L8553"
+ },
+ {
+  "id": "liguria_M2294_L8521",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2294:L8521"
+ },
+ {
+  "id": "liguria_M2288_L8452",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2288:L8452"
+ },
+ {
+  "id": "liguria_M2377_L8921",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2377:L8921"
+ },
+ {
+  "id": "liguria_M2376_L8899",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2376:L8899"
+ },
+ {
+  "id": "liguria_M2375_L8877",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2375:L8877"
+ },
+ {
+  "id": "liguria_M1786_L5457",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1786:L5457"
+ },
+ {
+  "id": "liguria_M1785_L5435",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1785:L5435"
+ },
+ {
+  "id": "liguria_M2289_L8478",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2289:L8478"
+ },
+ {
+  "id": "liguria_M1768_L5173",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1768:L5173"
+ },
+ {
+  "id": "liguria_M1784_L5402",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1784:L5402"
+ },
+ {
+  "id": "liguria_M1796_L5592",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1796:L5592"
+ },
+ {
+  "id": "liguria_M1792_L5553",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1792:L5553"
+ },
+ {
+  "id": "liguria_M1781_L5350",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1781:L5350"
+ },
+ {
+  "id": "liguria_M1782_L5365",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1782:L5365"
+ },
+ {
+  "id": "liguria_M2287_L8423",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2287:L8423"
+ },
+ {
+  "id": "liguria_M2286_L8407",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2286:L8407"
+ },
+ {
+  "id": "liguria_M2285_L8392",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2285:L8392"
+ },
+ {
+  "id": "liguria_M2284_L8377",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2284:L8377"
+ },
+ {
+  "id": "liguria_M2283_L8361",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2283:L8361"
+ },
+ {
+  "id": "liguria_M2291_L8490",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2291:L8490"
+ },
+ {
+  "id": "liguria_M2282_L8346",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2282:L8346"
+ },
+ {
+  "id": "liguria_M2280_L8331",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M2280:L8331"
+ },
+ {
+  "id": "liguria_M1769_L5177",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1769:L5177"
+ },
+ {
+  "id": "liguria_M1772_L5210",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1772:L5210"
+ },
+ {
+  "id": "liguria_M1770_L5192",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1770:L5192"
+ },
+ {
+  "id": "liguria_M1764_L5144",
+  "regione": "Liguria",
+  "tipo": "zone",
+  "wfs": "https://geoservizi.regione.liguria.it/geoserver/ows",
+  "layer": "M1764:L5144"
+ }
+]

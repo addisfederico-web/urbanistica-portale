@@ -1,0 +1,56 @@
+name: Aggiorna urbanistica
+
+# Ogni mese il giorno 12 riscarica i livelli urbanistici regionali; parte anche quando cambiano lo script o le fonti.
+on:
+  schedule:
+    - cron: "41 3 12 * *"
+  push:
+    paths: ["aggiorna_urbanistica.py", "sorgenti.json", ".github/workflows/urbanistica.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: urbanistica
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Installa dipendenze Python
+        run: pip install -r requirements.txt
+
+      - name: Scarica ed elabora
+        run: |
+          mkdir -p dati
+          set -o pipefail
+          python aggiorna_urbanistica.py | tee dati/ultimo_aggiornamento.log
+
+      - name: Salva i dati
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dati
+          if git diff --cached --quiet; then
+            echo "Nessun dato nuovo"
+            exit 0
+          fi
+          git commit -m "Aggiornamento dati $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 10
+          done
+          exit 1
